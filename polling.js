@@ -5,10 +5,10 @@ const CONFIG = {
  apiKey: '25d52dda5e9395a151ec0f2b1e363710',
  budToken: '8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ',
  lukasId: 1925082628,
- pollInterval: 30 * 1000, // 30 sekunder — snabbare uppdateringar
- schemaFile: '/Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json', // FIXAT
+ pollInterval: 5 * 60 * 1000, // 5 minuter — optimerad för kostnadseffektivitet
+ schemaFile: '/Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json',
  radFile: '/Users/lukas/Sportbot/aktiva-tips/aktuell-rad.json',
- messageFile: '/Users/lukas/Sportbot/aktiva-tips/live-message-id.json', // NYTT — spara message_id
+ messageFile: '/Users/lukas/Sportbot/aktiva-tips/live-message-id.json',
  apiStatusFile: '/Users/lukas/Sportbot/config/api-status.json',
  citatBankFile: '/Users/lukas/Sportbot/buds-hjarna/citat-bank.json'
 };
@@ -315,36 +315,66 @@ function loadSchema() {
 
 function startPolling() {
  console.log('Bud Fox polling started');
- const matches = loadSchema();
- if (matches.length === 0) {
- console.log('No matches in schema.json — waiting 60s...');
+ 
+ // Läs aktuell-rad.json för att få matcher vi spelat på
+ let bettedMatches = [];
+ try {
+ const rad = JSON.parse(fs.readFileSync(CONFIG.radFile, 'utf8'));
+ bettedMatches = rad.matcher || [];
+ console.log(`Found ${bettedMatches.length} betted matches from aktuell-rad.json`);
+ } catch(e) {
+ console.log('No aktuell-rad.json yet — waiting for user to place bet...');
  setTimeout(startPolling, 60000);
  return;
  }
 
- matches.forEach(match => {
+ if (bettedMatches.length === 0) {
+ console.log('No betted matches — waiting for user to place bet...');
+ setTimeout(startPolling, 60000);
+ return;
+ }
+
+ // Hämta alla matcher från schema för att matcha fixture_id
+ let allMatches = [];
+ try {
+ const schema = JSON.parse(fs.readFileSync(CONFIG.schemaFile, 'utf8'));
+ allMatches = schema.matcher || [];
+ } catch(e) {
+ console.error('Cannot load schema:', e);
+ return;
+ }
+
+ // Filtrera: polla bara matcher som finns i både rad och schema
+ const matchesToPoll = allMatches.filter(schemaMatch => 
+ bettedMatches.some(bettedMatch => bettedMatch.nr === schemaMatch.match_nummer)
+ );
+
+ console.log(`Polling ${matchesToPoll.length} matches (out of ${allMatches.length} total)`);
+
+ matchesToPoll.forEach(match => {
  if (!match.fixture_id) return;
  const now = new Date();
- const start = new Date(match.start);
+ const start = new Date(match.starttid);
  const msUntilStart = start - now - (5 * 60 * 1000);
 
  if (msUntilStart > 0) {
- console.log(`Scheduling match ${match.nr} — starts in ${Math.round(msUntilStart/60000)} min`);
+ console.log(`Scheduling match ${match.match_nummer} — starts in ${Math.round(msUntilStart/60000)} min`);
  setTimeout(() => {
- console.log(`Polling started for match ${match.nr}`);
+ console.log(`Polling started for match ${match.match_nummer}`);
  const interval = setInterval(() => {
- const end = new Date(match.start);
+ const end = new Date(match.starttid);
  end.setHours(end.getHours() + 2);
  if (new Date() > end) {
  clearInterval(interval);
- console.log(`Match ${match.nr} polling stopped`);
+ console.log(`Match ${match.match_nummer} polling stopped (2h timeout)`);
  return;
  }
- checkMatch(match.nr, match.fixture_id);
+ checkMatch(match.match_nummer, match.fixture_id);
  }, CONFIG.pollInterval);
  }, msUntilStart);
  } else {
- checkMatch(match.nr, match.fixture_id);
+ console.log(`Match ${match.match_nummer} already started — polling immediately`);
+ checkMatch(match.match_nummer, match.fixture_id);
  }
  });
 }
