@@ -1,0 +1,675 @@
+{
+  "produkt": "topptipset",
+  "hamtad": "2026-03-25T12:17:25.520229",
+  "antal_omgangar": 4,
+  "omgangar": [
+    {
+      "omgang_nr": "4039",
+      "beskrivning": "Topptipset v 13, stänger 2026-03-25 17:59",
+      "spelstopp": "2026-03-25T17:59:00+01:00",
+      "matcher": [
+        {
+          "fixture_id": 84157,
+          "match_nummer": 1,
+          "hemma": "Real Madrid",
+          "borta": "Barcelona",
+          "liga": "Women´s Champions League",
+          "starttid": "2026-03-25T18:45:00+01:00",
+          "odds": {
+            "one": "10,00",
+            "x": "6,25",
+            "two": "1,25"
+          },
+          "streckning": {
+            "one": "13",
+            "x": "15",
+            "two": "72"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84156,
+          "match_nummer": 2,
+          "hemma": "Manchester United WFC",
+          "borta": "Bayern München",
+          "liga": "Women´s Champions League",
+          "starttid": "2026-03-25T21:00:00+01:00",
+          "odds": {
+            "one": "3,25",
+            "x": "3,55",
+            "two": "2,10"
+          },
+          "streckning": {
+            "one": "26",
+            "x": "26",
+            "two": "48"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84165,
+          "match_nummer": 3,
+          "hemma": "AC Sparta Prag",
+          "borta": "Hammarby",
+          "liga": "UEFA Europa Cup, Women",
+          "starttid": "2026-03-25T18:00:00+01:00",
+          "odds": {
+            "one": "4,20",
+            "x": "4,10",
+            "two": "1,58"
+          },
+          "streckning": {
+            "one": "21",
+            "x": "23",
+            "two": "56"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84168,
+          "match_nummer": 4,
+          "hemma": "Frankfurt",
+          "borta": "Häcken",
+          "liga": "UEFA Europa Cup, Women",
+          "starttid": "2026-03-25T18:30:00+01:00",
+          "odds": {
+            "one": "1,50",
+            "x": "3,95",
+            "two": "5,25"
+          },
+          "streckning": {
+            "one": "60",
+            "x": "23",
+            "two": "17"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84167,
+          "match_nummer": 5,
+          "hemma": "Scunthorpe",
+          "borta": "Rochdale",
+          "liga": "National League",
+          "starttid": "2026-03-25T20:45:00+01:00",
+          "odds": {
+            "one": "3,35",
+            "x": "3,50",
+            "two": "1,98"
+          },
+          "streckning": {
+            "one": "28",
+            "x": "27",
+            "two": "45"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84161,
+          "match_nummer": 6,
+          "hemma": "Morecambe",
+          "borta": "Hartlepool",
+          "liga": "National League",
+          "starttid": "2026-03-25T20:45:00+01:00",
+          "odds": {
+            "one": "2,85",
+            "x": "3,45",
+            "two": "2,25"
+          },
+          "streckning": {
+            "one": "27",
+            "x": "29",
+            "two": "44"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84158,
+          "match_nummer": 7,
+          "hemma": "Wealdstone",
+          "borta": "Yeovil",
+          "liga": "National League",
+          "starttid": "2026-03-25T20:45:00+01:00",
+          "odds": {
+            "one": "1,88",
+            "x": "3,45",
+            "two": "3,70"
+          },
+          "streckning": {
+            "one": "63",
+            "x": "21",
+            "two": "16"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84164,
+          "match_nummer": 8,
+          "hemma": "Truro City",
+          "borta": "Solihull Moors",
+          "liga": "National League",
+          "starttid": "2026-03-25T20:45:00+01:00",
+          "odds": {
+            "one": "2,70",
+            "x": "3,45",
+            "two": "2,33"
+          },
+          "streckning": {
+            "one": "27",
+            "x": "27",
+            "two": "46"
+          },
+          "val": null,
+          "gardering": []
+        }
+      ]
+    },
+    {
+      "omgang_nr": "1819",
+      "beskrivning": "Topptipset Extra v 13, stänger 2026-03-26 20:44",
+      "spelstopp": "2026-03-26T20:44:00+01:00",
+      "matcher": [
+        {
+          "fixture_id": 83753,
+          "match_nummer": 1,
+          "hemma": "Ukraina",
+          "borta": "Sverige",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "3,00",
+            "x": "3,20",
+            "two": "2,55"
+          },
+          "streckning": {
+            "one": "26",
+            "x": "30",
+            "two": "44"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83758,
+          "match_nummer": 2,
+          "hemma": "Polen",
+          "borta": "Albanien",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "1,67",
+            "x": "3,75",
+            "two": "6,25"
+          },
+          "streckning": {
+            "one": "67",
+            "x": "23",
+            "two": "10"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83762,
+          "match_nummer": 3,
+          "hemma": "Danmark",
+          "borta": "Nordmakedonien",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "1,30",
+            "x": "5,80",
+            "two": "11,50"
+          },
+          "streckning": {
+            "one": "85",
+            "x": "10",
+            "two": "5"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83760,
+          "match_nummer": 4,
+          "hemma": "Tjeckien",
+          "borta": "Irland",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "2,00",
+            "x": "3,50",
+            "two": "4,00"
+          },
+          "streckning": {
+            "one": "43",
+            "x": "33",
+            "two": "24"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83754,
+          "match_nummer": 5,
+          "hemma": "Italien",
+          "borta": "Nordirland",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "1,29",
+            "x": "5,60",
+            "two": "13,00"
+          },
+          "streckning": {
+            "one": "84",
+            "x": "11",
+            "two": "5"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83757,
+          "match_nummer": 6,
+          "hemma": "Wales",
+          "borta": "Bosnien & Hercegovina",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "1,87",
+            "x": "3,55",
+            "two": "4,80"
+          },
+          "streckning": {
+            "one": "46",
+            "x": "31",
+            "two": "23"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83761,
+          "match_nummer": 7,
+          "hemma": "Slovakien",
+          "borta": "Kosovo",
+          "liga": "VM-kval, Europa",
+          "starttid": "2026-03-26T20:45:00+01:00",
+          "odds": {
+            "one": "2,08",
+            "x": "3,30",
+            "two": "4,10"
+          },
+          "streckning": {
+            "one": "43",
+            "x": "31",
+            "two": "26"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83764,
+          "match_nummer": 8,
+          "hemma": "Brasilien",
+          "borta": "Frankrike",
+          "liga": "Internationella vänskapsmatcher",
+          "starttid": "2026-03-26T21:00:00+01:00",
+          "odds": {
+            "one": "2,95",
+            "x": "3,70",
+            "two": "2,38"
+          },
+          "streckning": {
+            "one": "36",
+            "x": "30",
+            "two": "34"
+          },
+          "val": null,
+          "gardering": []
+        }
+      ]
+    },
+    {
+      "omgang_nr": "4040",
+      "beskrivning": "Topptipset v 13, stänger 2026-03-27 00:29",
+      "spelstopp": "2026-03-27T00:29:00+01:00",
+      "matcher": [
+        {
+          "fixture_id": 83763,
+          "match_nummer": 1,
+          "hemma": "Nya Kaledonien",
+          "borta": "Jamaica",
+          "liga": "WC Qu. Int-Conf. Playoff",
+          "starttid": "2026-03-27T04:00:00+01:00",
+          "odds": {
+            "one": "30,00",
+            "x": "13,00",
+            "two": "1,04"
+          },
+          "streckning": {
+            "one": "4",
+            "x": "7",
+            "two": "89"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83765,
+          "match_nummer": 2,
+          "hemma": "Colombia",
+          "borta": "Kroatien",
+          "liga": "Internationella vänskapsmatcher",
+          "starttid": "2026-03-27T00:30:00+01:00",
+          "odds": {
+            "one": "2,40",
+            "x": "3,35",
+            "two": "3,10"
+          },
+          "streckning": {
+            "one": "40",
+            "x": "31",
+            "two": "29"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 83756,
+          "match_nummer": 3,
+          "hemma": "Chile",
+          "borta": "Kap Verde",
+          "liga": "FIFA Series",
+          "starttid": "2026-03-27T04:00:00+01:00",
+          "odds": {
+            "one": null,
+            "x": null,
+            "two": null
+          },
+          "streckning": {
+            "one": "86",
+            "x": "6",
+            "two": "8"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84160,
+          "match_nummer": 4,
+          "hemma": "Kina",
+          "borta": "Curacao",
+          "liga": "FIFA Series",
+          "starttid": "2026-03-27T07:00:00+01:00",
+          "odds": {
+            "one": null,
+            "x": null,
+            "two": null
+          },
+          "streckning": {
+            "one": "77",
+            "x": "16",
+            "two": "7"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84166,
+          "match_nummer": 5,
+          "hemma": "Nya Zeeland",
+          "borta": "Finland",
+          "liga": "FIFA Series",
+          "starttid": "2026-03-27T07:00:00+01:00",
+          "odds": {
+            "one": null,
+            "x": null,
+            "two": null
+          },
+          "streckning": {
+            "one": "30",
+            "x": "29",
+            "two": "41"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84162,
+          "match_nummer": 6,
+          "hemma": "Australien",
+          "borta": "Kamerun",
+          "liga": "FIFA Series",
+          "starttid": "2026-03-27T10:10:00+01:00",
+          "odds": {
+            "one": null,
+            "x": null,
+            "two": null
+          },
+          "streckning": {
+            "one": "38",
+            "x": "28",
+            "two": "34"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84159,
+          "match_nummer": 7,
+          "hemma": "Venezuela",
+          "borta": "Trinidad och Tobago",
+          "liga": "FIFA Series",
+          "starttid": "2026-03-27T11:00:00+01:00",
+          "odds": {
+            "one": null,
+            "x": null,
+            "two": null
+          },
+          "streckning": {
+            "one": "80",
+            "x": "16",
+            "two": "4"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84169,
+          "match_nummer": 8,
+          "hemma": "Argentinos Juniors",
+          "borta": "Lanús",
+          "liga": "Liga Profesional",
+          "starttid": "2026-03-27T01:00:00+01:00",
+          "odds": {
+            "one": "1,92",
+            "x": "3,30",
+            "two": "4,60"
+          },
+          "streckning": {
+            "one": "50",
+            "x": "31",
+            "two": "19"
+          },
+          "val": null,
+          "gardering": []
+        }
+      ]
+    },
+    {
+      "omgang_nr": "956",
+      "beskrivning": "Topptipset Stryk v 13, stänger 2026-03-28 15:59",
+      "spelstopp": "2026-03-28T15:59:00+01:00",
+      "matcher": [
+        {
+          "fixture_id": 84084,
+          "match_nummer": 1,
+          "hemma": "Blackpool",
+          "borta": "Burton",
+          "liga": "League One",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "2,28",
+            "x": "3,40",
+            "two": "3,00"
+          },
+          "streckning": {
+            "one": "42",
+            "x": "32",
+            "two": "26"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84082,
+          "match_nummer": 2,
+          "hemma": "Exeter",
+          "borta": "Leyton Orient",
+          "liga": "League One",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "2,38",
+            "x": "3,40",
+            "two": "2,88"
+          },
+          "streckning": {
+            "one": "34",
+            "x": "29",
+            "two": "37"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84081,
+          "match_nummer": 3,
+          "hemma": "Reading",
+          "borta": "Wigan",
+          "liga": "League One",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "2,15",
+            "x": "3,30",
+            "two": "3,35"
+          },
+          "streckning": {
+            "one": "51",
+            "x": "30",
+            "two": "19"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84083,
+          "match_nummer": 4,
+          "hemma": "Stockport",
+          "borta": "Wimbledon",
+          "liga": "League One",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "1,58",
+            "x": "4,00",
+            "two": "5,60"
+          },
+          "streckning": {
+            "one": "70",
+            "x": "17",
+            "two": "13"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84085,
+          "match_nummer": 5,
+          "hemma": "Wycombe",
+          "borta": "Port Vale",
+          "liga": "League One",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "1,60",
+            "x": "3,90",
+            "two": "5,50"
+          },
+          "streckning": {
+            "one": "74",
+            "x": "18",
+            "two": "8"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84086,
+          "match_nummer": 6,
+          "hemma": "Barnet",
+          "borta": "Cambridge",
+          "liga": "League Two",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "2,55",
+            "x": "3,10",
+            "two": "2,70"
+          },
+          "streckning": {
+            "one": "30",
+            "x": "28",
+            "two": "42"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84088,
+          "match_nummer": 7,
+          "hemma": "Bristol Rovers",
+          "borta": "Accrington",
+          "liga": "League Two",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "1,92",
+            "x": "3,35",
+            "two": "3,75"
+          },
+          "streckning": {
+            "one": "56",
+            "x": "26",
+            "two": "18"
+          },
+          "val": null,
+          "gardering": []
+        },
+        {
+          "fixture_id": 84091,
+          "match_nummer": 8,
+          "hemma": "Colchester",
+          "borta": "Walsall",
+          "liga": "League Two",
+          "starttid": "2026-03-28T16:00:00+01:00",
+          "odds": {
+            "one": "2,20",
+            "x": "3,05",
+            "two": "3,25"
+          },
+          "streckning": {
+            "one": "37",
+            "x": "33",
+            "two": "30"
+          },
+          "val": null,
+          "gardering": []
+        }
+      ]
+    }
+  ]
+}

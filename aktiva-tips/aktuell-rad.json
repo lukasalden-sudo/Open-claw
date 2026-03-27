@@ -1,0 +1,97 @@
+{
+  "spel": "europatipset",
+  "omgang": "V 13",
+  "stanger": "2026-03-26T20:44:00+01:00",
+  "matcher": [
+    {
+      "nr": 1,
+      "hemma": "Ukraina",
+      "borta": "Sverige",
+      "val": ["X", "2"],
+      "typ": "halvgardering",
+      "odds": { "one": "3.00", "x": "3.20", "two": "2.55" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 2,
+      "hemma": "Polen",
+      "borta": "Albanien",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "1.67", "x": "3.75", "two": "6.25" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 3,
+      "hemma": "Danmark",
+      "borta": "Nordmakedonien",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "1.30", "x": "5.80", "two": "11.50" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 4,
+      "hemma": "Tjeckien",
+      "borta": "Irland",
+      "val": ["1", "X", "2"],
+      "typ": "helgardering",
+      "odds": { "one": "2.00", "x": "3.50", "two": "4.00" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 5,
+      "hemma": "Italien",
+      "borta": "Nordirland",
+      "val": ["1", "X", "2"],
+      "typ": "helgardering",
+      "odds": { "one": "1.29", "x": "5.60", "two": "13.00" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 6,
+      "hemma": "Wales",
+      "borta": "Bosnien & Hercegovina",
+      "val": ["1", "X"],
+      "typ": "halvgardering",
+      "odds": { "one": "1.87", "x": "3.55", "two": "4.80" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 7,
+      "hemma": "Slovakien",
+      "borta": "Kosovo",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "2.08", "x": "3.30", "two": "4.10" },
+      "tid": "20:45"
+    },
+    {
+      "nr": 8,
+      "hemma": "Brasilien",
+      "borta": "Frankrike",
+      "val": ["1", "X", "2"],
+      "typ": "helgardering",
+      "odds": { "one": "2.95", "x": "3.70", "two": "2.38" },
+      "tid": "21:00"
+    },
+    {
+      "nr": 9,
+      "hemma": "Colombia",
+      "borta": "Kroatien",
+      "val": ["X"],
+      "typ": "singel",
+      "odds": { "one": "2.40", "x": "3.35", "two": "3.10" },
+      "tid": "00:30"
+    },
+    {
+      "nr": 10,
+      "hemma": "Nya Kaledonien",
+      "borta": "Jamaica",
+      "val": ["2"],
+      "typ": "singel",
+      "odds": { "one": "30.00", "x": "13.00", "two": "1.04" },
+      "tid": "04:00"
+    }
+  ]
+}

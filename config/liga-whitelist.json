@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "beskrivning": "Statisk lista med liga-ID:n för API-Football. Skapas en gång. Ändras bara om nya ligor tillkommer i stryktipset/europatipset/topptipset.",
+    "anrop_per_fredag": 11
+  },
+  "ligor": [
+    { "id": 39,  "namn": "Premier League",     "land": "England" },
+    { "id": 40,  "namn": "Championship",        "land": "England" },
+    { "id": 41,  "namn": "English League 1",   "land": "England" },
+    { "id": 42,  "namn": "English League 2",   "land": "England" },
+    { "id": 43,  "namn": "English National League", "land": "England" },
+    { "id": 140, "namn": "La Liga",             "land": "Spanien" },
+    { "id": 78,  "namn": "Bundesliga",          "land": "Tyskland" },
+    { "id": 135, "namn": "Serie A",             "land": "Italien" },
+    { "id": 61,  "namn": "Ligue 1",             "land": "Frankrike" },
+    { "id": 62,  "namn": "Ligue 2",             "land": "Frankrike" },
+    { "id": 63,  "namn": "National Frankrike", "land": "Frankrike" },
+    { "id": 179, "namn": "Scottish Premiership", "land": "Skottland" },
+    { "id": 2,   "namn": "Champions League",    "land": "Europa" },
+    { "id": 3,   "namn": "Europa League",       "land": "Europa" },
+    { "id": 113, "namn": "Allsvenskan",         "land": "Sverige" },
+    { "id": 1,   "namn": "VM-kval Europa",      "land": "Europa" },
+    { "id": 4,   "namn": "EM-kval",             "land": "Europa" }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "produkt": "stryktipset",
+  "omgang": "Stryktipset v 13, stänger 2026-03-28 15:59",
+  "spelstopp": "2026-03-28T15:59:00+01:00",
+  "omsattning": "692852,00",
+  "jackpot": null,
+  "hamtad": "2026-03-25T12:06:17.195860",
+  "matcher": [
+    {
+      "fixture_id": 84084,
+      "match_nummer": 1,
+      "hemma": "Blackpool",
+      "borta": "Burton",
+      "liga": "League One",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,28",
+        "x": "3,40",
+        "two": "3,00"
+      },
+      "startodds": {
+        "one": "2,28",
+        "x": "3,40",
+        "two": "3,00"
+      },
+      "streckning": {
+        "one": "53",
+        "x": "23",
+        "two": "24"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84082,
+      "match_nummer": 2,
+      "hemma": "Exeter",
+      "borta": "Leyton Orient",
+      "liga": "League One",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,38",
+        "x": "3,40",
+        "two": "2,88"
+      },
+      "startodds": {
+        "one": "2,38",
+        "x": "3,40",
+        "two": "2,88"
+      },
+      "streckning": {
+        "one": "44",
+        "x": "25",
+        "two": "31"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84081,
+      "match_nummer": 3,
+      "hemma": "Reading",
+      "borta": "Wigan",
+      "liga": "League One",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,15",
+        "x": "3,30",
+        "two": "3,35"
+      },
+      "startodds": {
+        "one": "2,15",
+        "x": "3,30",
+        "two": "3,35"
+      },
+      "streckning": {
+        "one": "52",
+        "x": "23",
+        "two": "25"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84083,
+      "match_nummer": 4,
+      "hemma": "Stockport",
+      "borta": "Wimbledon",
+      "liga": "League One",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "1,58",
+        "x": "4,00",
+        "two": "5,60"
+      },
+      "startodds": {
+        "one": "1,58",
+        "x": "4,00",
+        "two": "5,60"
+      },
+      "streckning": {
+        "one": "53",
+        "x": "23",
+        "two": "24"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84085,
+      "match_nummer": 5,
+      "hemma": "Wycombe",
+      "borta": "Port Vale",
+      "liga": "League One",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "1,60",
+        "x": "3,90",
+        "two": "5,50"
+      },
+      "startodds": {
+        "one": "1,60",
+        "x": "3,90",
+        "two": "5,50"
+      },
+      "streckning": {
+        "one": "52",
+        "x": "24",
+        "two": "24"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84086,
+      "match_nummer": 6,
+      "hemma": "Barnet",
+      "borta": "Cambridge",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,55",
+        "x": "3,10",
+        "two": "2,70"
+      },
+      "startodds": {
+        "one": "2,55",
+        "x": "3,10",
+        "two": "2,70"
+      },
+      "streckning": {
+        "one": "40",
+        "x": "26",
+        "two": "34"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84088,
+      "match_nummer": 7,
+      "hemma": "Bristol Rovers",
+      "borta": "Accrington",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "1,92",
+        "x": "3,35",
+        "two": "3,75"
+      },
+      "startodds": {
+        "one": "1,92",
+        "x": "3,35",
+        "two": "3,75"
+      },
+      "streckning": {
+        "one": "51",
+        "x": "24",
+        "two": "25"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84091,
+      "match_nummer": 8,
+      "hemma": "Colchester",
+      "borta": "Walsall",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,20",
+        "x": "3,05",
+        "two": "3,25"
+      },
+      "startodds": {
+        "one": "2,20",
+        "x": "3,05",
+        "two": "3,25"
+      },
+      "streckning": {
+        "one": "44",
+        "x": "27",
+        "two": "29"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84087,
+      "match_nummer": 9,
+      "hemma": "Crawley Town",
+      "borta": "Gillingham",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,35",
+        "x": "3,35",
+        "two": "2,75"
+      },
+      "startodds": {
+        "one": "2,35",
+        "x": "3,35",
+        "two": "2,75"
+      },
+      "streckning": {
+        "one": "42",
+        "x": "27",
+        "two": "31"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84092,
+      "match_nummer": 10,
+      "hemma": "Crewe",
+      "borta": "Oldham",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,35",
+        "x": "3,20",
+        "two": "2,85"
+      },
+      "startodds": {
+        "one": "2,35",
+        "x": "3,20",
+        "two": "2,85"
+      },
+      "streckning": {
+        "one": "43",
+        "x": "27",
+        "two": "30"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84090,
+      "match_nummer": 11,
+      "hemma": "Newport",
+      "borta": "Shrewsbury",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,63",
+        "x": "3,10",
+        "two": "2,55"
+      },
+      "startodds": {
+        "one": "2,63",
+        "x": "3,10",
+        "two": "2,55"
+      },
+      "streckning": {
+        "one": "42",
+        "x": "26",
+        "two": "32"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84089,
+      "match_nummer": 12,
+      "hemma": "Salford",
+      "borta": "Milton Keynes Dons",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "2,70",
+        "x": "3,25",
+        "two": "2,43"
+      },
+      "startodds": {
+        "one": "2,70",
+        "x": "3,25",
+        "two": "2,43"
+      },
+      "streckning": {
+        "one": "41",
+        "x": "26",
+        "two": "33"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84093,
+      "match_nummer": 13,
+      "hemma": "Swindon",
+      "borta": "Fleetwood",
+      "liga": "League Two",
+      "starttid": "2026-03-28T16:00:00+01:00",
+      "odds": {
+        "one": "1,98",
+        "x": "3,35",
+        "two": "3,50"
+      },
+      "startodds": {
+        "one": "1,98",
+        "x": "3,35",
+        "two": "3,50"
+      },
+      "streckning": {
+        "one": "52",
+        "x": "26",
+        "two": "22"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    }
+  ]
+}

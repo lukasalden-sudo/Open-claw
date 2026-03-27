@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "beskrivning": "Förhands-observationer per match. Grok fyller på fredagen med rådata. Haiku plockar härifrån på onsdagen och fredagen.",
+    "regel": "En post per match per helg. Rensas efter varje helg."
+  },
+  "matcher": []
+}

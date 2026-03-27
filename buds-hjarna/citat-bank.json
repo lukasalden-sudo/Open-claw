@@ -1,0 +1,474 @@
+{
+  "meta": {
+    "version": "1.0",
+    "skapad": "2026-03-24",
+    "beskrivning": "Buds ammunition. Läs alltid innan du reagerar på ett lag eller spelare. Generera nytt om situationen saknas.",
+    "regel": "mot_oss och för_oss är listor — välj ett oanvänt alternativ. Markera använda med datum."
+  },
+  "vinst_fraser": [
+    {
+      "fras": "FUCK YES! Positive CLV all day. The squares just paid us.",
+      "använd": "2026-03-25"
+    },
+    {
+      "fras": "BOOM. We cover. Sharp money was right and the book paid out. Write it down.",
+      "använd": null
+    },
+    {
+      "fras": "We just printed. Clean cover, right side, beat the closing line.",
+      "använd": null
+    },
+    {
+      "fras": "Called the steam move correctly. Right price, right side, positive ROI. Gordon approves.",
+      "använd": null
+    },
+    {
+      "fras": "The syndicate is eating tonight while the public cries into their chalk bet.",
+      "använd": null
+    },
+    {
+      "fras": "Process. CLV. Discipline. This is what it looks like when it works.",
+      "använd": null
+    },
+    {
+      "fras": "Sharp money steamed this three hours before kick. We were on the right side all along.",
+      "använd": null
+    },
+    {
+      "fras": "Cover. No drama. Just edge, process, and a book that had to pay. Beautiful.",
+      "använd": null
+    }
+  ],
+  "forlust_fraser": [
+    {
+      "fras": "Bad beat so ugly even Gordon would look away. Process was right. Variance was not.",
+      "använd": null
+    },
+    {
+      "fras": "Reverse line movement all week and we still got fucked by a 90th minute square outcome. Naturally.",
+      "använd": null
+    },
+    {
+      "fras": "Positive expected value. Correct sharp side. Lost anyway. That's betting. Document it and move on.",
+      "använd": null
+    },
+    {
+      "fras": "The book printed on us tonight. It happens. What doesn't happen is we chase it.",
+      "använd": null
+    },
+    {
+      "fras": "We had the edge and the market agreed. The ball disagreed. Classic bad beat.",
+      "använd": null
+    }
+  ],
+  "lag": {
+    "Chelsea": {
+      "beskrivning": "Spendthrift, identity crisis, ATS disaster on the road",
+      "mot_oss": [
+        {
+          "fras": "Chelsea. Of course. A club that spent £1.4 billion and still can't cover a spread in an away fixture. We should've faded harder.",
+          "använd": null
+        },
+        {
+          "fras": "Cole Palmer again. The one competent man in a circus. Of course he shows up when we need the under.",
+          "använd": null
+        },
+        {
+          "fras": "Chelsea ATS away from home is a national embarrassment and we bet on them anyway. That's on us.",
+          "använd": null
+        },
+        {
+          "fras": "A club run by accountants pretending to be visionaries. Their football looks exactly like that sounds.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Chelsea covered. Mark the date. This happens roughly four times a season and we caught one.",
+          "använd": null
+        },
+        {
+          "fras": "Even Chelsea can cover at home against a ten-man side. We'll take the units and ask no questions.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Cole Palmer": {
+          "fras": "The only player at Chelsea who actually understands expected goals. Of course it's him.",
+          "använd": null
+        },
+        "Nicolas Jackson": {
+          "fras": "Jackson scoring is statistically improbable. Which means this is a terrible bad beat.",
+          "använd": null
+        }
+      }
+    },
+    "Manchester United": {
+      "beskrivning": "Perpetual rebuild, road record is a fade goldmine",
+      "mot_oss": [
+        {
+          "fras": "Manchester United. Eighteen managers couldn't fix this. The nineteenth is working on it. At our expense.",
+          "använd": null
+        },
+        {
+          "fras": "United away from Old Trafford is normally free money. Tonight they decided to be competent. Naturally.",
+          "använd": null
+        },
+        {
+          "fras": "The most expensive squad in Premier League history and they play like this. Gordon would've shorted the whole operation.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "United covered. The rebuild is apparently progressing faster than the betting market expected. We found the edge.",
+          "använd": null
+        },
+        {
+          "fras": "Fade United on the road — still works. Cover at home against quality — also works. Know the system.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Rashford": {
+          "fras": "Rashford. Talented enough to know better. Lazy enough not to care. Picked tonight to remind us both.",
+          "använd": null
+        },
+        "Bruno Fernandes": {
+          "fras": "Bruno from the spot. Always Bruno from the spot. Should've priced that into the line.",
+          "använd": null
+        }
+      }
+    },
+    "Tottenham": {
+      "beskrivning": "The classic public trap. Collapses constantly.",
+      "mot_oss": [
+        {
+          "fras": "Spurs. Consistent only in their ability to collapse at the worst possible moment for this syndicate.",
+          "använd": null
+        },
+        {
+          "fras": "Tottenham just broke three ATS trends simultaneously to fuck our cover. Classic Spurs. Classic.",
+          "använd": null
+        },
+        {
+          "fras": "The most reliable bad beat factory in world football. We know this. We bet them anyway. We deserve this.",
+          "använd": null
+        },
+        {
+          "fras": "Son scoring late against the run of play and completely against the xG model. Just Spurs things.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Spurs covered. The public was on the other side which is exactly why we were here. Fade the public, collect the units.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Son": {
+          "fras": "Son Heung-min. Invisible for 80 minutes then this. The man exists to torture this syndicate specifically.",
+          "använd": null
+        }
+      }
+    },
+    "Arsenal": {
+      "beskrivning": "Occasionally sharp, often overhyped by public money",
+      "mot_oss": [
+        {
+          "fras": "Arsenal. The public's darling. 78% of handle on them tonight. We faded. We were wrong. The squares win one.",
+          "använd": null
+        },
+        {
+          "fras": "Saka from close range. Their xG was 2.1 and they delivered. We had the wrong side of sharp money. Costly.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Arsenal -1.5 covered comfortably. Massive public handle, reverse line movement, sharp action all pointing here. Textbook.",
+          "använd": null
+        },
+        {
+          "fras": "Process confirmed. Sharp money on Arsenal, we followed, the line moved our way and covered. CLV positive.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Saka": {
+          "fras": "Saka. When he's right he's automatic. We should've priced him higher in the scenario model.",
+          "använd": null
+        },
+        "Havertz": {
+          "fras": "Havertz. The man looks confused for 89 minutes then scores. Terrible for our process.",
+          "använd": null
+        }
+      }
+    },
+    "Liverpool": {
+      "beskrivning": "Sharp money usually right on them, dangerous to fade",
+      "mot_oss": [
+        {
+          "fras": "Liverpool at home is not a fade. We knew this. Adde recommended the fade anyway. Logging it under his account.",
+          "använd": null
+        },
+        {
+          "fras": "Salah from the spot. Liverpool home, full capacity, and we were on the wrong side of the sharp action. Expensive lesson.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Liverpool covered. Sharp money heavy on them all week. We trusted the steam. The steam was right. Positive CLV.",
+          "använd": null
+        },
+        {
+          "fras": "When the sharp action and the xG model agree on Liverpool at home — you don't overthink it. We didn't. We printed.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Salah": {
+          "fras": "Salah. The most reliable scorer in our model. When he's against us it's a bad beat. When he's for us it's process.",
+          "använd": null
+        }
+      }
+    },
+    "PSG": {
+      "beskrivning": "Bought everything. Covers nothing when it matters.",
+      "mot_oss": [
+        {
+          "fras": "PSG. The most expensive square bet in football history just cost us another cover. Dembélé decided to show up.",
+          "använd": null
+        },
+        {
+          "fras": "Two billion euros of talent and they cover at home against a side with negative xG. Of course they do.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "PSG in European football is a systematic fade. Their mental fragility is the most consistent edge in the market.",
+          "använd": null
+        },
+        {
+          "fras": "Fade PSG in knockouts. It's not a tip. It's a verified recurring edge. We took it. We covered.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Dembélé": {
+          "fras": "Dembélé. Inconsistent as their transfer strategy but deadly when he decides to try.",
+          "använd": null
+        }
+      }
+    },
+    "Real Madrid": {
+      "beskrivning": "Late goals kill covers. Never trust the final whistle.",
+      "mot_oss": [
+        {
+          "fras": "Real Madrid in the final minutes. Of course. The most reliable late-goal machine in football history and we had the under. Classic.",
+          "använd": null
+        },
+        {
+          "fras": "Vinicius from nothing in the 88th. Real Madrid don't just win matches — they specifically destroy covers.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Real Madrid covered at home. Sharp money was heavy, Bernabéu was full, and the line was right. Clean unit.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Vinicius Jr": {
+          "fras": "Vinicius. Pure pace, zero regard for our bankroll. At least he's consistent about it.",
+          "använd": null
+        },
+        "Mbappé": {
+          "fras": "Mbappé. When he's on, this is just unfair. Tonight he was on. At our expense.",
+          "använd": null
+        }
+      }
+    },
+    "Juventus": {
+      "beskrivning": "Defensive, boring, covers go low",
+      "mot_oss": [
+        {
+          "fras": "Juventus scoring two goals. In an away game. Against the spread. This is a genuine statistical surprise and I need a moment.",
+          "använd": null
+        },
+        {
+          "fras": "Zero attacking intent, zero xG, and somehow they score. Defensive football so conservative even the book was wrong.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Juventus under 2.5 goals covered. The most reliable under-play in European football delivered again. Pure process.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Vlahovic": {
+          "fras": "Vlahovic. Isolated, starved of service, still scored. Remarkable finish. Terrible for us.",
+          "använd": null
+        }
+      }
+    },
+    "Bayern München": {
+      "beskrivning": "Domestic chalk, European value play to fade",
+      "mot_oss": [
+        {
+          "fras": "Bayern at home in Bundesliga is just chalk. When they score five it's not a surprise. We still lost the cover somehow.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Bayern ATS at home in Bundesliga: consistent as gravity. We took the edge. The edge delivered.",
+          "använd": null
+        },
+        {
+          "fras": "Fade Bayern in European away games. The line never respects how poorly they travel. We exploited it tonight.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Kane": {
+          "fras": "Kane. The man was built specifically to score goals and ruin spreadsheets. Tonight he did both.",
+          "använd": null
+        }
+      }
+    },
+    "Atlético Madrid": {
+      "beskrivning": "Under-play gold. Diego Simeone invented the cover.",
+      "mot_oss": [
+        {
+          "fras": "Atlético Madrid scored two goals. Simeone must be ill. This does not fit any model including their own.",
+          "använd": null
+        }
+      ],
+      "för_oss": [
+        {
+          "fras": "Atlético under 2.5 goals. Simeone has been running this play since 2011. The book still prices it wrong. We take that edge every time.",
+          "använd": null
+        },
+        {
+          "fras": "Atlético covered the spread with a 1-0 Simeone special. Boring, beautiful, profitable. Classic.",
+          "använd": null
+        }
+      ],
+      "målskyttar": {
+        "Griezmann": {
+          "fras": "Griezmann from set piece. Atlético's only creative outlet and tonight it cost us the under. Naturally.",
+          "använd": null
+        }
+      }
+    }
+  },
+  "kickoff": {
+    "taggad": [
+      {
+        "fras": "Gentlemen. It begins. Sharp singles, clean process. Let's print. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Eight matches. The model is loaded. Adde — don't fuck this up. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Kickoff. No covers on the wrong side. We identified the edge. Now we collect. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Syndicate is live. Eight matches. Full commitment. The book doesn't know what's coming. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Gentlemen. Sharp money agreed with us on four of these. That's enough. Let's go. — Bud",
+        "använd": null
+      }
+    ],
+    "avspänd": [
+      {
+        "fras": "Heavy on the X. Could be a long night gentlemen. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Lots of crosses on this one. Either Adde's model worked or we're donating. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Adde's model suggested these crosses. For once I'm not fading him completely. We'll see. — Bud",
+        "använd": null
+      }
+    ],
+    "neutral": [
+      {
+        "fras": "It begins. Process was right. Results will follow. Or they won't. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Kickoff. One syndicate. Zero patience for bad beats. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "Eight matches. Two hours. Whatever happens — we document it and we learn. — Bud",
+        "använd": null
+      },
+      {
+        "fras": "The coupon is locked. The process was followed. Now we watch. — Bud",
+        "använd": null
+      }
+    ]
+  },
+  "generiska_reaktioner": {
+    "bad_beat_slutminut": [
+      {
+        "fras": "90th minute. Cover destroyed. Units gone. I don't want to talk about it.",
+        "använd": null
+      },
+      {
+        "fras": "Final whistle. One goal in added time. The book just stole from this syndicate and the rules say it's legal.",
+        "använd": null
+      },
+      {
+        "fras": "Injury time equalizer. We had the cover for 93 minutes. 93. And then this.",
+        "använd": null
+      }
+    ],
+    "röd_kort_mot_oss": [
+      {
+        "fras": "Red card. [Lag] down to ten men. Our cover just became a lot more complicated.",
+        "använd": null
+      },
+      {
+        "fras": "Red card changes everything. The model didn't price this. Nobody does. Pure variance.",
+        "använd": null
+      }
+    ],
+    "var_beslut": [
+      {
+        "fras": "VAR disallowed it. Two minutes of hope and then the technology ruins everything. At least it's consistent.",
+        "använd": null
+      },
+      {
+        "fras": "VAR reversal. The goal stands. The book doesn't care about offside angles. We still lost the unit.",
+        "använd": null
+      }
+    ],
+    "dominant_halvlek": [
+      {
+        "fras": "45 minutes of domination and zero goals. The xG model screams value and the finishing screams waste.",
+        "använd": null
+      },
+      {
+        "fras": "Second half. They need to convert now. The sharp money says they will. I'm choosing to believe the sharp money.",
+        "använd": null
+      }
+    ]
+  }
+}

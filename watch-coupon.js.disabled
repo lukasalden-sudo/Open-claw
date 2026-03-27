@@ -1,0 +1,153 @@
+#!/usr/bin/env node
+/**
+ * watch-coupon.js
+ * 
+ * Bevakar ~/Sportbot/aktiva-tips/aktuell-rad.json
+ * Skickar Booked-svar via Telegram när filen uppdateras
+ */
+
+const fs = require("fs");
+const https = require("https");
+const path = require("path");
+
+const CONFIG = {
+  botToken: "8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ",
+  lukasId: 1925082628,
+  radFile: "/Users/lukas/Sportbot/aktiva-tips/aktuell-rad.json"
+};
+
+let lastUpdate = 0;
+
+const sendTelegramMessage = (text) => {
+  return new Promise((resolve, reject) => {
+    const message = {
+      chat_id: CONFIG.lukasId,
+      text: text
+    };
+
+    const payload = JSON.stringify(message);
+    const options = {
+      hostname: "api.telegram.org",
+      path: `/bot${CONFIG.botToken}/sendMessage`,
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Content-Length": payload.length
+      },
+      timeout: 5000
+    };
+
+    const req = https.request(options, (res) => {
+      let data = "";
+      res.on("data", (chunk) => (data += chunk));
+      res.on("end", () => {
+        try {
+          const response = JSON.parse(data);
+          if (response.ok) {
+            console.log(`[watch-coupon] ✅ Sent to Telegram`);
+            resolve();
+          } else {
+            console.error(`[watch-coupon] Telegram error: ${response.description}`);
+            reject(new Error(response.description));
+          }
+        } catch (e) {
+          reject(e);
+        }
+      });
+    });
+
+    req.on("error", (e) => {
+      console.error(`[watch-coupon] Network error: ${e.message}`);
+      reject(e);
+    });
+
+    req.on("timeout", () => {
+      console.error("[watch-coupon] Telegram timeout");
+      req.destroy();
+      reject(new Error("Telegram timeout"));
+    });
+
+    req.write(payload);
+    req.end();
+  });
+};
+
+const formatCouponResponse = (couponData) => {
+  if (!couponData || !couponData.matcher) {
+    return "Booked. Failed to parse coupon. — Bud";
+  }
+
+  const matcher = couponData.matcher;
+  const singlar = matcher.filter((m) => m.typ === "singel").length;
+  const halvgarderingar = matcher.filter((m) => m.typ === "halvgardering").length;
+  const helgarderingar = matcher.filter((m) => m.typ === "helgardering").length;
+
+  let comment = "";
+  if (helgarderingar >= 3) {
+    comment = "Three full covers. Either genius or degenerate.";
+  } else if (halvgarderingar >= 2) {
+    comment = "Hedging. Smart or weak? Too early to tell.";
+  } else if (singlar === matcher.length) {
+    comment = "All singles. Balls or stupidity.";
+  } else {
+    comment = "Mixed ticket. This syndicate is alive.";
+  }
+
+  let response = `Booked. ${comment} — Bud\n\n`;
+  response += `📊 RAD INLÄST — TOPPTIPSET\n`;
+  response += `✅ 0 rätt | ⚽ 0 igång | 🕐 ${matcher.length} väntar | 🛡️ ${singlar} singlar, ${halvgarderingar} halvgarderingar, ${helgarderingar} helgarderingar\n\n`;
+
+  matcher.forEach((m) => {
+    const symbols = ["1", "X", "2"]
+      .map((tecken) => {
+        if (m.val.includes(tecken)) return `🟩${tecken}`;
+        return `⬜${tecken}`;
+      })
+      .join("·");
+    const val = m.val.join("");
+    response += `${m.nr} ${m.hemma} - ${m.borta} ${symbols} ${val} 🕐 ${m.tid}\n`;
+  });
+
+  return response;
+};
+
+const handleFileChange = async () => {
+  try {
+    // Debounce: ignorera multipla ändringar inom 2 sekunder
+    const now = Date.now();
+    if (now - lastUpdate < 2000) {
+      return;
+    }
+    lastUpdate = now;
+
+    console.log(`[watch-coupon] File changed, reading...`);
+
+    // Läs filen
+    const couponData = JSON.parse(fs.readFileSync(CONFIG.radFile, "utf8"));
+
+    // Formatera svar
+    const response = formatCouponResponse(couponData);
+
+    // Skicka via Telegram
+    await sendTelegramMessage(response);
+  } catch (error) {
+    console.error(`[watch-coupon] Error: ${error.message}`);
+  }
+};
+
+console.log(`[watch-coupon] Starting watcher on ${CONFIG.radFile}`);
+
+// Bevakas filen
+fs.watch(CONFIG.radFile, (eventType, filename) => {
+  if (eventType === "change") {
+    handleFileChange();
+  }
+});
+
+console.log(`[watch-coupon] Watcher running. Press Ctrl+C to stop.`);
+
+// Håll processen igång
+process.on("SIGINT", () => {
+  console.log(`\n[watch-coupon] Stopped.`);
+  process.exit(0);
+});

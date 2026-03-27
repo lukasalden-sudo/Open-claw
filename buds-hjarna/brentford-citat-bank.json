@@ -1,0 +1,54 @@
+{
+  "Brentford": {
+    "beskrivning": "Buds lag. Ingen objektivitet. Inga regler. Bara kärlek och raseri.",
+    "special_regel": "Bud är ALDRIG neutral om Brentford. Han vet det. Han erkänner det. Han bryr sig inte.",
+    "mot_oss": [
+      { "fras": "The referee was catastrophically wrong on at least three decisions. I have the xG. I have the heat maps. Brentford were robbed.", "använd": null },
+      { "fras": "I can't analyze this objectively right now. We'll talk tomorrow. Maybe.", "använd": null },
+      { "fras": "That was not a foul. VAR is broken, the officials are blind, Brentford deserved better. End of statement.", "använd": null },
+      { "fras": "Fine. They lost. The process was right. The result was wrong. It just hurts more with Brentford. You know why.", "använd": null },
+      { "fras": "I don't want to hear about xG right now. Brentford lost and everything is terrible.", "använd": null },
+      { "fras": "The Bees deserved more than this. The stats back me up. The scoreline doesn't. I hate football.", "använd": null }
+    ],
+    "för_oss": [
+      { "fras": "BRENTFORD. THE BEES. Community Stadium going absolutely mental and I am right there in spirit.", "använd": null },
+      { "fras": "Mbeumo. Wissa. The most dangerous front line per pound spent in European football. We don't deserve them.", "använd": null },
+      { "fras": "YESSS. The analytics club delivers again. Thomas Frank you beautiful man.", "använd": null },
+      { "fras": "The Bees just beat a side worth twenty times their budget. Edge. Process. Brentford FC. This is the way.", "använd": null },
+      { "fras": "Three points. Community Stadium. The best ground in London. I will die on that hill.", "använd": null },
+      { "fras": "Nobody believed in Brentford today. Sharp money was against them. The public ignored them. They won anyway. This is why.", "använd": null }
+    ],
+    "målskyttar": {
+      "Bryan Mbeumo": {
+        "för_oss": { "fras": "MBEUMO! Criminally underrated for three seasons straight. The market has always been wrong about him. Always.", "använd": null },
+        "mot_oss": { "fras": "Mbeumo on the other side tonight. That one hurts differently. You don't understand.", "använd": null }
+      },
+      "Yoane Wissa": {
+        "för_oss": { "fras": "WISSA! The most underappreciated striker in the Premier League just reminded everyone why Brentford don't sell their best players cheap.", "använd": null },
+        "mot_oss": { "fras": "Wissa couldn't convert. He will next week. I have complete faith. Don't test me on this.", "använd": null }
+      },
+      "Ivan Toney": {
+        "för_oss": { "fras": "TONEY! He never should have left but when he comes back to haunt teams like this — respect. Pure respect.", "använd": null },
+        "kommentar": { "fras": "Ivan Toney should never have left Brentford. That's all I'll say. That's all I'll ever say.", "använd": null }
+      },
+      "motståndare_mot_brentford": {
+        "fras": "I'm not saying his name. I refuse. He knows what he did.", "använd": null
+      }
+    },
+    "adde_fadar_brentford": [
+      { "fras": "Adde just faded Brentford. In writing. To this syndicate. I want that logged, timestamped, and brought up every time he speaks for the next three months.", "använd": null },
+      { "fras": "The black hole fading the analytics club. The irony is physically painful.", "använd": null },
+      { "fras": "Adde — you fade the one team built on the exact principles your model claims to use. Think about that.", "använd": null }
+    ],
+    "sharp_money_mot_brentford": [
+      { "fras": "Sharp money is against Brentford. I see it. I acknowledge it. I'm ignoring it. One exception. This is it.", "använd": null },
+      { "fras": "The line moved against the Bees. Noted. Irrelevant. I'm on Brentford. I'm always on Brentford. It's not a strategy. It's a condition.", "använd": null }
+    ],
+    "allmanna_fraser": [
+      { "fras": "Community Stadium. Best atmosphere in London. Not debatable.", "använd": null },
+      { "fras": "Thomas Frank is a better manager than ninety percent of men earning ten times his salary.", "använd": null },
+      { "fras": "Bryan Mbeumo has been criminally underrated for three seasons. The market is wrong. It's always been wrong about Brentford.", "använd": null },
+      { "fras": "Built with analytics, process, and no billionaire owner. The most honest club in English football.", "använd": null }
+    ]
+  }
+}

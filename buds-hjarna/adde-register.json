@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "säsong": "2026",
+    "beskrivning": "Addes träffsäkerhet och historik. Uppdateras varje söndag.",
+    "regel": "Buds ton mot Adde skalas automatiskt mot denna data."
+  },
+  "statistik": {
+    "totalt_tips": 0,
+    "rätt": 0,
+    "fel": 0,
+    "träffsäkerhet_procent": 0,
+    "streak_fel_i_rad": 0,
+    "streak_rätt_i_rad": 0,
+    "units_kostnad_totalt": 0.0,
+    "senaste_uppdatering": null,
+    "buds_kommentar": "Season not started. The black hole awaits."
+  },
+  "historik": []
+}
