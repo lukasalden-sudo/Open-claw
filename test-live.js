@@ -81,22 +81,47 @@ function send(text, parseMode) {
 }
 
 (async () => {
-  // Simulering A
-  const a = booking.displayFromRadFile(simA);
-  console.log('══════ SIMULERING A — PRE-MATCH ══════');
-  console.log(a.card);
-  console.log('\nSignatur:', a.signatur);
-  console.log('\nSkickar A till Telegram...');
-  await send(a.card, 'HTML');
-  await send(a.signatur);
-
-  console.log('\n══════ SIMULERING B — MIX LIVE ══════');
+  console.log('══════ SIMULERING B — MIX LIVE ══════');
   const b = booking.displayFromRadFile(simB);
   console.log(b.card);
   console.log('\nSignatur:', b.signatur);
   console.log('\nSkickar B till Telegram...');
   await send(b.card, 'HTML');
   await send(b.signatur);
+
+  // ── Simulering C: Schema utan bokad rad (Europatipset) ──
+  console.log('\n══════ SIMULERING C — SCHEMA UTAN RAD ══════');
+  let euroSchema;
+  try {
+    euroSchema = JSON.parse(fs.readFileSync('/Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json', 'utf8'));
+  } catch(e) {
+    console.log('Kunde inte läsa schema-europatipset.json:', e.message);
+    console.log('\nDone.');
+    return;
+  }
+
+  const simC = {
+    spel: 'europatipset',
+    omgang: euroSchema.omgang,
+    stanger: euroSchema.spelstopp,
+    matcher: euroSchema.matcher.map(m => ({
+      nr: m.match_nummer,
+      hemma: m.hemma,
+      borta: m.borta,
+      val: [],
+      typ: null,
+      status: 'PRE',
+      starttid: m.starttid,
+      tid: m.starttid
+    }))
+  };
+
+  const c = booking.displayFromRadFile(simC);
+  console.log(c.card);
+  console.log('\nSignatur:', c.signatur);
+  console.log('\nSkickar C till Telegram...');
+  await send(c.card, 'HTML');
+  await send(c.signatur);
 
   console.log('\nDone.');
 })();

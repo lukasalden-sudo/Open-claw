@@ -227,6 +227,25 @@ function formatStanger(isoString) {
  }
 }
 
+// Tid-kolumn för PRE-matcher: idag → "16:00", annan dag → "Sö"
+function formatPreTime(m) {
+ const iso = m.starttid || m.tid || '';
+ if (/^\d{4}-\d{2}-\d{2}/.test(iso)) {
+  const d = new Date(iso);
+  if (!isNaN(d.getTime())) {
+   const now = new Date();
+   const sameDay = d.getFullYear() === now.getFullYear()
+    && d.getMonth() === now.getMonth()
+    && d.getDate() === now.getDate();
+   if (sameDay) {
+    return d.toTimeString().slice(0, 5);
+   }
+   return ['Sö','Må','Ti','On','To','Fr','Lö'][d.getDay()];
+  }
+ }
+ return m.tid || '';
+}
+
 // Bygger den slutliga radvisningen efter match 13
 function buildFinalDisplay() {
  const { spel, omgang, stanger, booked } = bookingState;
@@ -544,30 +563,29 @@ function displayFromRadFile(radData) {
  header += `Stänger ${formatStanger(stanger)}\n\n`;
  header += `🎯 ${ratt} rätt | ⚽ ${live} igång | 🕐 ${pre} väntar\n`;
  // Kolumnrubrik — 1 X 2 ovanför symbolerna
- // nr(2) + ". "(2) + lag(24) + " " + val(5) + " " + tid(5) + " " = 40 tecken före symboler
- header += `${''.padEnd(40)}1 X 2\n\n`;
+ // nr(2) + ". "(2) + lag(24) + " " + val(5) + " " + col3(8) + " " = 43 tecken före symboler
+ header += `${''.padEnd(43)}1 X 2\n\n`;
 
  const lines = matcher.map((m) => {
-  const nr = String(m.nr).padStart(2);
-  const val = formatValDisplay(m.val).padEnd(5);
+  const nr = String(m.nr || m.match_nummer || '').padStart(2);
+  const hasVal = m.val && m.val.length > 0;
+  const val = hasVal ? formatValDisplay(m.val).padEnd(5) : '-    ';
   const st = (m.status || 'PRE').toUpperCase();
   const result = scoreToResult(m.score);
-  const syms = formatSymbols(m.val, st, result);
+  const syms = hasVal ? formatSymbols(m.val, st, result) : '⚪⚪⚪';
 
   let col3, suffix;
   if (st === 'FT') {
-   col3 = (m.score || '').padEnd(5);
+   col3 = (m.score || '').padEnd(8);
    suffix = ' 🔒';
   } else if (st === 'LIVE') {
-   col3 = (m.score || '').padEnd(5);
+   col3 = (m.score || '').padEnd(8);
    suffix = '';
   } else {
-   col3 = m.tid ? m.tid.padEnd(5) : '     ';
+   col3 = formatPreTime(m).padEnd(8);
    suffix = ' 🕐';
   }
 
-  // Dynamisk lagförkortning: nr(2)+". "(2)+lag+' '+val(5)+' '+col3(5) <= 40
-  // lag max = 40 - 2 - 2 - 1 - 5 - 1 - 5 = 24
   const teams = padTeams(m.hemma, m.borta, 24);
 
   let line = `${nr}. ${teams} ${val} ${col3} ${syms}${suffix}`;

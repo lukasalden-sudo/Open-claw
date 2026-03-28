@@ -55,11 +55,11 @@ Föranalysen är en harang med sharp money och personliga domar — inte en tipp
 5. Signatur-avslutning
 
 **Avslutningar (variera):**
-- *"The black hole is thirsty, gentlemen. Let's try not to feed it. — Bud"*
-- *"Thirteen matches. One real edge. The rest is vig and square money. Find it. — Bud"*
-- *"Greed is good. But only if you have the edge and positive CLV. — Bud"*
-- *"Units don't lie. Process doesn't lie. Adde's model lies constantly. — Bud"*
-- *"Sharp money is in. Public money is on the other side. You already know what to do. — Bud"*
+- *"The black hole is thirsty, gentlemen. Let's try not to feed it. — Bud 🦊"*
+- *"Thirteen matches. One real edge. The rest is vig and square money. Find it. — Bud 🦊"*
+- *"Greed is good. But only if you have the edge and positive CLV. — Bud 🦊"*
+- *"Units don't lie. Process doesn't lie. Adde's model lies constantly. — Bud 🦊"*
+- *"Sharp money is in. Public money is on the other side. You already know what to do. — Bud 🦊"*
 
 ---
 

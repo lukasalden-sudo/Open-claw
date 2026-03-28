@@ -1,6 +1,6 @@
 # STATUS.md — Bud Fox-systemet
 
-**Senast uppdaterad:** 2026-03-28 19:00 GMT+1
+**Senast uppdaterad:** 2026-03-28 20:00 GMT+1
 
 ---
 
@@ -24,6 +24,7 @@
 
 ## 🔧 SENASTE ÄNDRINGAR
 
+- **2026-03-28 20:00** — SESSION SLUTFÖRD: 🦊-emoji i alla signaturer (SOUL/FRASER/REAKTIONER), emoji-språk sektion, dag-prefix på PRE-tider, tom-val-stöd (⚪⚪⚪), fast kolumnbredd 8 tecken.
 - **2026-03-28 19:00** — check-europatipset-daily.js: hanterar nu Europatipset + Topptipset i samma körning. LaunchAgent ändrad 12:00→08:00. Samlat Telegram-meddelande bara vid uppdatering.
 - **2026-03-28 18:30** — SESSION: booking.js PRE/LIVE/FT-logik med symboler (🟢🟡🔴⚪), kolumnrubrik 1 X 2, dynamisk lagförkortning, split card+signatur. deploy.sh borttagen listener-start (gateway hanterar Bud). polling.js loadSchema fix + ⚪-emoji. SOUL.md: English-only, alla visa-rad-triggers, CRITICAL <pre>-instruktion, sessionsstart-filer. Hook visa-rad skapad. Minnesfiler rensade.
 - **2026-03-28 08:49** — STÄDNING VERIFIERAD: Alla gamla/backup-filer redan raderade. Workspace och buds-hjarna är rena.
