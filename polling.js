@@ -185,24 +185,24 @@ function getTeamBet(matchNr, result) {
  *
  * Pre-match (result === null):
  * 🟡 = spelade tecken (osäkra, ingen match har startat)
- * ⬜ = ospelda tecken
+ * ⚪ = ospelda tecken
  *
  * Live (result = aktuellt resultat, matchStatus = 'LIVE'):
  * 🟢 = spelade tecken som matchar aktuellt resultat (rätt just nu)
  * 🟡 = spelade tecken som INTE matchar (fel just nu, men match pågår)
  * 🔴 = ospelat tecken som matchar aktuellt resultat (vi är ute)
- * ⬜ = ospelda tecken som inte matchar
+ * ⚪ = ospelda tecken som inte matchar
  *
  * Avgjord (matchStatus = 'FT'):
  * 🎯 = spelat tecken som matchar slutresultatet (rätt)
  * 🔴 = ospelat tecken som matchar slutresultatet (vi missade)
- * ⬜ = tecken utan relevans
+ * ⚪ = tecken utan relevans
  * 🔒 visas i meddelanderaden (inte i formatRow)
  *
  * @param {string[]} val - Spelade tecken, t.ex. ["1","2"]
  * @param {string} result - Aktuellt/slutligt resultat: "1", "X", "2" eller null
  * @param {string} matchStatus - "PRE" | "LIVE" | "FT"
- * @returns {string} - Symbolrad + valkolumn, t.ex. "🟢1·🟡X·⬜2 1/X"
+ * @returns {string} - Symbolrad + valkolumn, t.ex. "🟢1·🟡X·⚪2 1/X"
  */
 function formatRow(val, typ, result, matchStatus = 'FT') {
  const signs = ['1', 'X', '2'];
@@ -213,20 +213,20 @@ function formatRow(val, typ, result, matchStatus = 'FT') {
 
  if (matchStatus === 'PRE' || result === null) {
  // Ingen match har startat — allt är osäkert
- return played ? `🟡${s}` : `⬜${s}`;
+ return played ? `🟡${s}` : `⚪${s}`;
  }
 
  if (matchStatus === 'LIVE') {
  if (played && isResult) return `🟢${s}`; // Vi är rätt just nu
  if (played && !isResult) return `🟡${s}`; // Vi spelar men fel just nu
  if (!played && isResult) return `🔴${s}`; // Vi är ute (missat resultat)
- return `⬜${s}`;
+ return `⚪${s}`;
  }
 
  // FT — avgjord
  if (played && isResult) return `🎯${s}`; // Rätt!
  if (!played && isResult) return `🔴${s}`; // Ute
- return `⬜${s}`;
+ return `⚪${s}`;
  });
 
  return symbols.join('·') + ' ' + val.join('/');
@@ -308,9 +308,8 @@ function checkMatch(matchNr, fixtureId) {
 
 function loadSchema() {
  try {
- const schema = JSON.parse(fs.readFileSync(CONFIG.schemaFile));
- return schema.matcher || [];
- } catch(e) { return []; }
+ return JSON.parse(fs.readFileSync(CONFIG.schemaFile));
+ } catch(e) { return { matcher: [] }; }
 }
 
 function startPolling() {

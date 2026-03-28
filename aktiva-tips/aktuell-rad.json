@@ -1,97 +1,212 @@
 {
-  "spel": "europatipset",
-  "omgang": "V 13",
-  "stanger": "2026-03-26T20:44:00+01:00",
+  "spel": "stryktipset",
+  "omgang": "Stryktipset v 13, stänger 2026-03-28 15:59",
+  "stanger": null,
   "matcher": [
     {
       "nr": 1,
-      "hemma": "Ukraina",
-      "borta": "Sverige",
-      "val": ["X", "2"],
+      "hemma": "Blackpool",
+      "borta": "Burton",
+      "val": [
+        "1",
+        "2"
+      ],
       "typ": "halvgardering",
-      "odds": { "one": "3.00", "x": "3.20", "two": "2.55" },
-      "tid": "20:45"
+      "odds": {
+        "one": "2,28",
+        "x": "3,40",
+        "two": "3,00"
+      },
+      "tid": ""
     },
     {
       "nr": 2,
-      "hemma": "Polen",
-      "borta": "Albanien",
-      "val": ["1"],
-      "typ": "singel",
-      "odds": { "one": "1.67", "x": "3.75", "two": "6.25" },
-      "tid": "20:45"
+      "hemma": "Exeter",
+      "borta": "Leyton Orient",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "2,38",
+        "x": "3,40",
+        "two": "2,88"
+      },
+      "tid": ""
     },
     {
       "nr": 3,
-      "hemma": "Danmark",
-      "borta": "Nordmakedonien",
-      "val": ["1"],
+      "hemma": "Reading",
+      "borta": "Wigan",
+      "val": [
+        "1"
+      ],
       "typ": "singel",
-      "odds": { "one": "1.30", "x": "5.80", "two": "11.50" },
-      "tid": "20:45"
+      "odds": {
+        "one": "2,15",
+        "x": "3,30",
+        "two": "3,35"
+      },
+      "tid": ""
     },
     {
       "nr": 4,
-      "hemma": "Tjeckien",
-      "borta": "Irland",
-      "val": ["1", "X", "2"],
-      "typ": "helgardering",
-      "odds": { "one": "2.00", "x": "3.50", "two": "4.00" },
-      "tid": "20:45"
+      "hemma": "Stockport",
+      "borta": "Wimbledon",
+      "val": [
+        "2"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "1,58",
+        "x": "4,00",
+        "two": "5,60"
+      },
+      "tid": ""
     },
     {
       "nr": 5,
-      "hemma": "Italien",
-      "borta": "Nordirland",
-      "val": ["1", "X", "2"],
-      "typ": "helgardering",
-      "odds": { "one": "1.29", "x": "5.60", "two": "13.00" },
-      "tid": "20:45"
+      "hemma": "Wycombe",
+      "borta": "Port Vale",
+      "val": [
+        "1",
+        "X"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1,60",
+        "x": "3,90",
+        "two": "5,50"
+      },
+      "tid": ""
     },
     {
       "nr": 6,
-      "hemma": "Wales",
-      "borta": "Bosnien & Hercegovina",
-      "val": ["1", "X"],
-      "typ": "halvgardering",
-      "odds": { "one": "1.87", "x": "3.55", "two": "4.80" },
-      "tid": "20:45"
+      "hemma": "Barnet",
+      "borta": "Cambridge",
+      "val": [
+        "X"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,55",
+        "x": "3,10",
+        "two": "2,70"
+      },
+      "tid": ""
     },
     {
       "nr": 7,
-      "hemma": "Slovakien",
-      "borta": "Kosovo",
-      "val": ["1"],
-      "typ": "singel",
-      "odds": { "one": "2.08", "x": "3.30", "two": "4.10" },
-      "tid": "20:45"
+      "hemma": "Bristol Rovers",
+      "borta": "Accrington",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1,92",
+        "x": "3,35",
+        "two": "3,75"
+      },
+      "tid": ""
     },
     {
       "nr": 8,
-      "hemma": "Brasilien",
-      "borta": "Frankrike",
-      "val": ["1", "X", "2"],
-      "typ": "helgardering",
-      "odds": { "one": "2.95", "x": "3.70", "two": "2.38" },
-      "tid": "21:00"
+      "hemma": "Colchester",
+      "borta": "Walsall",
+      "val": [
+        "1"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,20",
+        "x": "3,05",
+        "two": "3,25"
+      },
+      "tid": ""
     },
     {
       "nr": 9,
-      "hemma": "Colombia",
-      "borta": "Kroatien",
-      "val": ["X"],
-      "typ": "singel",
-      "odds": { "one": "2.40", "x": "3.35", "two": "3.10" },
-      "tid": "00:30"
+      "hemma": "Crawley Town",
+      "borta": "Gillingham",
+      "val": [
+        "1",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "2,35",
+        "x": "3,35",
+        "two": "2,75"
+      },
+      "tid": ""
     },
     {
       "nr": 10,
-      "hemma": "Nya Kaledonien",
-      "borta": "Jamaica",
-      "val": ["2"],
+      "hemma": "Crewe",
+      "borta": "Oldham",
+      "val": [
+        "X"
+      ],
       "typ": "singel",
-      "odds": { "one": "30.00", "x": "13.00", "two": "1.04" },
-      "tid": "04:00"
+      "odds": {
+        "one": "2,35",
+        "x": "3,20",
+        "two": "2,85"
+      },
+      "tid": ""
+    },
+    {
+      "nr": 11,
+      "hemma": "Newport",
+      "borta": "Shrewsbury",
+      "val": [
+        "X"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,63",
+        "x": "3,10",
+        "two": "2,55"
+      },
+      "tid": ""
+    },
+    {
+      "nr": 12,
+      "hemma": "Salford",
+      "borta": "Milton Keynes Dons",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "2,70",
+        "x": "3,25",
+        "two": "2,43"
+      },
+      "tid": ""
+    },
+    {
+      "nr": 13,
+      "hemma": "Swindon",
+      "borta": "Fleetwood",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "1,98",
+        "x": "3,35",
+        "two": "3,50"
+      },
+      "tid": ""
     }
   ]
 }

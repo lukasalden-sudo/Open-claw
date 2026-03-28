@@ -1,301 +1,121 @@
 {
   "produkt": "europatipset",
-  "omgang": "Europatipset v 13, stänger 2026-03-26 20:44",
-  "spelstopp": "2026-03-26T20:44:00+01:00",
-  "omsattning": "684291,00",
+  "omgang": "Europatipset v 13, stänger 2026-03-29 14:59",
+  "spelstopp": "2026-03-29T14:59:00+02:00",
+  "omsattning": "226398,00",
   "jackpot": null,
-  "hamtad": "2026-03-25T12:06:17.442454",
+  "hamtad": "2026-03-27T20:02:41.548Z",
   "matcher": [
     {
-      "fixture_id": 83753,
+      "fixture_id": 83865,
       "match_nummer": 1,
-      "hemma": "Ukraina",
-      "borta": "Sverige",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "3,00",
-        "x": "3,20",
-        "two": "2,55"
-      },
-      "startodds": {
-        "one": "2,95",
-        "x": "3,25",
-        "two": "2,55"
-      },
-      "streckning": {
-        "one": "27",
-        "x": "26",
-        "two": "47"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83758,
-      "match_nummer": 2,
-      "hemma": "Polen",
-      "borta": "Albanien",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "1,67",
-        "x": "3,75",
-        "two": "6,25"
-      },
-      "startodds": {
-        "one": "1,67",
-        "x": "3,80",
-        "two": "5,80"
-      },
-      "streckning": {
-        "one": "74",
-        "x": "16",
-        "two": "10"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83762,
-      "match_nummer": 3,
-      "hemma": "Danmark",
-      "borta": "Nordmakedonien",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "1,30",
-        "x": "5,80",
-        "two": "11,50"
-      },
-      "startodds": {
-        "one": "1,36",
-        "x": "5,10",
-        "two": "9,50"
-      },
-      "streckning": {
-        "one": "87",
-        "x": "8",
-        "two": "5"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83760,
-      "match_nummer": 4,
-      "hemma": "Tjeckien",
-      "borta": "Irland",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "2,00",
-        "x": "3,50",
-        "two": "4,00"
-      },
-      "startodds": {
-        "one": "2,04",
-        "x": "3,45",
-        "two": "3,95"
-      },
-      "streckning": {
-        "one": "48",
-        "x": "32",
-        "two": "20"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83754,
-      "match_nummer": 5,
-      "hemma": "Italien",
-      "borta": "Nordirland",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "1,29",
-        "x": "5,60",
-        "two": "13,00"
-      },
-      "startodds": {
-        "one": "1,32",
-        "x": "5,20",
-        "two": "11,50"
-      },
-      "streckning": {
-        "one": "85",
-        "x": "10",
-        "two": "5"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83757,
-      "match_nummer": 6,
-      "hemma": "Wales",
-      "borta": "Bosnien & Hercegovina",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "1,87",
-        "x": "3,55",
-        "two": "4,80"
-      },
-      "startodds": {
-        "one": "1,93",
-        "x": "3,45",
-        "two": "4,40"
-      },
-      "streckning": {
-        "one": "52",
-        "x": "28",
-        "two": "20"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83761,
-      "match_nummer": 7,
-      "hemma": "Slovakien",
-      "borta": "Kosovo",
-      "liga": "VM-kval, Europa",
-      "starttid": "2026-03-26T20:45:00+01:00",
-      "odds": {
-        "one": "2,08",
-        "x": "3,30",
-        "two": "4,10"
-      },
-      "startodds": {
-        "one": "2,00",
-        "x": "3,30",
-        "two": "4,25"
-      },
-      "streckning": {
-        "one": "53",
-        "x": "27",
-        "two": "20"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83764,
-      "match_nummer": 8,
-      "hemma": "Brasilien",
+      "hemma": "Colombia",
       "borta": "Frankrike",
       "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-26T21:00:00+01:00",
+      "starttid": "2026-03-29T21:00:00+02:00",
       "odds": {
-        "one": "2,95",
-        "x": "3,70",
-        "two": "2,38"
+        "one": "4,60",
+        "x": "4,10",
+        "two": "1,74"
       },
       "startodds": {
-        "one": "3,15",
-        "x": "3,65",
-        "two": "2,25"
-      },
-      "streckning": {
-        "one": "37",
-        "x": "28",
-        "two": "35"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83765,
-      "match_nummer": 9,
-      "hemma": "Colombia",
-      "borta": "Kroatien",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-27T00:30:00+01:00",
-      "odds": {
-        "one": "2,40",
-        "x": "3,35",
-        "two": "3,10"
-      },
-      "startodds": {
-        "one": "2,43",
-        "x": "3,00",
-        "two": "3,05"
-      },
-      "streckning": {
-        "one": "45",
-        "x": "27",
-        "two": "28"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83766,
-      "match_nummer": 10,
-      "hemma": "England",
-      "borta": "Uruguay",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-27T20:45:00+01:00",
-      "odds": {
-        "one": "1,52",
+        "one": "4,80",
         "x": "4,20",
-        "two": "7,50"
-      },
-      "startodds": {
-        "one": "1,49",
-        "x": "4,30",
-        "two": "6,00"
+        "two": "1,70"
       },
       "streckning": {
-        "one": "79",
+        "one": "15",
+        "x": "22",
+        "two": "63"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83874,
+      "match_nummer": 2,
+      "hemma": "Litauen",
+      "borta": "Georgien",
+      "liga": "Internationella vänskapsmatcher",
+      "starttid": "2026-03-29T15:00:00+02:00",
+      "odds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "startodds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "streckning": {
+        "one": "25",
+        "x": "29",
+        "two": "46"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83868,
+      "match_nummer": 3,
+      "hemma": "Djurgården",
+      "borta": "Växj��",
+      "liga": "DamAllsvenskan",
+      "starttid": "2026-03-29T15:00:00+02:00",
+      "odds": {
+        "one": "1,56",
+        "x": "4,00",
+        "two": "4,60"
+      },
+      "startodds": {
+        "one": "1,56",
+        "x": "4,00",
+        "two": "4,60"
+      },
+      "streckning": {
+        "one": "80",
         "x": "14",
+        "two": "6"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83871,
+      "match_nummer": 4,
+      "hemma": "Hammarby",
+      "borta": "Rosengård",
+      "liga": "DamAllsvenskan",
+      "starttid": "2026-03-29T16:00:00+02:00",
+      "odds": {
+        "one": "1,43",
+        "x": "4,30",
+        "two": "5,75"
+      },
+      "startodds": {
+        "one": "1,43",
+        "x": "4,30",
+        "two": "5,75"
+      },
+      "streckning": {
+        "one": "81",
+        "x": "12",
         "two": "7"
       },
       "tio_tidningar": {
@@ -307,26 +127,116 @@
       "gardering": []
     },
     {
-      "fixture_id": 83768,
-      "match_nummer": 11,
-      "hemma": "Nederländerna",
-      "borta": "Norge",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-27T20:45:00+01:00",
+      "fixture_id": 83877,
+      "match_nummer": 5,
+      "hemma": "Cultural Leonesa",
+      "borta": "FC Andorra",
+      "liga": "La Liga 2",
+      "starttid": "2026-03-29T16:15:00+02:00",
       "odds": {
-        "one": "1,70",
-        "x": "4,10",
-        "two": "4,90"
+        "one": "2,33",
+        "x": "3,40",
+        "two": "2,95"
       },
       "startodds": {
-        "one": "1,79",
-        "x": "3,65",
+        "one": "2,38",
+        "x": "3,30",
+        "two": "2,90"
+      },
+      "streckning": {
+        "one": "33",
+        "x": "32",
+        "two": "35"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83876,
+      "match_nummer": 6,
+      "hemma": "Real Zaragoza",
+      "borta": "Racing Santander",
+      "liga": "La Liga 2",
+      "starttid": "2026-03-29T18:30:00+02:00",
+      "odds": {
+        "one": "2,80",
+        "x": "3,35",
+        "two": "2,45"
+      },
+      "startodds": {
+        "one": "2,80",
+        "x": "3,35",
+        "two": "2,45"
+      },
+      "streckning": {
+        "one": "33",
+        "x": "24",
+        "two": "43"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83867,
+      "match_nummer": 7,
+      "hemma": "Almería",
+      "borta": "Real Sociedad B",
+      "liga": "La Liga 2",
+      "starttid": "2026-03-29T21:00:00+02:00",
+      "odds": {
+        "one": "1,61",
+        "x": "3,95",
+        "two": "5,40"
+      },
+      "startodds": {
+        "one": "1,61",
+        "x": "3,95",
+        "two": "5,40"
+      },
+      "streckning": {
+        "one": "73",
+        "x": "16",
+        "two": "11"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 83873,
+      "match_nummer": 8,
+      "hemma": "Paranaense",
+      "borta": "Botafogo RJ",
+      "liga": "Brasileiro Serie A",
+      "starttid": "2026-03-30T00:30:00+02:00",
+      "odds": {
+        "one": "2,04",
+        "x": "3,40",
         "two": "4,10"
       },
+      "startodds": {
+        "one": "2,00",
+        "x": "3,60",
+        "two": "4,00"
+      },
       "streckning": {
-        "one": "58",
-        "x": "21",
-        "two": "21"
+        "one": "53",
+        "x": "30",
+        "two": "17"
       },
       "tio_tidningar": {
         "one": null,
@@ -337,26 +247,116 @@
       "gardering": []
     },
     {
-      "fixture_id": 83770,
+      "fixture_id": 83880,
+      "match_nummer": 9,
+      "hemma": "Kap Verde",
+      "borta": "Finland",
+      "liga": "FIFA Series",
+      "starttid": "2026-03-30T05:00:00+02:00",
+      "odds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "startodds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "streckning": {
+        "one": "32",
+        "x": "26",
+        "two": "42"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84305,
+      "match_nummer": 10,
+      "hemma": "Nya Zeeland",
+      "borta": "Chile",
+      "liga": "FIFA Series",
+      "starttid": "2026-03-30T08:15:00+02:00",
+      "odds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "startodds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "streckning": {
+        "one": "15",
+        "x": "20",
+        "two": "65"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84291,
+      "match_nummer": 11,
+      "hemma": "Trinidad och Tobago",
+      "borta": "Gabon",
+      "liga": "FIFA Series",
+      "starttid": "2026-03-30T12:00:00+02:00",
+      "odds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "startodds": {
+        "one": "0",
+        "x": "0",
+        "two": "0"
+      },
+      "streckning": {
+        "one": "52",
+        "x": "31",
+        "two": "17"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84290,
       "match_nummer": 12,
-      "hemma": "Schweiz",
-      "borta": "Tyskland",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-27T20:45:00+01:00",
+      "hemma": "Uzbekistan",
+      "borta": "Venezuela",
+      "liga": "FIFA Series",
+      "starttid": "2026-03-30T16:00:00+02:00",
       "odds": {
-        "one": "3,10",
-        "x": "3,45",
-        "two": "2,35"
+        "one": "0",
+        "x": "0",
+        "two": "0"
       },
       "startodds": {
-        "one": "3,30",
-        "x": "3,40",
-        "two": "2,10"
+        "one": "0",
+        "x": "0",
+        "two": "0"
       },
       "streckning": {
-        "one": "17",
-        "x": "25",
-        "two": "58"
+        "one": "18",
+        "x": "23",
+        "two": "59"
       },
       "tio_tidningar": {
         "one": null,
@@ -367,26 +367,26 @@
       "gardering": []
     },
     {
-      "fixture_id": 83767,
+      "fixture_id": 83878,
       "match_nummer": 13,
-      "hemma": "Grekland",
-      "borta": "Paraguay",
+      "hemma": "Tyskland",
+      "borta": "Ghana",
       "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-27T20:00:00+01:00",
+      "starttid": "2026-03-30T20:45:00+02:00",
       "odds": {
-        "one": "1,98",
-        "x": "3,55",
-        "two": "3,95"
+        "one": "1,28",
+        "x": "6,40",
+        "two": "10,50"
       },
       "startodds": {
-        "one": "2,10",
-        "x": "3,15",
-        "two": "3,20"
+        "one": "1,29",
+        "x": "6,10",
+        "two": "10,00"
       },
       "streckning": {
-        "one": "46",
-        "x": "29",
-        "two": "25"
+        "one": "83",
+        "x": "11",
+        "two": "6"
       },
       "tio_tidningar": {
         "one": null,

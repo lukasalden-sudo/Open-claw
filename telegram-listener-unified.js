@@ -13,6 +13,7 @@ try {
 
 const CONFIG = {
   botToken: "8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ",
+  gordonToken: "8666289906:AAHe3KSNmWlNpDW-IYLGG57g3J-2-K6POfQ",
   lukasId: 1925082628,
   couponPath: "/Users/lukas/Sportbot/aktiva-tips/coupon.jpg",
   radFile: "/Users/lukas/Sportbot/aktiva-tips/aktuell-rad.json",
@@ -189,55 +190,4 @@ async function processImage() {
   }
 }
 
-async function main() {
-  console.log("[listener] Starting Telegram polling...");
-  
-  while (true) {
-    try {
-      const updates = await getUpdates();
-      
-      for (const update of updates) {
-        CONFIG.lastUpdateId = update.update_id;
-        
-        if (!update.message) continue;
-        if (update.message.from.id !== CONFIG.lukasId) continue;
-        
-        // Textmeddelanden — radbokning
-        if (update.message.text) {
-          const handled = await booking.processMessage(update.message.text);
-          if (handled) continue;
-        }
-        
-        // Check if message contains photo
-        if (update.message.photo && update.message.photo.length > 0) {
-          console.log("[listener] ✅ Photo detected, downloading...");
-          
-          try {
-            const bestPhoto = update.message.photo[update.message.photo.length - 1];
-            await downloadFile(bestPhoto.file_id);
-            console.log("[listener] ✅ Photo saved");
-            
-            // Process image in background (don't wait)
-            processImage().then(() => {
-              console.log("[listener] ✅ image-reader.js succeeded, JSON ready");
-            }).catch((err) => {
-              console.error("[listener] Background processing failed:", err.message);
-            });
-            
-            // Don't wait for processImage — continue polling immediately
-          } catch (error) {
-            console.error("[listener] Error downloading photo:", error.message);
-          }
-        }
-      }
-      
-      // Poll every 2 seconds
-      await new Promise((resolve) => setTimeout(resolve, 2000));
-    } catch (error) {
-      console.error("[listener] Error:", error.message);
-      await new Promise((resolve) => setTimeout(resolve, 5000));
-    }
-  }
-}
-
-main();
+module.exports = { CONFIG, sendBookedResponse, processImage, downloadFile };

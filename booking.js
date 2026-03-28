@@ -143,30 +143,87 @@ function formatValDisplay(val) {
  return val.join('/');
 }
 
-// Symbolrad för en match — 🟡 för spelade tecken, ⬜ för ospelda (pre-match)
-function formatSymbols(val) {
- return ['1', 'X', '2']
- .map(s => val.includes(s) ? `🟡${s}` : `⬜${s}`)
- .join('·');
+// Symbolrad — tre emojis, ingen text
+// PRE:  🟡=spelat, ⚪=ospelat
+// LIVE: 🟢=spelat+matchar, 🟡=spelat+ej match, 🔴=ospelat+matchar, ⚪=övrigt
+// FT:   🟢=spelat+matchar, 🔴=ospelat+matchar, ⚪=övrigt
+function formatSymbols(val, status, result) {
+ const signs = ['1', 'X', '2'];
+ if (!status || status === 'PRE') {
+  return signs.map(s => val.includes(s) ? '🟡' : '⚪').join('');
+ }
+ if (status === 'LIVE') {
+  return signs.map(s => {
+   const played = val.includes(s);
+   const matches = s === result;
+   if (played && matches) return '🟢';
+   if (played && !matches) return '🟡';
+   if (!played && matches) return '🔴';
+   return '⚪';
+  }).join('');
+ }
+ // FT
+ return signs.map(s => {
+  const played = val.includes(s);
+  const matches = s === result;
+  if (played && matches) return '🟢';
+  if (!played && matches) return '🔴';
+  return '⚪';
+ }).join('');
 }
 
-// Kolumnbredd för lagnamn — paddas för att hålla grafiken rak
-function padTeams(hemma, borta, width = 24) {
- const name = `${hemma} - ${borta}`;
- return name.padEnd(width);
+// Förkorta lagnamn enligt FORMAT.md: max 18 tecken
+function shortenTeam(name) {
+ if (!name) return '';
+ let s = name;
+ s = s.replace(/\bUnited\b/g, 'Utd');
+ s = s.replace(/\bRovers\b/g, 'R.');
+ s = s.replace(/\bTown\b/g, '');
+ s = s.replace(/\bCity\b/g, 'C.');
+ s = s.replace(/\bWanderers\b/g, 'W.');
+ s = s.replace(/\bAthletic\b/g, 'Ath.');
+ s = s.replace(/\bAlexandra\b/g, 'Alex');
+ s = s.replace(/\bCounty\b/g, 'Co.');
+ s = s.replace(/\bMilton Keynes Dons\b/g, 'MK Dons');
+ s = s.trim().replace(/\s+/g, ' ');
+ if (s.length > 18) s = s.slice(0, 18).trim();
+ return s;
+}
+
+// Kolumnbredd för lagnamn — dynamisk bortalag-förkortning om > maxLen
+function padTeams(hemma, borta, maxLen = 24) {
+ let h = shortenTeam(hemma);
+ let b = shortenTeam(borta);
+ let name = `${h} - ${b}`;
+ // Om för långt — korta bortalaget från slutet, min 3 bokstäver
+ while (name.length > maxLen && b.length > 3) {
+  b = b.slice(0, b.length - 1).trim();
+  name = `${h} - ${b}`;
+ }
+ return name.padEnd(maxLen);
+}
+
+// Extrahera omgångsnummer — "Stryktipset v 13, stänger..." → "13"
+function parseOmgang(omgang) {
+ if (!omgang) return '';
+ const match = String(omgang).match(/\d+/);
+ return match ? match[0] : String(omgang);
 }
 
 // Stänger-datum till läsbart format
 function formatStanger(isoString) {
  if (!isoString) return '';
+ // Om det inte ser ut som ISO-datum, returnera som det är
+ if (!/^\d{4}-\d{2}-\d{2}/.test(isoString)) return String(isoString);
  try {
  const d = new Date(isoString);
+ if (isNaN(d.getTime())) return String(isoString);
  const days = ['söndag', 'måndag', 'tisdag', 'onsdag', 'torsdag', 'fredag', 'lördag'];
  const day = days[d.getDay()];
  const time = d.toTimeString().slice(0, 5);
  return `${time} ${day}`;
  } catch (e) {
- return isoString;
+ return String(isoString);
  }
 }
 
@@ -178,26 +235,25 @@ function buildFinalDisplay() {
  : spel === 'europatipset' ? 'EUROPATIPSET'
  : 'TOPPTIPSET';
 
+ const omgNr = parseOmgang(omgang);
  const total = booked.length;
  const singlar = booked.filter(m => m.typ === 'singel').length;
  const halvgar = booked.filter(m => m.typ === 'halvgardering').length;
  const helgar = booked.filter(m => m.typ === 'helgardering').length;
 
- let header = `📊 ${spelLabel} — OMGÅNG ${omgang}\n`;
+ let header = `<pre>📊 ${spelLabel} — OMGÅNG ${omgNr}\n`;
  header += `Stänger ${formatStanger(stanger)}\n\n`;
  header += `🎯 0 rätt | ⚽ 0 igång | 🕐 ${total} väntar\n\n`;
 
- // Radinnehål
+ // Radinnehål — kolumnordning: nr. lag  val  tid  symboler
  const lines = booked.map((m, i) => {
  const nr = String(m.nr).padStart(2);
  const teams = padTeams(m.hemma, m.borta);
- const syms = formatSymbols(m.val);
  const val = formatValDisplay(m.val).padEnd(5);
- const tid = m.tid ? `🕐 ${m.tid}` : '';
+ const tid = m.tid ? m.tid.padEnd(5) : '     ';
+ const syms = formatSymbols(m.val);
 
- // Radbrytning efter match 3, 6, 10 på stryktipset (13 matcher)
- // Och efter match 3, 6 på europatipset (8 matcher)
- let line = `${nr}. ${teams} ${syms} ${val} ${tid}`;
+ let line = `${nr}. ${teams} ${val} ${tid} ${syms}`;
 
  const breakAfter = spel === 'stryktipset' ? [3, 6, 10]
  : spel === 'europatipset' ? [3, 6]
@@ -221,7 +277,7 @@ function buildFinalDisplay() {
  signatur = `Sharp singles where we have edge, covers where we don't. Let's hunt. — Bud`;
  }
 
- return header + lines.join('\n') + '\n\n' + signatur;
+ return header + lines.join('\n') + '\n\n' + signatur + `</pre>`;
 }
 
 // Spara till aktuell-rad.json
@@ -444,7 +500,106 @@ async function processMessage(text) {
 
 // ─── Export & standalone-körning ──────────────────────────────────────────────
 
-module.exports = { processMessage, resetState };
+// Bygga display direkt från sparad rad (inte från bookingState)
+// Räkna ut result-tecken från score "1-0" → "1", "1-1" → "X", "0-1" → "2"
+function scoreToResult(score) {
+ if (!score) return null;
+ const parts = score.split('-').map(Number);
+ if (parts.length !== 2 || isNaN(parts[0]) || isNaN(parts[1])) return null;
+ if (parts[0] > parts[1]) return '1';
+ if (parts[0] === parts[1]) return 'X';
+ return '2';
+}
+
+function displayFromRadFile(radData) {
+ const { spel, omgang, stanger, matcher } = radData;
+
+ const spelLabel = spel === 'stryktipset' ? 'STRYKTIPSET'
+ : spel === 'europatipset' ? 'EUROPATIPSET'
+ : 'TOPPTIPSET';
+
+ const omgNr = parseOmgang(omgang);
+ const singlar = matcher.filter(m => m.typ === 'singel').length;
+ const halvgar = matcher.filter(m => m.typ === 'halvgardering').length;
+ const helgar = matcher.filter(m => m.typ === 'helgardering').length;
+
+ // Räkna statusar — rätt = LIVE+FT där spelat tecken matchar result
+ let ratt = 0, live = 0, pre = 0;
+ matcher.forEach(m => {
+  const st = (m.status || 'PRE').toUpperCase();
+  if (st === 'FT') {
+   const r = scoreToResult(m.score);
+   if (r && m.val.includes(r)) ratt++;
+  } else if (st === 'LIVE') {
+   live++;
+   const r = scoreToResult(m.score);
+   if (r && m.val.includes(r)) ratt++;
+  } else {
+   pre++;
+  }
+ });
+
+ // Header
+ let header = `<pre>📊 ${spelLabel} — OMGÅNG ${omgNr}\n`;
+ header += `Stänger ${formatStanger(stanger)}\n\n`;
+ header += `🎯 ${ratt} rätt | ⚽ ${live} igång | 🕐 ${pre} väntar\n`;
+ // Kolumnrubrik — 1 X 2 ovanför symbolerna
+ // nr(2) + ". "(2) + lag(24) + " " + val(5) + " " + tid(5) + " " = 40 tecken före symboler
+ header += `${''.padEnd(40)}1 X 2\n\n`;
+
+ const lines = matcher.map((m) => {
+  const nr = String(m.nr).padStart(2);
+  const val = formatValDisplay(m.val).padEnd(5);
+  const st = (m.status || 'PRE').toUpperCase();
+  const result = scoreToResult(m.score);
+  const syms = formatSymbols(m.val, st, result);
+
+  let col3, suffix;
+  if (st === 'FT') {
+   col3 = (m.score || '').padEnd(5);
+   suffix = ' 🔒';
+  } else if (st === 'LIVE') {
+   col3 = (m.score || '').padEnd(5);
+   suffix = '';
+  } else {
+   col3 = m.tid ? m.tid.padEnd(5) : '     ';
+   suffix = ' 🕐';
+  }
+
+  // Dynamisk lagförkortning: nr(2)+". "(2)+lag+' '+val(5)+' '+col3(5) <= 40
+  // lag max = 40 - 2 - 2 - 1 - 5 - 1 - 5 = 24
+  const teams = padTeams(m.hemma, m.borta, 24);
+
+  let line = `${nr}. ${teams} ${val} ${col3} ${syms}${suffix}`;
+
+  const breakAfter = spel === 'stryktipset' ? [3, 6, 10]
+   : spel === 'europatipset' ? [3, 6]
+   : [];
+
+  if (breakAfter.includes(m.nr)) {
+   line += '\n';
+  }
+  return line;
+ });
+
+ const card = header + lines.join('\n') + `</pre>`;
+
+ // Signatur som separat meddelande
+ let signatur = '';
+ if (helgar >= 3) {
+  signatur = `Three full covers. Either genius or degenerate. Let's find out. — Bud`;
+ } else if (halvgar >= 2 && singlar === 0) {
+  signatur = `All hedged. Smart or weak? The book will tell us. — Bud`;
+ } else if (singlar === matcher.length) {
+  signatur = `Thirteen singles. Balls or stupidity. Let's go. — Bud`;
+ } else {
+  signatur = `Sharp singles where we have edge, covers where we don't. Let's hunt. — Bud`;
+ }
+
+ return { card, signatur };
+}
+
+module.exports = { processMessage, resetState, buildFinalDisplay, displayFromRadFile };
 
 // Standalone test — kör direkt med: node booking.js test
 if (require.main === module && process.argv[2] === 'test') {
