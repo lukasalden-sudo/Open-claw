@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
  * check-europatipset-daily.js
- * 
- * Daglig check för nytt Europatipset (kl 12:00)
+ *
+ * Daglig check för Europatipset + Topptipset (kl 08:00)
  * - Hämtar från Svenska Spels API
- * - Jämför med befintlig schema-europatipset.json
- * - Om nytt: ersätter JSON och uppdaterar schema.json
- * - Skickar Telegram-meddelande om nytt
+ * - Jämför med befintlig schema-fil
+ * - Om ny omgång: ersätter hela filen
+ * - Skickar samlat Telegram-meddelande om uppdateringar gjorts
  * - Logg: ~/Sportbot/logg/europatipset-check.log
  */
 
@@ -21,22 +21,27 @@ const expandPath = (p) => p.replace(/^~/, HOME);
 const CONFIG = {
   budToken: '8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ',
   lukasId: 1925082628,
-  euroPaths: {
-    schema: expandPath('~/Sportbot/aktiva-tips/schema-europatipset.json'),
-    generic: expandPath('~/Sportbot/aktiva-tips/schema.json')
-  },
   logFile: expandPath('~/Sportbot/logg/europatipset-check.log'),
-  apiUrl: 'https://api.spela.svenskaspel.se/draw/1/europatipset/draws'
+  spel: [
+    {
+      namn: 'europatipset',
+      label: 'Europatipset',
+      apiUrl: 'https://api.spela.svenskaspel.se/draw/1/europatipset/draws',
+      schemaFile: expandPath('~/Sportbot/aktiva-tips/schema-europatipset.json')
+    },
+    {
+      namn: 'topptipset',
+      label: 'Topptipset',
+      apiUrl: 'https://api.spela.svenskaspel.se/draw/1/topptipset/draws',
+      schemaFile: expandPath('~/Sportbot/aktiva-tips/schema-topptipset.json')
+    }
+  ]
 };
 
-/**
- * Loggning
- */
 function log(msg) {
   const timestamp = new Date().toISOString();
   const logMsg = `[${timestamp}] ${msg}`;
   console.log(logMsg);
-  
   try {
     const dir = path.dirname(CONFIG.logFile);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
@@ -46,34 +51,15 @@ function log(msg) {
   }
 }
 
-/**
- * Hämta Europatipset från Svenska Spel API
- */
-function fetchEuropatipset() {
+function fetchDraws(apiUrl) {
   return new Promise((resolve, reject) => {
-    https.get(CONFIG.apiUrl, { timeout: 10000 }, (res) => {
+    https.get(apiUrl, { timeout: 10000 }, (res) => {
       let data = '';
       res.on('data', chunk => data += chunk);
       res.on('end', () => {
         try {
           const json = JSON.parse(data);
-          const draws = json.draws || [];
-          
-          if (draws.length === 0) {
-            log('INFO: Ingen öppen Europatipset-omgang');
-            resolve(null);
-            return;
-          }
-          
-          const draw = draws[0];
-          if (draw.drawState !== 'Open') {
-            log('INFO: Europatipset-omgång är stängd');
-            resolve(null);
-            return;
-          }
-          
-          log(`INFO: Hämtad Europatipset-omgang: ${draw.regCloseDescription}`);
-          resolve(draw);
+          resolve(json.draws || []);
         } catch(e) {
           reject(new Error(`JSON parse error: ${e.message}`));
         }
@@ -85,16 +71,12 @@ function fetchEuropatipset() {
   });
 }
 
-/**
- * Bygg matcher från draw
- */
 function buildMatches(draw) {
   return (draw.drawEvents || []).map(e => {
     const m = e.match;
     const f = e.svenskaFolket || {};
     const ttt = e.tioTidningarsTips;
     const startOdds = e.startOdds || e.odds;
-    
     return {
       fixture_id: m.matchId,
       match_nummer: e.eventNumber,
@@ -102,21 +84,17 @@ function buildMatches(draw) {
       borta: m.participants[1].name,
       liga: m.league.name,
       starttid: m.matchStart,
-      odds: { 
-        one: e.odds ? e.odds.one : '0', 
-        x: e.odds ? e.odds.x : '0', 
-        two: e.odds ? e.odds.two : '0' 
+      odds: {
+        one: e.odds ? e.odds.one : '0',
+        x: e.odds ? e.odds.x : '0',
+        two: e.odds ? e.odds.two : '0'
       },
-      startodds: { 
-        one: startOdds ? startOdds.one : '0', 
-        x: startOdds ? startOdds.x : '0', 
-        two: startOdds ? startOdds.two : '0' 
+      startodds: {
+        one: startOdds ? startOdds.one : '0',
+        x: startOdds ? startOdds.x : '0',
+        two: startOdds ? startOdds.two : '0'
       },
-      streckning: { 
-        one: f.one || 0, 
-        x: f.x || 0, 
-        two: f.two || 0 
-      },
+      streckning: { one: f.one || 0, x: f.x || 0, two: f.two || 0 },
       tio_tidningar: {
         one: ttt ? ttt.one : null,
         x: ttt ? ttt.x : null,
@@ -128,12 +106,9 @@ function buildMatches(draw) {
   });
 }
 
-/**
- * Bygg schema (samma struktur som hamta-kuponger.py)
- */
-function buildSchema(draw, matches) {
+function buildSchema(produkt, draw, matches) {
   return {
-    produkt: 'europatipset',
+    produkt,
     omgang: draw.regCloseDescription,
     spelstopp: draw.regCloseTime,
     omsattning: draw.currentNetSale,
@@ -143,27 +118,20 @@ function buildSchema(draw, matches) {
   };
 }
 
-/**
- * Läs befintlig schema
- */
-function readExistingSchema() {
+function readExisting(filePath) {
   try {
-    if (!fs.existsSync(CONFIG.euroPaths.schema)) return null;
-    return JSON.parse(fs.readFileSync(CONFIG.euroPaths.schema, 'utf8'));
+    if (!fs.existsSync(filePath)) return null;
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
   } catch(e) {
-    log(`WARN: Kunde inte läsa befintlig schema: ${e.message}`);
+    log(`WARN: Kunde inte läsa ${filePath}: ${e.message}`);
     return null;
   }
 }
 
-/**
- * Spara schema till JSON
- */
 function saveSchema(schema, filePath) {
   try {
     const dir = path.dirname(filePath);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-    
     fs.writeFileSync(filePath, JSON.stringify(schema, null, 2), 'utf8');
     log(`OK: Schema sparad: ${filePath}`);
     return true;
@@ -173,115 +141,90 @@ function saveSchema(schema, filePath) {
   }
 }
 
-/**
- * Skicka Telegram-meddelande
- */
-function sendTelegram(schema) {
-  const jackpot = schema.jackpot ? `${schema.jackpot}` : 'Ingen jackpot';
-  let msg = `<b>🎲 NYT EUROPATIPSET</b>\n`;
-  msg += `<b>${schema.omgang}</b>\n`;
-  msg += `Spelstopp: ${schema.spelstopp.slice(0, 10)} kl ${schema.spelstopp.slice(11, 16)}\n`;
-  msg += `Jackpot: ${jackpot}\n`;
-  msg += `Matcher: ${schema.matcher.length}\n\n`;
-  msg += `<i>Boka med: "boka europa"</i>`;
-  
+function sendTelegram(text) {
   return new Promise((resolve) => {
     const data = JSON.stringify({
       chat_id: CONFIG.lukasId,
-      text: msg,
+      text,
       parse_mode: 'HTML'
     });
-    
-    const options = {
+    const req = https.request({
       hostname: 'api.telegram.org',
       path: `/bot${CONFIG.budToken}/sendMessage`,
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Content-Length': data.length }
-    };
-    
-    const req = https.request(options, (res) => {
+      headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data) }
+    }, (res) => {
       let body = '';
       res.on('data', chunk => body += chunk);
       res.on('end', () => {
         try {
           const json = JSON.parse(body);
-          if (json.ok) {
-            log('OK: Telegram-meddelande skickat');
-            resolve(true);
-          } else {
-            log(`WARN: Telegram error: ${json.description}`);
-            resolve(false);
-          }
-        } catch(e) {
-          log(`ERROR: Telegram parse error: ${e.message}`);
-          resolve(false);
-        }
+          if (json.ok) log('OK: Telegram-meddelande skickat');
+          else log(`WARN: Telegram error: ${json.description}`);
+        } catch(e) {}
+        resolve();
       });
     });
-    
-    req.on('error', (e) => {
-      log(`ERROR: Telegram request error: ${e.message}`);
-      resolve(false);
-    });
-    
+    req.on('error', (e) => { log(`ERROR: Telegram: ${e.message}`); resolve(); });
     req.write(data);
     req.end();
   });
 }
 
-/**
- * Huvudprogram
- */
+async function checkSpel(spel) {
+  log(`Kollar ${spel.label}...`);
+  try {
+    const draws = await fetchDraws(spel.apiUrl);
+    const openDraws = draws.filter(d => d.drawState === 'Open');
+
+    if (openDraws.length === 0) {
+      log(`INFO: Ingen öppen ${spel.label}-omgång`);
+      return null;
+    }
+
+    const draw = openDraws[0];
+    const matches = buildMatches(draw);
+    const newSchema = buildSchema(spel.namn, draw, matches);
+    const existing = readExisting(spel.schemaFile);
+
+    if (existing && existing.omgang === newSchema.omgang) {
+      log(`INFO: Samma omgång redan sparad (${newSchema.omgang})`);
+      return null;
+    }
+
+    log(`ACTION: Nytt ${spel.label}: ${newSchema.omgang}`);
+    if (saveSchema(newSchema, spel.schemaFile)) {
+      return { label: spel.label, omgang: newSchema.omgang, matcher: matches.length };
+    }
+    return null;
+  } catch(e) {
+    log(`ERROR: ${spel.label} — ${e.message}`);
+    return null;
+  }
+}
+
 async function main() {
   log('═════════════════════════════════════════');
-  log('Europatipset daglig check — START');
+  log('Schema-check (Europatipset + Topptipset) — START');
   log('═════════════════════════════════════════');
-  
-  try {
-    // 1. Hämta från API
-    const draw = await fetchEuropatipset();
-    if (!draw) {
-      log('INFO: Ingen åtgärd krävs');
-      return;
-    }
-    
-    // 2. Bygg ny schema
-    const matches = buildMatches(draw);
-    const newSchema = buildSchema(draw, matches);
-    
-    // 3. Läs befintlig
-    const existingSchema = readExistingSchema();
-    
-    // 4. Jämför omgång
-    if (existingSchema && existingSchema.omgang === newSchema.omgang) {
-      log(`INFO: Samma omgang redan sparad (${newSchema.omgang}) — ingen ändring`);
-      return;
-    }
-    
-    // 5. Nytt Europatipset — spara
-    log(`ACTION: Nytt Europatipset: ${newSchema.omgang}`);
-    
-    if (!saveSchema(newSchema, CONFIG.euroPaths.schema)) {
-      log('ERROR: Kunde inte spara schema-europatipset.json');
-      return;
-    }
-    
-    // 6. Uppdatera även schema.json (för polling.js)
-    if (!saveSchema(newSchema, CONFIG.euroPaths.generic)) {
-      log('WARN: Kunde inte uppdatera schema.json');
-    }
-    
-    // 7. Skicka Telegram
-    await sendTelegram(newSchema);
-    
-    log('═════════════════════════════════════════');
-    log(`✅ COMPLETE: ${matches.length} matcher från ${newSchema.omgang}`);
-    log('═════════════════════════════════════════');
-    
-  } catch(e) {
-    log(`FATAL: ${e.message}`);
-    process.exit(1);
+
+  const updates = [];
+
+  for (const spel of CONFIG.spel) {
+    const result = await checkSpel(spel);
+    if (result) updates.push(result);
   }
+
+  if (updates.length > 0) {
+    const parts = updates.map(u => `${u.label} ${u.omgang} (${u.matcher} matcher)`);
+    await sendTelegram(`📋 <b>Schema uppdaterat</b>\n${parts.join('\n')}\n\n<i>Boka med "boka europa" / "boka TT"</i>`);
+  } else {
+    log('INFO: Inga uppdateringar — ingen Telegram-notis');
+  }
+
+  log('═════════════════════════════════════════');
+  log(`✅ COMPLETE: ${updates.length} uppdateringar`);
+  log('═════════════════════════════════════════');
 }
 
 main();

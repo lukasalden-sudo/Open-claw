@@ -1,6 +1,6 @@
 # STATUS.md — Bud Fox-systemet
 
-**Senast uppdaterad:** 2026-03-28 18:30 GMT+1
+**Senast uppdaterad:** 2026-03-28 19:00 GMT+1
 
 ---
 
@@ -24,6 +24,7 @@
 
 ## 🔧 SENASTE ÄNDRINGAR
 
+- **2026-03-28 19:00** — check-europatipset-daily.js: hanterar nu Europatipset + Topptipset i samma körning. LaunchAgent ändrad 12:00→08:00. Samlat Telegram-meddelande bara vid uppdatering.
 - **2026-03-28 18:30** — SESSION: booking.js PRE/LIVE/FT-logik med symboler (🟢🟡🔴⚪), kolumnrubrik 1 X 2, dynamisk lagförkortning, split card+signatur. deploy.sh borttagen listener-start (gateway hanterar Bud). polling.js loadSchema fix + ⚪-emoji. SOUL.md: English-only, alla visa-rad-triggers, CRITICAL <pre>-instruktion, sessionsstart-filer. Hook visa-rad skapad. Minnesfiler rensade.
 - **2026-03-28 08:49** — STÄDNING VERIFIERAD: Alla gamla/backup-filer redan raderade. Workspace och buds-hjarna är rena.
 - **2026-03-27 22:23** — DEPLOY: grok-daily.py uppdaterad (daglig rapport → GEKKO_TOKEN, röda triggers → GORDON_TOKEN)
@@ -39,7 +40,7 @@
 
 | Jobb | Schema | Fil | Status |
 |------|--------|-----|--------|
-| **Europatipset-check** | **Dag 12:00** | **check-europatipset-daily.js** | **✅ Ny - Aktiv** |
+| **Schema-check (ET+TT)** | **Dag 08:00** | **check-europatipset-daily.js** | **✅ Uppdaterad - Aktiv** |
 | Trash-talk | Må 00:01 | schedule-trash-talk.js | ✅ Aktiv |
 | Fredagsanalys | Fr 20:00 | friday-analysis.js | ✅ Aktiv |
 | Söndagssummering | Sö 21:00 | sunday-summary.js | ✅ Aktiv |

@@ -1,0 +1,51 @@
+[2026-03-27T20:02:30.288Z] ═════════════════════════════════════════
+[2026-03-27T20:02:30.292Z] Europatipset daglig check — START
+[2026-03-27T20:02:30.293Z] ═════════════════════════════════════════
+[2026-03-27T20:02:30.402Z] INFO: Hämtad Europatipset-omgang: Europatipset v 13, stänger 2026-03-29 14:59
+[2026-03-27T20:02:30.405Z] FATAL: Cannot read properties of null (reading 'one')
+[2026-03-27T20:02:41.454Z] ═════════════════════════════════════════
+[2026-03-27T20:02:41.458Z] Europatipset daglig check — START
+[2026-03-27T20:02:41.458Z] ═════════════════════════════════════════
+[2026-03-27T20:02:41.545Z] INFO: Hämtad Europatipset-omgang: Europatipset v 13, stänger 2026-03-29 14:59
+[2026-03-27T20:02:41.549Z] ACTION: Nytt Europatipset: Europatipset v 13, stänger 2026-03-29 14:59
+[2026-03-27T20:02:41.551Z] OK: Schema sparad: /Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json
+[2026-03-27T20:02:41.552Z] OK: Schema sparad: /Users/lukas/Sportbot/aktiva-tips/schema.json
+[2026-03-27T20:02:41.671Z] OK: Telegram-meddelande skickat
+[2026-03-27T20:02:41.672Z] ═════════════════════════════════════════
+[2026-03-27T20:02:41.672Z] ✅ COMPLETE: 13 matcher från Europatipset v 13, stänger 2026-03-29 14:59
+[2026-03-27T20:02:41.672Z] ═════════════════════════════════════════
+[2026-03-27T20:02:43.405Z] ═════════════════════════════════════════
+[2026-03-27T20:02:43.413Z] Europatipset daglig check — START
+[2026-03-27T20:02:43.414Z] ═════════════════════════════════════════
+[2026-03-27T20:02:43.489Z] INFO: Hämtad Europatipset-omgang: Europatipset v 13, stänger 2026-03-29 14:59
+[2026-03-27T20:02:43.492Z] INFO: Samma omgang redan sparad (Europatipset v 13, stänger 2026-03-29 14:59) — ingen ändring
+[2026-03-28T11:00:02.838Z] ═════════════════════════════════════════
+[2026-03-28T11:00:02.838Z] ═════════════════════════════════════════
+[2026-03-28T11:00:02.902Z] Europatipset daglig check — START
+[2026-03-28T11:00:02.902Z] Europatipset daglig check — START
+[2026-03-28T11:00:02.903Z] ═════════════════════════════════════════
+[2026-03-28T11:00:02.903Z] ═════════════════════════════════════════
+[2026-03-28T11:00:03.011Z] FATAL: unable to get local issuer certificate
+[2026-03-28T11:00:03.011Z] FATAL: unable to get local issuer certificate
+[2026-03-28T18:56:39.119Z] ═════════════════════════════════════════
+[2026-03-28T18:56:39.128Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-28T18:56:39.129Z] ═════════════════════════════════════════
+[2026-03-28T18:56:39.129Z] Kollar Europatipset...
+[2026-03-28T18:56:39.254Z] INFO: Samma omgång redan sparad (Europatipset v 13, stänger 2026-03-29 14:59)
+[2026-03-28T18:56:39.254Z] Kollar Topptipset...
+[2026-03-28T18:56:39.266Z] INFO: Ingen öppen Topptipset-omgång
+[2026-03-28T18:56:39.267Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-28T18:56:39.267Z] ═════════════════════════════════════════
+[2026-03-28T18:56:39.267Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-28T18:56:39.268Z] ═════════════════════════════════════════
+[2026-03-28T18:59:13.031Z] ═════════════════════════════════════════
+[2026-03-28T18:59:13.036Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-28T18:59:13.037Z] ═════════════════════════════════════════
+[2026-03-28T18:59:13.037Z] Kollar Europatipset...
+[2026-03-28T18:59:13.133Z] INFO: Samma omgång redan sparad (Europatipset v 13, stänger 2026-03-29 14:59)
+[2026-03-28T18:59:13.133Z] Kollar Topptipset...
+[2026-03-28T18:59:13.146Z] INFO: Ingen öppen Topptipset-omgång
+[2026-03-28T18:59:13.147Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-28T18:59:13.147Z] ═════════════════════════════════════════
+[2026-03-28T18:59:13.147Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-28T18:59:13.148Z] ═════════════════════════════════════════
