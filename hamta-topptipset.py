@@ -57,9 +57,17 @@ if not draws:
 antal = len(draws)
 print(f"Hittade {antal} omgang(ar)")
 
-# Bygg schema
+# Filtrera: bara omgångar som fortfarande är öppna (stänger efter nu)
+now = datetime.now()
+today = now.strftime("%Y-%m-%d")
+today_draws = [d for d in draws
+               if d["regCloseTime"][:10] == today
+               and datetime.fromisoformat(d["regCloseTime"].replace("+02:00","").replace("+01:00","")) > now]
+print(f"Öppna idag ({today}): {len(today_draws)} av {len(draws)} omgångar")
+
+# Bygg schema (bara dagens)
 omgangar = []
-for draw in draws:
+for draw in today_draws:
     matcher = bygg_matcher(draw)
     omgangar.append({
         "omgang_nr": str(draw["drawNumber"]),
@@ -71,7 +79,7 @@ for draw in draws:
 schema = {
     "produkt": "topptipset",
     "hamtad": datetime.now().isoformat(),
-    "antal_omgangar": antal,
+    "antal_omgangar": len(omgangar),
     "omgangar": omgangar
 }
 
@@ -80,24 +88,6 @@ with open(TOPP_PATH, "w", encoding="utf-8") as f:
     json.dump(schema, f, ensure_ascii=False, indent=2)
 print(f"Sparat: {TOPP_PATH}")
 
-# Skicka ett meddelande per omgang
-# Forst ett sammandrag
-intro = f"TOPPTIPSET - {datetime.now().strftime('%Y-%m-%d')}\n"
-intro += f"Det finns {antal} omgang(ar) idag\n"
-skicka_telegram(BUD_TOKEN, BUD_CHAT_ID, intro)
-
-# Sedan ett meddelande per omgang
-for idx, omg in enumerate(omgangar, 1):
-    msg = f"OMGANG {idx} - {omg['beskrivning']}\n"
-    msg += f"Spelstopp: {omg['spelstopp'][:10]} kl {omg['spelstopp'][11:16]}\n"
-    msg += "=" * 35 + "\n"
-    for m in omg["matcher"]:
-        msg += f"\n{m['match_nummer']}. {m['hemma']} - {m['borta']}\n"
-        msg += f"   {m['liga']} | kl {m['starttid'][11:16]}\n"
-        msg += f"   Odds: 1={m['odds']['one']} X={m['odds']['x']} 2={m['odds']['two']}\n"
-        msg += f"   Streck: {m['streckning']['one']}/{m['streckning']['x']}/{m['streckning']['two']}%\n"
-
-    if skicka_telegram(BUD_TOKEN, BUD_CHAT_ID, msg):
-        print(f"Omgang {idx} skickad till Bud!")
-    else:
-        print(f"FEL: Omgang {idx} misslyckades")
+# Tyst hämtning — ingen Telegram-notis
+# Visa TT på beställning via "tt idag" / "tt imorgon"
+print(f"Klart — {antal} omgångar hämtade (ingen Telegram-notis)")

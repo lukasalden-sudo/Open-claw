@@ -1,16 +1,641 @@
 Bud Fox polling started
-Found 13 betted matches from aktuell-rad.json
-Polling 13 matches (out of 13 total)
-Scheduling match 1 — starts in 1647 min
-Scheduling match 2 — starts in 1287 min
-Scheduling match 3 — starts in 1287 min
-Scheduling match 4 — starts in 1347 min
-Scheduling match 5 — starts in 1362 min
-Scheduling match 6 — starts in 1497 min
-Scheduling match 7 — starts in 1647 min
-Scheduling match 8 — starts in 1857 min
-Scheduling match 9 — starts in 2127 min
-Scheduling match 10 — starts in 2322 min
-Scheduling match 11 — starts in 2547 min
-Scheduling match 12 — starts in 2787 min
-Scheduling match 13 — starts in 3072 min
+[start] topptipset: resolver fixture_id...
+[resolve] 1 unika datum, 8 matcher
+[api] Hämtar fixtures för 2026-04-01...
+[api] 2026-04-01: 266 fixtures
+[resolve] ✅ Match 1: Chelsea-Arsenal WFC → Chelsea W-Arsenal W (id:1525453, 90%)
+[resolve] ✅ Match 2: Burgos-Ceuta → Burgos-AD Ceuta FC (id:1392125, 95%)
+[resolve] ✅ Match 3: Huesca-Cultural Leonesa → Huesca-Cultural Leonesa (id:1392127, 100%)
+[resolve] ✅ Match 4: Racing Santander-Sporting Gijón → Racing Santander-Sporting Gijon (id:1392120, 85%)
+[resolve] ✅ Match 5: Botafogo RJ-Mirassol → Botafogo-Mirassol (id:1492191, 95%)
+[resolve] ✅ Match 6: Internacional-Sao Paulo → Internacional-Sao Paulo (id:1492197, 100%)
+[resolve] ✅ Match 7: Coritiba-Vasco da Gama → Coritiba-Vasco DA Gama (id:1492194, 100%)
+[resolve] ✅ Match 8: Fluminense-Corinthians → Fluminense W-Juventude W (id:1522368, 45%)
+[resolve] Klar: 8 matchade, 0 missade
+[start] topptipset: 8 matcher, 8 med fixture_id
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (4/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (8/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (12/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (16/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (20/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (24/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (28/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (32/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (36/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (40/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (44/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (48/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (52/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (56/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (60/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (64/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (68/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (72/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (76/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (80/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (84/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] 4 matcher pollat (88/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 4 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)
+[poll] Ingen rad — väntar
+[poll] Ingen rad — väntar
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] ⚠️ 90/100 anrop — pausar för att spara kvot
+[api] 6 matcher pollat (90/100 idag)

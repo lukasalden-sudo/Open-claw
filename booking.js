@@ -13,7 +13,11 @@ const CONFIG = {
  budToken: '8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ',
  lukasId: 1925082628,
  schemaDir: '/Users/lukas/Sportbot/aktiva-tips/',
- radFile: '/Users/lukas/Sportbot/aktiva-tips/aktuell-rad.json',
+ radFiles: {
+  stryktipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-stryktipset.json',
+  europatipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-europatipset.json',
+  topptipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-topptipset.json',
+ },
  schemas: {
  stryktipset: '/Users/lukas/Sportbot/aktiva-tips/schema-stryktipset.json',
  europatipset: '/Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json',
@@ -299,7 +303,7 @@ function buildFinalDisplay() {
  return header + lines.join('\n') + '\n\n' + signatur + `</pre>`;
 }
 
-// Spara till aktuell-rad.json
+// Spara till aktuell-rad.json + resolva fixture_id
 function saveRadFile() {
  const { spel, omgang, stanger, booked } = bookingState;
 
@@ -314,12 +318,54 @@ function saveRadFile() {
  val: m.val,
  typ: m.typ,
  odds: m.odds || {},
- tid: m.tid || ''
+ tid: m.tid || '',
+ starttid: m.starttid || ''
  }))
  };
 
- fs.writeFileSync(CONFIG.radFile, JSON.stringify(data, null, 2));
- console.log(`[booking] Saved to ${CONFIG.radFile}`);
+ const radFile = CONFIG.radFiles[spel] || CONFIG.radFiles.stryktipset;
+ fs.writeFileSync(radFile, JSON.stringify(data, null, 2));
+ console.log(`[booking] Saved to ${radFile}`);
+
+ // Resolva fixture_id i bakgrunden
+ try {
+  const { resolveAll } = require('/Users/lukas/Sportbot/resolve-fixtures');
+  resolveAll(radFile).then(ok => {
+   console.log(`[booking] Fixture resolve: ${ok ? 'OK' : 'inga matchade'}`);
+  }).catch(e => {
+   console.error(`[booking] Fixture resolve error:`, e.message);
+  });
+ } catch(e) {
+  console.error(`[booking] Could not load resolve-fixtures:`, e.message);
+ }
+}
+
+// ─── Visa TT-omgångar ────────────────────────────────────────────────────────
+
+async function showTTRounds() {
+ const schema = loadSchema('topptipset');
+ if (!schema) {
+  await sendTelegram(`No TT schema loaded. Run hamta-topptipset.py first. — Bud`);
+  return;
+ }
+
+ const rounds = Array.isArray(schema) ? schema : schema.omgangar || [schema];
+ const now = new Date();
+ const dagar = ['sön', 'mån', 'tis', 'ons', 'tor', 'fre', 'lör'];
+
+ const lines = rounds.map(r => {
+  const closes = new Date(r.spelstopp || r.stanger);
+  const closed = closes <= now;
+  const dag = dagar[closes.getDay()];
+  const tid = closes.toTimeString().slice(0, 5);
+  const status = closed ? '🔒' : '🟢';
+  const label = r.beskrivning || r.omgang_nr || '?';
+  const matches = (r.matcher || []).slice(0, 3).map(m => `${m.hemma}-${m.borta}`).join('\n   ');
+  return `${status} ${label}\n   Stänger ${dag} ${tid}\n   ${matches}`;
+ });
+
+ const openCount = rounds.filter(r => new Date(r.spelstopp || r.stanger) > now).length;
+ await sendTelegram(`<pre>TOPPTIPSET — ${rounds.length} omgångar (${openCount} öppna)\n\n${lines.join('\n\n')}</pre>\n\n"boka tt" to lock it in. — Bud`);
 }
 
 // ─── Flödeslogik ──────────────────────────────────────────────────────────────
@@ -337,34 +383,44 @@ async function startBooking(spel) {
  if (spel === 'topptipset') {
  const rounds = Array.isArray(schema) ? schema : schema.omgangar || [schema];
 
- if (rounds.length > 1) {
- // Fråga vilken omgång
- bookingState.active = true;
- bookingState.spel = spel;
- bookingState.awaitingRoundSelect = true;
- bookingState.availableRounds = rounds;
-
+ // Filtrera: bara dagens öppna omgångar
  const now = new Date();
- const lines = rounds.map((r, i) => {
- const first = r.matcher ? r.matcher[0] : null;
- const firstMatch = first ? `${first.hemma} - ${first.borta} first` : 'Unknown';
- const closes = r.stanger ? formatStanger(r.stanger) : '?';
-
- // Är den stängd idag?
- const closeDate = new Date(r.stanger);
- const isToday = closeDate.toDateString() === now.toDateString();
- const isTomorrow = closeDate - now < 86400000 * 2 && closeDate > now;
- const closesLabel = isToday ? 'closes today' : isTomorrow ? 'closes tomorrow' : `closes ${closes}`;
-
- return `${i + 1} — Round ${r.omgang} · ${firstMatch} (${closesLabel} ${closeDate.toTimeString().slice(0,5)})`;
+ const today = now.toDateString();
+ const openRounds = rounds.filter(r => {
+  if (!r.spelstopp && !r.stanger) return true;
+  const closes = new Date(r.spelstopp || r.stanger);
+  return closes > now && closes.toDateString() === today;
  });
 
- await sendTelegram(`Three rounds open. Which one?\n\n${lines.join('\n')}`);
- return;
+ if (openRounds.length === 0) {
+  await sendTelegram(`No TT rounds open today. Check "tt imorgon" for tomorrow. — Bud`);
+  return;
  }
 
- // Bara en omgång — kör direkt
- await initRound(spel, rounds[0]);
+ if (openRounds.length > 1) {
+  // Fråga vilken omgång
+  bookingState.active = true;
+  bookingState.spel = spel;
+  bookingState.awaitingRoundSelect = true;
+  bookingState.availableRounds = openRounds;
+
+  const dagar = ['sön', 'mån', 'tis', 'ons', 'tor', 'fre', 'lör'];
+  const lines = openRounds.map((r, i) => {
+   const closes = new Date(r.spelstopp || r.stanger);
+   const dag = dagar[closes.getDay()];
+   const tid = closes.toTimeString().slice(0, 5);
+   const matchCount = (r.matcher || []).length;
+   const firstTwo = (r.matcher || []).slice(0, 2).map(m => `${m.hemma}-${m.borta}`).join(', ');
+   const label = r.beskrivning || r.omgang_nr || r.omgang || '?';
+   return `${i + 1}. ${label}\n   Stänger ${dag} ${tid} · ${matchCount} matcher\n   ${firstTwo}`;
+  });
+
+  await sendTelegram(`Which round?\n\n${lines.join('\n\n')}`);
+  return;
+ }
+
+ // Bara en öppen — kör direkt
+ await initRound(spel, openRounds[0]);
  return;
  }
 
@@ -377,8 +433,8 @@ async function startBooking(spel) {
 async function initRound(spel, round) {
  bookingState.active = true;
  bookingState.spel = spel;
- bookingState.omgang = round.omgang || round.round || '?';
- bookingState.stanger = round.stanger || round.closes || null;
+ bookingState.omgang = round.omgang || round.omgang_nr || round.round || '?';
+ bookingState.stanger = round.spelstopp || round.stanger || round.closes || null;
  bookingState.allMatches = round.matcher || round.matches || [];
  bookingState.booked = [];
  bookingState.currentIndex = 0;
@@ -424,13 +480,14 @@ async function handleMatchInput(input) {
 
  // Spara
  bookingState.booked.push({
- nr: currentMatch.nr || bookingState.currentIndex + 1,
+ nr: currentMatch.nr || currentMatch.match_nummer || bookingState.currentIndex + 1,
  hemma: currentMatch.hemma,
  borta: currentMatch.borta,
  val: selection.val,
  typ: selection.typ,
  odds: currentMatch.odds || {},
- tid: currentMatch.tid || currentMatch.kickoff || ''
+ tid: currentMatch.tid || currentMatch.kickoff || '',
+ starttid: currentMatch.starttid || ''
  });
 
  bookingState.currentIndex++;
@@ -479,6 +536,13 @@ async function processMessage(text) {
  return true;
  }
  return false;
+ }
+
+ // ── Visa tillgängliga TT-omgångar
+ const ttPreviewTriggers = ['tt imorgon', 'visa tt omgångar', 'tt omgångar', 'vilka tt'];
+ if (ttPreviewTriggers.some(t => lower.includes(t))) {
+  await showTTRounds();
+  return true;
  }
 
  // ── Trigger: starta ny bokning
@@ -531,76 +595,12 @@ function scoreToResult(score) {
 }
 
 function displayFromRadFile(radData) {
- const { spel, omgang, stanger, matcher } = radData;
-
- const spelLabel = spel === 'stryktipset' ? 'STRYKTIPSET'
- : spel === 'europatipset' ? 'EUROPATIPSET'
- : 'TOPPTIPSET';
-
- const omgNr = parseOmgang(omgang);
+ const { spel, matcher } = radData;
  const singlar = matcher.filter(m => m.typ === 'singel').length;
  const halvgar = matcher.filter(m => m.typ === 'halvgardering').length;
  const helgar = matcher.filter(m => m.typ === 'helgardering').length;
 
- // Räkna statusar — rätt = LIVE+FT där spelat tecken matchar result
- let ratt = 0, live = 0, pre = 0;
- matcher.forEach(m => {
-  const st = (m.status || 'PRE').toUpperCase();
-  if (st === 'FT') {
-   const r = scoreToResult(m.score);
-   if (r && m.val.includes(r)) ratt++;
-  } else if (st === 'LIVE') {
-   live++;
-   const r = scoreToResult(m.score);
-   if (r && m.val.includes(r)) ratt++;
-  } else {
-   pre++;
-  }
- });
-
- // Header
- let header = `<pre>📊 ${spelLabel} — OMGÅNG ${omgNr}\n`;
- header += `Stänger ${formatStanger(stanger)}\n\n`;
- header += `🎯 ${ratt} rätt | ⚽ ${live} igång | 🕐 ${pre} väntar\n`;
- // Kolumnrubrik — 1 X 2 ovanför symbolerna
- // nr(2) + ". "(2) + lag(24) + " " + val(5) + " " + col3(8) + " " = 43 tecken före symboler
- header += `${''.padEnd(43)}1 X 2\n\n`;
-
- const lines = matcher.map((m) => {
-  const nr = String(m.nr || m.match_nummer || '').padStart(2);
-  const hasVal = m.val && m.val.length > 0;
-  const val = hasVal ? formatValDisplay(m.val).padEnd(5) : '-    ';
-  const st = (m.status || 'PRE').toUpperCase();
-  const result = scoreToResult(m.score);
-  const syms = hasVal ? formatSymbols(m.val, st, result) : '⚪⚪⚪';
-
-  let col3, suffix;
-  if (st === 'FT') {
-   col3 = (m.score || '').padEnd(8);
-   suffix = ' 🔒';
-  } else if (st === 'LIVE') {
-   col3 = (m.score || '').padEnd(8);
-   suffix = '';
-  } else {
-   col3 = formatPreTime(m).padEnd(8);
-   suffix = ' 🕐';
-  }
-
-  const teams = padTeams(m.hemma, m.borta, 24);
-
-  let line = `${nr}. ${teams} ${val} ${col3} ${syms}${suffix}`;
-
-  const breakAfter = spel === 'stryktipset' ? [3, 6, 10]
-   : spel === 'europatipset' ? [3, 6]
-   : [];
-
-  if (breakAfter.includes(m.nr)) {
-   line += '\n';
-  }
-  return line;
- });
-
- const card = header + lines.join('\n') + `</pre>`;
+ const card = displayCompact(radData);
 
  // Signatur som separat meddelande
  let signatur = '';
@@ -617,7 +617,119 @@ function displayFromRadFile(radData) {
  return { card, signatur };
 }
 
-module.exports = { processMessage, resetState, buildFinalDisplay, displayFromRadFile };
+function smartTruncate(hemma, borta, maxLen) {
+ let h = hemma, b = borta;
+ while (h.length + 1 + b.length > maxLen) {
+  if (h.length >= b.length) h = h.substring(0, h.length - 1);
+  else b = b.substring(0, b.length - 1);
+ }
+ return h.trimEnd() + '-' + b.trimEnd();
+}
+
+function displayCompact(radData) {
+ const { spel, omgang, stanger, matcher } = radData;
+
+ const spelLabel = spel === 'stryktipset' ? 'STRYKTIPSET'
+  : spel === 'europatipset' ? 'EUROPATIPSET'
+  : 'TOPPTIPSET';
+
+ const omgNr = parseOmgang(omgang);
+
+ let ratt = 0, fel = 0, live = 0, pre = 0;
+ const omgangStartad = matcher.some(x => {
+  const s = (x.status || 'PRE').toUpperCase();
+  return s === 'LIVE' || s === 'FT';
+ });
+ matcher.forEach(m => {
+  const st = (m.status || 'PRE').toUpperCase();
+  const r = scoreToResult(m.score);
+  const isHelgar = m.typ === 'helgardering' || (m.val && m.val.length === 3);
+  if (st === 'FT') {
+   if (r && m.val.some(v => v.toUpperCase() === r)) ratt++;
+   else fel++;
+  } else if (st === 'LIVE') {
+   live++;
+   if (r && m.val.some(v => v.toUpperCase() === r)) ratt++;
+  } else {
+   pre++;
+   // Ej startad = 0-0 = X. Om vi har X i raden → rätt
+   if (omgangStartad && m.val.some(v => v.toUpperCase() === 'X')) ratt++;
+  }
+ });
+
+ let o = `<pre>${spelLabel} V${omgNr}\n`;
+ o += `${ratt}🟢 ${fel}🔴 ${live}⚽ ${pre}🕐\n\n`;
+
+ matcher.forEach(m => {
+  const nr = String(m.nr).padStart(2);
+  const st = (m.status || 'PRE').toUpperCase();
+  const r = scoreToResult(m.score);
+  const played = r ? m.val.some(v => v.toUpperCase() === r) : false;
+
+  // En symbol — alla vita om ingen match startad
+  const omgangStartad = matcher.some(x => {
+   const s = (x.status || 'PRE').toUpperCase();
+   return s === 'LIVE' || s === 'FT';
+  });
+
+  let icon;
+  const isHelgar = m.typ === 'helgardering' || (m.val && m.val.length === 3);
+  if (!omgangStartad) {
+   icon = '🕐';
+  } else if (st === 'PRE' || st === 'SAKNAS' || !r) {
+   // Ej startad = 0-0 = X. Har vi X → grön, annars vit
+   const hasX = m.val && m.val.some(v => v.toUpperCase() === 'X');
+   icon = hasX ? '🟢' : '⚪';
+  } else {
+   icon = played ? '🟢' : '🔴';
+  }
+
+  // Val: kompakt
+  let val;
+  if (m.typ === 'helgardering') val = 'H';
+  else val = m.val.join('');
+
+  // Score/tid
+  let score;
+  if (st === 'FT') score = m.score;
+  else if (st === 'LIVE') score = m.score;
+  else score = formatPreTime(m);
+
+  // Status-ikon
+  let lock = '';
+  if (st === 'FT') lock = '🔒';
+  else if (st === 'LIVE') lock = '⚽';
+
+  // Beräkna utrymme för lag
+  // Format: {icon} {nr} {teams} {val} {score}{lock}
+  // icon=2w nr=2 val=max3 score=max5 lock=2w spaces=4
+  // Total budget ~33w → teams = 33-2-2-3-5-2-4 = 15
+  const teams = smartTruncate(m.hemma, m.borta, 12);
+
+  o += `${nr} ${teams.padEnd(13)}${val.padEnd(3)} ${score}${lock}${icon}\n`;
+
+  const breakAfter = spel === 'stryktipset' ? [3, 6, 10]
+   : spel === 'europatipset' ? [3, 6, 9]
+   : spel === 'topptipset' ? [4]
+   : [];
+  if (breakAfter.includes(m.nr)) o += '\n';
+ });
+
+ // Utdelning (om finns)
+ if (radData.payback && radData.payback.length > 0) {
+  o += '\n';
+  for (const p of radData.payback) {
+   o += `💰 ${p.number} rätt: ${p.amount} kr`;
+   if (p.winners) o += ` (${p.winners} st)`;
+   o += '\n';
+  }
+ }
+
+ o += '</pre>';
+ return o;
+}
+
+module.exports = { processMessage, resetState, buildFinalDisplay, displayFromRadFile, displayCompact };
 
 // Standalone test — kör direkt med: node booking.js test
 if (require.main === module && process.argv[2] === 'test') {

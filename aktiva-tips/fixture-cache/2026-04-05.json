@@ -1,0 +1,6989 @@
+{
+  "fetched": "2026-04-05T14:14:39.317Z",
+  "fixtures": [
+    {
+      "id": 1476937,
+      "home": "Municipal Grecia",
+      "away": "Quepos Cambute",
+      "date": "2026-04-05T00:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1492008,
+      "home": "Rosario Central",
+      "away": "Atletico Tucuman",
+      "date": "2026-04-05T00:00:00+00:00",
+      "league": "Liga Profesional Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1492209,
+      "home": "Vasco DA Gama",
+      "away": "Botafogo",
+      "date": "2026-04-05T00:00:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1513178,
+      "home": "Sporting KC II",
+      "away": "North Texas",
+      "date": "2026-04-05T00:00:00+00:00",
+      "league": "MLS Next Pro",
+      "country": "USA"
+    },
+    {
+      "id": 1519304,
+      "home": "Emelec",
+      "away": "Deportivo Cuenca",
+      "date": "2026-04-05T00:00:00+00:00",
+      "league": "Liga Pro",
+      "country": "Ecuador"
+    },
+    {
+      "id": 1490189,
+      "home": "Houston Dynamo",
+      "away": "Seattle Sounders",
+      "date": "2026-04-05T00:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1490190,
+      "home": "Chicago Fire",
+      "away": "Nashville SC",
+      "date": "2026-04-05T00:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1506020,
+      "home": "Deportes Tolima",
+      "away": "Santa Fe",
+      "date": "2026-04-05T00:30:00+00:00",
+      "league": "Primera A",
+      "country": "Colombia"
+    },
+    {
+      "id": 1508391,
+      "home": "Seattle Reign FC",
+      "away": "Denver Summit W",
+      "date": "2026-04-05T00:45:00+00:00",
+      "league": "NWSL Women",
+      "country": "USA"
+    },
+    {
+      "id": 1491516,
+      "home": "Boise",
+      "away": "Spokane Velocity",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "USL League One",
+      "country": "USA"
+    },
+    {
+      "id": 1493442,
+      "home": "El Paso Locomotive",
+      "away": "Las Vegas Lights",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "USL Championship",
+      "country": "USA"
+    },
+    {
+      "id": 1494486,
+      "home": "Leones Negros UDG",
+      "away": "Monarcas",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "Liga de Expansión MX",
+      "country": "Mexico"
+    },
+    {
+      "id": 1504925,
+      "home": "Alianza",
+      "away": "Hércules",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "Primera Division",
+      "country": "El-Salvador"
+    },
+    {
+      "id": 1504928,
+      "home": "Inter",
+      "away": "Isidro Metapán",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "Primera Division",
+      "country": "El-Salvador"
+    },
+    {
+      "id": 1504929,
+      "home": "Municipal Limeño",
+      "away": "Águila",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "Primera Division",
+      "country": "El-Salvador"
+    },
+    {
+      "id": 1512560,
+      "home": "Universitario",
+      "away": "Alianza Lima",
+      "date": "2026-04-05T01:00:00+00:00",
+      "league": "Primera División",
+      "country": "Peru"
+    },
+    {
+      "id": 1492576,
+      "home": "Cruz Azul",
+      "away": "Pachuca",
+      "date": "2026-04-05T01:05:00+00:00",
+      "league": "Liga MX",
+      "country": "Mexico"
+    },
+    {
+      "id": 1492575,
+      "home": "Leon",
+      "away": "Atlas",
+      "date": "2026-04-05T01:06:00+00:00",
+      "league": "Liga MX",
+      "country": "Mexico"
+    },
+    {
+      "id": 1490191,
+      "home": "Los Angeles FC",
+      "away": "Orlando City SC",
+      "date": "2026-04-05T01:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1510111,
+      "home": "Tauro FC",
+      "away": "Plaza Amador",
+      "date": "2026-04-05T01:30:00+00:00",
+      "league": "Liga Panameña de Fútbol",
+      "country": "Panama"
+    },
+    {
+      "id": 1535092,
+      "home": "Olancho",
+      "away": "Atlético Choloma",
+      "date": "2026-04-05T01:30:00+00:00",
+      "league": "Liga Nacional",
+      "country": "Honduras"
+    },
+    {
+      "id": 1476935,
+      "home": "AD Cofutpa",
+      "away": "Inter San Carlos",
+      "date": "2026-04-05T02:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1493446,
+      "home": "Monterey Bay",
+      "away": "San Antonio",
+      "date": "2026-04-05T02:00:00+00:00",
+      "league": "USL Championship",
+      "country": "USA"
+    },
+    {
+      "id": 1493447,
+      "home": "Orange County SC",
+      "away": "New Mexico United",
+      "date": "2026-04-05T02:00:00+00:00",
+      "league": "USL Championship",
+      "country": "USA"
+    },
+    {
+      "id": 1493449,
+      "home": "Sacramento Republic",
+      "away": "Phoenix Rising",
+      "date": "2026-04-05T02:00:00+00:00",
+      "league": "USL Championship",
+      "country": "USA"
+    },
+    {
+      "id": 1490192,
+      "home": "Los Angeles Galaxy",
+      "away": "Minnesota United FC",
+      "date": "2026-04-05T02:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1490193,
+      "home": "Vancouver Whitecaps",
+      "away": "Portland Timbers",
+      "date": "2026-04-05T02:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1490194,
+      "home": "San Jose Earthquakes",
+      "away": "San Diego",
+      "date": "2026-04-05T02:30:00+00:00",
+      "league": "Major League Soccer",
+      "country": "USA"
+    },
+    {
+      "id": 1493786,
+      "home": "Alta",
+      "away": "Union Omaha",
+      "date": "2026-04-05T02:30:00+00:00",
+      "league": "USL League One",
+      "country": "USA"
+    },
+    {
+      "id": 1493397,
+      "home": "Querétaro W",
+      "away": "América W",
+      "date": "2026-04-05T03:06:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1492577,
+      "home": "Santos Laguna",
+      "away": "Club America",
+      "date": "2026-04-05T03:10:00+00:00",
+      "league": "Liga MX",
+      "country": "Mexico"
+    },
+    {
+      "id": 1500212,
+      "home": "Albirex Niigata W",
+      "away": "Sanfrecce Hiroshima W",
+      "date": "2026-04-05T04:00:00+00:00",
+      "league": "WE League",
+      "country": "Japan"
+    },
+    {
+      "id": 1504733,
+      "home": "V-varen Nagasaki",
+      "away": "Shimizu S-pulse",
+      "date": "2026-04-05T04:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516680,
+      "home": "Vanraure Hachinohe",
+      "away": "Montedio Yamagata",
+      "date": "2026-04-05T04:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516681,
+      "home": "Imabari",
+      "away": "Ehime FC",
+      "date": "2026-04-05T04:30:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1469693,
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "A-League",
+      "country": "Australia"
+    },
+    {
+      "id": 1500213,
+      "home": "Tokyo Verdy Beleza W",
+      "away": "Elfen Saitama W",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "WE League",
+      "country": "Japan"
+    },
+    {
+      "id": 1500215,
+      "home": "INAC Kobe Leonessa W",
+      "away": "Omiya Ardija Ventus W",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "WE League",
+      "country": "Japan"
+    },
+    {
+      "id": 1500216,
+      "home": "Vegalta Sendai",
+      "away": "JEF United W",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "WE League",
+      "country": "Japan"
+    },
+    {
+      "id": 1504734,
+      "home": "Kashiwa Reysol",
+      "away": "Yokohama F. Marinos",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1504735,
+      "home": "Fagiano Okayama",
+      "away": "Vissel Kobe",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1504736,
+      "home": "Sanfrecce Hiroshima",
+      "away": "Avispa Fukuoka",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1506930,
+      "home": "FC Anyang",
+      "away": "FC Seoul",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K League 1",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1510287,
+      "home": "Daegu FC",
+      "away": "Gimpo Citizen",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K League 2",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1510288,
+      "home": "Suwon Bluewings",
+      "away": "Cheongju",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K League 2",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1516682,
+      "home": "Matsumoto Yamaga",
+      "away": "Iwaki",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516683,
+      "home": "Tokushima Vortis",
+      "away": "Osaka",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516684,
+      "home": "Kataller Toyama",
+      "away": "Nara Club",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516685,
+      "home": "Kochi United",
+      "away": "Kamatamare Sanuki",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516686,
+      "home": "Sagan Tosu",
+      "away": "Oita Trinita",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516687,
+      "home": "Kagoshima United",
+      "away": "Kitakyushu",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516688,
+      "home": "Tegevajaro Miyazaki",
+      "away": "Renofa Yamaguchi",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1516689,
+      "home": "Gainare Tottori",
+      "away": "Biwako Shiga",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "J2/J3 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1517497,
+      "home": "Rockdale City Suns",
+      "away": "St. George Saints",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "New South Wales NPL",
+      "country": "Australia"
+    },
+    {
+      "id": 1520438,
+      "home": "Busan Transportation",
+      "away": "Yangpyeong",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K3 League",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1520439,
+      "home": "Jeonbuk Motors II",
+      "away": "Changwon City",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K3 League",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1520440,
+      "home": "Ulsan Citizen",
+      "away": "Chuncheon",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "K3 League",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1534890,
+      "home": "Ska-khabarovsk",
+      "away": "Volga Ulyanovsk",
+      "date": "2026-04-05T05:00:00+00:00",
+      "league": "First League",
+      "country": "Russia"
+    },
+    {
+      "id": 1484581,
+      "home": "Newcastle Jets FC W",
+      "away": "Melbourne City W",
+      "date": "2026-04-05T06:00:00+00:00",
+      "league": "A-League Women",
+      "country": "Australia"
+    },
+    {
+      "id": 1504737,
+      "home": "FC Tokyo",
+      "away": "Machida Zelvia",
+      "date": "2026-04-05T06:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1504738,
+      "home": "Kawasaki Frontale",
+      "away": "Urawa",
+      "date": "2026-04-05T07:00:00+00:00",
+      "league": "J1 League",
+      "country": "Japan"
+    },
+    {
+      "id": 1528571,
+      "home": "Shaanxi Union",
+      "away": "Hebei Kungfu",
+      "date": "2026-04-05T07:00:00+00:00",
+      "league": "League One",
+      "country": "China"
+    },
+    {
+      "id": 1532646,
+      "home": "Dalian Kewei",
+      "away": "Qingdao Red Lions",
+      "date": "2026-04-05T07:00:00+00:00",
+      "league": "League Two",
+      "country": "China"
+    },
+    {
+      "id": 1536311,
+      "home": "Irkutsk",
+      "away": "Baltika II",
+      "date": "2026-04-05T07:00:00+00:00",
+      "league": "Second League - Group 2",
+      "country": "Russia"
+    },
+    {
+      "id": 1506931,
+      "home": "Incheon United",
+      "away": "Gimcheon Sangmu FC",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "K League 1",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1510289,
+      "home": "Ansan Greeners",
+      "away": "Asan Mugunghwa",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "K League 2",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1510290,
+      "home": "Paju Citizen",
+      "away": "Gimhae City",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "K League 2",
+      "country": "South-Korea"
+    },
+    {
+      "id": 1523088,
+      "home": "Hangzhou Greentown",
+      "away": "Chongqing Tongliang Long",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "Super League",
+      "country": "China"
+    },
+    {
+      "id": 1528572,
+      "home": "Changchun Yatai",
+      "away": "Suzhou Dongwu",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "League One",
+      "country": "China"
+    },
+    {
+      "id": 1528573,
+      "home": "Dongguan United",
+      "away": "Meizhou Kejia",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "League One",
+      "country": "China"
+    },
+    {
+      "id": 1532647,
+      "home": "Shanghai Port II",
+      "away": "Nantong Haimen Codion",
+      "date": "2026-04-05T07:30:00+00:00",
+      "league": "League Two",
+      "country": "China"
+    },
+    {
+      "id": 1477373,
+      "home": "Slavia Praha II",
+      "away": "Viktoria Žižkov",
+      "date": "2026-04-05T08:15:00+00:00",
+      "league": "FNL",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487373,
+      "home": "Zbrojovka Brno II",
+      "away": "Vítkovice",
+      "date": "2026-04-05T08:15:00+00:00",
+      "league": "3. liga - MSFL",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487377,
+      "home": "Sigma Olomouc II",
+      "away": "Polanka nad Odrou",
+      "date": "2026-04-05T08:15:00+00:00",
+      "league": "3. liga - MSFL",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487757,
+      "home": "Havířov",
+      "away": "Petřvald na Moravě",
+      "date": "2026-04-05T08:15:00+00:00",
+      "league": "4. liga - Divizie F",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1394921,
+      "home": "Petržalka",
+      "away": "Pohronie",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "2. liga",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1403791,
+      "home": "Bhayangkara FC",
+      "away": "Persija",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "Liga 1",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1422060,
+      "home": "Ružomberok II",
+      "away": "Novohrad Lučenec",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "3. liga - Center",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1477374,
+      "home": "Sparta Praha II",
+      "away": "České Budějovice",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "FNL",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487381,
+      "home": "Zlín II",
+      "away": "Slovácko II",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "3. liga - MSFL",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1489788,
+      "home": "Jiskra Domažlice II",
+      "away": "Hluboka nad Vltavou",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "4. liga - Divizie A",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1518944,
+      "home": "Persikad Depok FC",
+      "away": "PSMS Medan",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "Liga 2",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1518945,
+      "home": "PSIS Semarang",
+      "away": "Barito Putera",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "Liga 2",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1532648,
+      "home": "Hubei Chufeng Heli",
+      "away": "Xiamen Feilu",
+      "date": "2026-04-05T08:30:00+00:00",
+      "league": "League Two",
+      "country": "China"
+    },
+    {
+      "id": 1394922,
+      "home": "Slávia TU Košice",
+      "away": "Púchov",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "2. liga",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1404600,
+      "home": "Torino U20",
+      "away": "Cesena U20",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "Campionato Primavera - 1",
+      "country": "Italy"
+    },
+    {
+      "id": 1414472,
+      "home": "Paksi SE II",
+      "away": "PTE-PEAC",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414473,
+      "home": "Ferencváros II",
+      "away": "Nagykanizsai ULE",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414478,
+      "home": "MTK Budapest II",
+      "away": "Majosi",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414697,
+      "home": "Tiszaföldvár",
+      "away": "Vasas II",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414916,
+      "home": "Puskás II",
+      "away": "Budaörs",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415114,
+      "home": "Nyiregyhaza II",
+      "away": "Tarpa",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415117,
+      "home": "Kisvárda II",
+      "away": "Debrecen II",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1421715,
+      "home": "Epitsentr U19",
+      "away": "Kudrivka U19",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "U19 League",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1422235,
+      "home": "Košice II",
+      "away": "Spišské Podhradie",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "3. liga - East",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1518121,
+      "home": "Ho Chi Minh",
+      "away": "Sanna Khanh Hoa",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "V.League 2",
+      "country": "Vietnam"
+    },
+    {
+      "id": 1529800,
+      "home": "Omladinac NB",
+      "away": "Mladost Bački Jarak",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "Srpska Liga - Vojvodina",
+      "country": "Serbia"
+    },
+    {
+      "id": 1536754,
+      "home": "Krylya Sovetov II",
+      "away": "Izhevsk",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "Second League - Group 4",
+      "country": "Russia"
+    },
+    {
+      "id": 1538568,
+      "home": "Jordan U20 W",
+      "away": "Korea Republic U20 W",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "AFC U20 Asian Cup - Women",
+      "country": "World"
+    },
+    {
+      "id": 1538569,
+      "home": "India U20 W",
+      "away": "Australia U20 W",
+      "date": "2026-04-05T09:00:00+00:00",
+      "league": "AFC U20 Asian Cup - Women",
+      "country": "World"
+    },
+    {
+      "id": 1433375,
+      "home": "Getafe II",
+      "away": "Colonia Moscardó",
+      "date": "2026-04-05T09:30:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1433381,
+      "home": "RSD Alcalá",
+      "away": "Las Palmas II",
+      "date": "2026-04-05T09:30:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1460054,
+      "home": "Carabanchel",
+      "away": "AD Parla",
+      "date": "2026-04-05T09:30:00+00:00",
+      "league": "Tercera División RFEF - Group 7",
+      "country": "Spain"
+    },
+    {
+      "id": 1462192,
+      "home": "Don Benito",
+      "away": "Azuaga",
+      "date": "2026-04-05T09:30:00+00:00",
+      "league": "Tercera División RFEF - Group 14",
+      "country": "Spain"
+    },
+    {
+      "id": 1391587,
+      "home": "Kryvbas KR",
+      "away": "LNZ Cherkasy",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1397249,
+      "home": "Atletico Madrid W",
+      "away": "Deportivo de La Coruña W",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Primera División Femenina",
+      "country": "Spain"
+    },
+    {
+      "id": 1397254,
+      "home": "Levante W",
+      "away": "Athletic Club W",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Primera División Femenina",
+      "country": "Spain"
+    },
+    {
+      "id": 1431429,
+      "home": "Alcorcon",
+      "away": "Hércules",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Primera División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1431430,
+      "home": "Algeciras",
+      "away": "Ibiza",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Primera División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1431809,
+      "home": "Arenteiro",
+      "away": "Arenas Getxo",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Primera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432158,
+      "home": "Real Valladolid II",
+      "away": "Bergantiños",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432456,
+      "home": "Deportivo Alavés II",
+      "away": "Amorebieta",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1433070,
+      "home": "Almería II",
+      "away": "Lorca Deportiva",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 4",
+      "country": "Spain"
+    },
+    {
+      "id": 1433071,
+      "home": "Estepona",
+      "away": "Melilla",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 4",
+      "country": "Spain"
+    },
+    {
+      "id": 1433072,
+      "home": "Deportiva Minera",
+      "away": "Ucam Murcia",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 4",
+      "country": "Spain"
+    },
+    {
+      "id": 1433374,
+      "home": "Intercity",
+      "away": "SS Reyes",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1433377,
+      "home": "Navalcarnero",
+      "away": "Rayo Majadahonda",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1433382,
+      "home": "Socuéllamos",
+      "away": "Tenerife II",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1452769,
+      "home": "Atlètic Lleida",
+      "away": "Alcoyano",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1452771,
+      "home": "Porreres",
+      "away": "Barcelona B",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1452772,
+      "home": "Sant Andreu",
+      "away": "Poblense",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1452773,
+      "home": "Ibiza Islas Pitiusas",
+      "away": "Atlético Baleares",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1452775,
+      "home": "Torrent",
+      "away": "Reddis",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1458179,
+      "home": "Compostela",
+      "away": "Atlético Arteixo",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1458181,
+      "home": "Viveiro",
+      "away": "Celta de Vigo III",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1458488,
+      "home": "Sporting Gijón II",
+      "away": "Real Titánico",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1460360,
+      "home": "La Virgen del Camino",
+      "away": "Bembibre",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 8",
+      "country": "Spain"
+    },
+    {
+      "id": 1460663,
+      "home": "Torre del Mar",
+      "away": "Alhaurino",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1460670,
+      "home": "El Palo",
+      "away": "UD San Pedro",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1460970,
+      "home": "Utrera",
+      "away": "San Roque Lepe",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1460975,
+      "home": "Dos Hermanas",
+      "away": "Pozoblanco",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1461276,
+      "home": "Mallorca II",
+      "away": "Portmany",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 11",
+      "country": "Spain"
+    },
+    {
+      "id": 1461279,
+      "home": "Llosetense",
+      "away": "Mercadal",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 11",
+      "country": "Spain"
+    },
+    {
+      "id": 1461281,
+      "home": "Platges Calvià",
+      "away": "Peña Deportiva",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 11",
+      "country": "Spain"
+    },
+    {
+      "id": 1462190,
+      "home": "Villanovense",
+      "away": "Badajoz",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 14",
+      "country": "Spain"
+    },
+    {
+      "id": 1462193,
+      "home": "Montehermoso",
+      "away": "Atlético Pueblonuevo",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 14",
+      "country": "Spain"
+    },
+    {
+      "id": 1462195,
+      "home": "Calamonte",
+      "away": "Diocesano",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 14",
+      "country": "Spain"
+    },
+    {
+      "id": 1463410,
+      "home": "Cazalegas",
+      "away": "Illescas",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Tercera División RFEF - Group 18",
+      "country": "Spain"
+    },
+    {
+      "id": 1480003,
+      "home": "Andratx",
+      "away": "Valencia II",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1491483,
+      "home": "Gloria Bistrița-Năsăud W",
+      "away": "Atletic Olimpia Gherla W",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Liga 1 Feminin",
+      "country": "Romania"
+    },
+    {
+      "id": 1503273,
+      "home": "New Jack",
+      "away": "Bukavu Dawa",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1514606,
+      "home": "Fortune Sacco",
+      "away": "Darajani Gogo",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Super League",
+      "country": "Kenya"
+    },
+    {
+      "id": 1518040,
+      "home": "Hoang Anh Gia Lai",
+      "away": "Phu Dong",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "V.League 1",
+      "country": "Vietnam"
+    },
+    {
+      "id": 1519517,
+      "home": "FCI Levadia II",
+      "away": "Flora II",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Esiliiga A",
+      "country": "Estonia"
+    },
+    {
+      "id": 1526697,
+      "home": "Zenit 2",
+      "away": "Dinamo Moskva II",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Second League A - Division A Silver",
+      "country": "Russia"
+    },
+    {
+      "id": 1527921,
+      "home": "Ulytau",
+      "away": "Aktobe",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Premier League",
+      "country": "Kazakhstan"
+    },
+    {
+      "id": 1534605,
+      "home": "Fortuna Hjørring",
+      "away": "KoldingQ",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "Kvindeliga",
+      "country": "Denmark"
+    },
+    {
+      "id": 1534889,
+      "home": "FK Sokol Saratov",
+      "away": "Rodina Moskva",
+      "date": "2026-04-05T10:00:00+00:00",
+      "league": "First League",
+      "country": "Russia"
+    },
+    {
+      "id": 1381123,
+      "home": "GO Ahead Eagles",
+      "away": "PEC Zwolle",
+      "date": "2026-04-05T10:15:00+00:00",
+      "league": "Eredivisie",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1453229,
+      "home": "PSV/Eindhoven W",
+      "away": "Ajax W",
+      "date": "2026-04-05T10:15:00+00:00",
+      "league": "Eredivisie Women",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1433380,
+      "home": "Real Madrid III",
+      "away": "CD Coria",
+      "date": "2026-04-05T10:30:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1458182,
+      "home": "Silva",
+      "away": "CD Lugo B",
+      "date": "2026-04-05T10:30:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1460662,
+      "home": "Churriana Vega",
+      "away": "Huétor Vega",
+      "date": "2026-04-05T10:30:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1525820,
+      "home": "FC Minsk",
+      "away": "FC Gomel",
+      "date": "2026-04-05T10:30:00+00:00",
+      "league": "Premier League",
+      "country": "Belarus"
+    },
+    {
+      "id": 1527558,
+      "home": "OshMU Aldier",
+      "away": "Bishkek City",
+      "date": "2026-04-05T10:30:00+00:00",
+      "league": "Premier League",
+      "country": "Kyrgyzstan"
+    },
+    {
+      "id": 1384868,
+      "home": "Hradec Králové",
+      "away": "Bohemians 1905",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Czech Liga",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1400211,
+      "home": "Nizhny Novgorod",
+      "away": "FC Rostov",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Premier League",
+      "country": "Russia"
+    },
+    {
+      "id": 1404602,
+      "home": "Genoa U20",
+      "away": "Monza U20",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Campionato Primavera - 1",
+      "country": "Italy"
+    },
+    {
+      "id": 1406860,
+      "home": "Makkabi",
+      "away": "Anker Wismar",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Oberliga - Nordost-Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1414691,
+      "home": "Békéscsaba II",
+      "away": "Honvéd II",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414695,
+      "home": "III. Kerületi TUE",
+      "away": "Dunaharaszti MTK",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1417180,
+      "home": "Durham W",
+      "away": "Bristol City W",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Women's Championship",
+      "country": "England"
+    },
+    {
+      "id": 1422236,
+      "home": "Snina",
+      "away": "Spišská Nová Ves",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. liga - East",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1448668,
+      "home": "Yeşilyurt Belediyespor",
+      "away": "Karaköprü Belediyespor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448669,
+      "home": "12 Bingölspor",
+      "away": "Türk Metal 1963",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448670,
+      "home": "Kilis Belediyespor",
+      "away": "Ağrı 1970",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448671,
+      "home": "Mazıdağı Fosfatspor",
+      "away": "Kahramanmaraşspor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448672,
+      "home": "Talasgücü Belediyespor",
+      "away": "Diyarbekirspor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448673,
+      "home": "Kırşehir Belediyespor",
+      "away": "Niğde Belediyesispor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448674,
+      "home": "Kapadokyaspor",
+      "away": "Silifke Belediyespor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448675,
+      "home": "Kırıkkale Büyük Anadolu",
+      "away": "Osmaniyespor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 2",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448902,
+      "home": "Karadeniz Ereğli BSK",
+      "away": "Çayelispor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448903,
+      "home": "Sebat Gençlikspor",
+      "away": "1926 Bulancak",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448904,
+      "home": "Artvin Hopaspor",
+      "away": "Amasyaspor 1968",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448905,
+      "home": "Yozgat Bld Bozokspor",
+      "away": "Orduspor 1967",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448906,
+      "home": "Pazarspor",
+      "away": "Zonguldak Kömürspor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448907,
+      "home": "Giresunspor",
+      "away": "Düzcespor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448908,
+      "home": "Yeni Orduspor",
+      "away": "Tokat Bld Plevnespor",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448909,
+      "home": "Fatsa Belediyespor",
+      "away": "Karabük İdman Yurdu",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "3. Lig - Group 3",
+      "country": "Turkey"
+    },
+    {
+      "id": 1460668,
+      "home": "Mancha Real",
+      "away": "UD Melilla II",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1470776,
+      "home": "Murang'a SEAL",
+      "away": "AFC Leopards",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "FKF Premier League",
+      "country": "Kenya"
+    },
+    {
+      "id": 1491112,
+      "home": "Bangkok",
+      "away": "Nakhon Si Thammarat",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Thai League 2",
+      "country": "Thailand"
+    },
+    {
+      "id": 1491113,
+      "home": "Nong Bua Pitchaya",
+      "away": "Khon Kaen United",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Thai League 2",
+      "country": "Thailand"
+    },
+    {
+      "id": 1491284,
+      "home": "Muangthong United",
+      "away": "Chiangrai United",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Thai League 1",
+      "country": "Thailand"
+    },
+    {
+      "id": 1510712,
+      "home": "Angby",
+      "away": "Sunnersta",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Division 2 - Norra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1511077,
+      "home": "Haninge",
+      "away": "Forward",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Division 2 - Södra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1511078,
+      "home": "Karlslund",
+      "away": "Eker Örebro",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Division 2 - Södra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1511258,
+      "home": "Astrio",
+      "away": "Kongahälla",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Division 2 - Västra Götaland",
+      "country": "Sweden"
+    },
+    {
+      "id": 1518044,
+      "home": "Hồng Lĩnh Hà Tĩnh",
+      "away": "Nam Dinh",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "V.League 1",
+      "country": "Vietnam"
+    },
+    {
+      "id": 1518045,
+      "home": "Song Lam Nghe An",
+      "away": "Viettel",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "V.League 1",
+      "country": "Vietnam"
+    },
+    {
+      "id": 1518046,
+      "home": "Thanh Hóa",
+      "away": "Ho Chi Minh",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "V.League 1",
+      "country": "Vietnam"
+    },
+    {
+      "id": 1521748,
+      "home": "Uzhhorod",
+      "away": "Atlet",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Druha Liga",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1523089,
+      "home": "Sichuan Jiuniu",
+      "away": "Wuhan Three Towns",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Super League",
+      "country": "China"
+    },
+    {
+      "id": 1526289,
+      "home": "Life Sihanoukville",
+      "away": "Kirivong Sok Sen Chey",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "C-League",
+      "country": "Cambodia"
+    },
+    {
+      "id": 1526290,
+      "home": "National Defense",
+      "away": "Visakha",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "C-League",
+      "country": "Cambodia"
+    },
+    {
+      "id": 1526693,
+      "home": "Amkar",
+      "away": "Tyumen",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Second League A - Division A Silver",
+      "country": "Russia"
+    },
+    {
+      "id": 1526696,
+      "home": "Dinamo Kirov",
+      "away": "Urozhay",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Second League A - Division A Silver",
+      "country": "Russia"
+    },
+    {
+      "id": 1527919,
+      "home": "Kaspiy",
+      "away": "Zhetysu",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Premier League",
+      "country": "Kazakhstan"
+    },
+    {
+      "id": 1531020,
+      "home": "Aral",
+      "away": "Respublika FA",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Pro League A",
+      "country": "Uzbekistan"
+    },
+    {
+      "id": 1531023,
+      "home": "Yaypan",
+      "away": "Metalourg",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Pro League A",
+      "country": "Uzbekistan"
+    },
+    {
+      "id": 1532649,
+      "home": "Shandong Taishan II",
+      "away": "BIT",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "League Two",
+      "country": "China"
+    },
+    {
+      "id": 1534891,
+      "home": "Ural",
+      "away": "Chayka",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "First League",
+      "country": "Russia"
+    },
+    {
+      "id": 1536752,
+      "home": "Chelyabinsk II",
+      "away": "Orenburg II",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Second League - Group 4",
+      "country": "Russia"
+    },
+    {
+      "id": 1536755,
+      "home": "Pobeda Nizhniy Novgorod",
+      "away": "Nosta",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Second League - Group 4",
+      "country": "Russia"
+    },
+    {
+      "id": 1538972,
+      "home": "Maroala",
+      "away": "Lifofane",
+      "date": "2026-04-05T11:00:00+00:00",
+      "league": "Premier League",
+      "country": "Lesotho"
+    },
+    {
+      "id": 1388858,
+      "home": "Eintracht Braunschweig",
+      "away": "1. FC Nürnberg",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "2. Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1388859,
+      "home": "SpVgg Greuther Fürth",
+      "away": "SC Paderborn 07",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "2. Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1388860,
+      "home": "Hannover 96",
+      "away": "SV Elversberg",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "2. Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1388861,
+      "home": "Holstein Kiel",
+      "away": "Preußen Münster",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "2. Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1388864,
+      "home": "FC Schalke 04",
+      "away": "Karlsruher SC",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "2. Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1394361,
+      "home": "SSV Ulm 1846",
+      "away": "Verl",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "3. Liga",
+      "country": "Germany"
+    },
+    {
+      "id": 1394680,
+      "home": "Fatih Karagümrük",
+      "away": "Rizespor",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Süper Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1394683,
+      "home": "Samsunspor",
+      "away": "Konyaspor",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Süper Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1406859,
+      "home": "Neustrelitz",
+      "away": "Viktoria Berlin",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Oberliga - Nordost-Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1408227,
+      "home": "Schöningen",
+      "away": "Hannover 96 II",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Regionalliga - Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1421855,
+      "home": "Young Lions",
+      "away": "Balestier Khalsa",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Premier League",
+      "country": "Singapore"
+    },
+    {
+      "id": 1445917,
+      "home": "Kapaz",
+      "away": "Qabala",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Premyer Liqa",
+      "country": "Azerbaijan"
+    },
+    {
+      "id": 1451609,
+      "home": "Cherno More Varna",
+      "away": "Slavia Sofia",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "First League",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1477607,
+      "home": "Tanjong Pagar",
+      "away": "Home United",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Premier League",
+      "country": "Singapore"
+    },
+    {
+      "id": 1491114,
+      "home": "Phrae United",
+      "away": "Esan Pattaya",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Thai League 2",
+      "country": "Thailand"
+    },
+    {
+      "id": 1491285,
+      "home": "Chonburi FC",
+      "away": "Rayong FC",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Thai League 1",
+      "country": "Thailand"
+    },
+    {
+      "id": 1491286,
+      "home": "Lamphun Warrior",
+      "away": "Ayutthaya FC",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Thai League 1",
+      "country": "Thailand"
+    },
+    {
+      "id": 1521318,
+      "home": "SC Delhi",
+      "away": "Kerala Blasters",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "Indian Super League",
+      "country": "India"
+    },
+    {
+      "id": 1532650,
+      "home": "Rizhao Yuqi",
+      "away": "Changchun Xidu",
+      "date": "2026-04-05T11:30:00+00:00",
+      "league": "League Two",
+      "country": "China"
+    },
+    {
+      "id": 1523090,
+      "home": "Tianjin Teda",
+      "away": "Shanghai Shenhua",
+      "date": "2026-04-05T11:35:00+00:00",
+      "league": "Super League",
+      "country": "China"
+    },
+    {
+      "id": 1391112,
+      "home": "Getafe",
+      "away": "Athletic Club",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "La Liga",
+      "country": "Spain"
+    },
+    {
+      "id": 1392131,
+      "home": "Eibar",
+      "away": "AD Ceuta FC",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1403792,
+      "home": "Persepam Madura Utd",
+      "away": "Pusamania Borneo",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Liga 1",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1403793,
+      "home": "Semen Padang",
+      "away": "Persib Bandung",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Liga 1",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1406863,
+      "home": "Dynamo Schwerin",
+      "away": "Sparta Lichtenberg",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Oberliga - Nordost-Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1406864,
+      "home": "Croatia Berlin",
+      "away": "Hansa Rostock II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Oberliga - Nordost-Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1407701,
+      "home": "Hertha BSC II",
+      "away": "Magdeburg II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Regionalliga - Nordost",
+      "country": "Germany"
+    },
+    {
+      "id": 1407704,
+      "home": "BFC Preussen",
+      "away": "Greifswalder FC",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Regionalliga - Nordost",
+      "country": "Germany"
+    },
+    {
+      "id": 1408264,
+      "home": "Eintracht Norderstedt",
+      "away": "Werder Bremen II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Regionalliga - Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1409941,
+      "home": "Paderborn II",
+      "away": "Rot-weiss Oberhausen",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Regionalliga - West",
+      "country": "Germany"
+    },
+    {
+      "id": 1414690,
+      "home": "Monori Se",
+      "away": "Szeged-Csanád II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415115,
+      "home": "DEAC",
+      "away": "Cigand SE",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1442392,
+      "home": "Wolfsburg II W",
+      "away": "Turbine Potsdam W",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1442393,
+      "home": "Bayern München II W",
+      "away": "Viktoria Berlin W",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1442395,
+      "home": "Eintracht Frankfurt II W",
+      "away": "Andernach W",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1442396,
+      "home": "Borussia Monchengladbach W",
+      "away": "Mainz 05 W",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1442397,
+      "home": "Bochum",
+      "away": "Ingolstadt",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1442398,
+      "home": "Warbeyen",
+      "away": "Stuttgart",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "2. Frauen Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1470779,
+      "home": "Bidco United",
+      "away": "KCB",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "FKF Premier League",
+      "country": "Kenya"
+    },
+    {
+      "id": 1491115,
+      "home": "Chainat",
+      "away": "Police Tero",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Thai League 2",
+      "country": "Thailand"
+    },
+    {
+      "id": 1491287,
+      "home": "Nakhon Ratchasima FC",
+      "away": "Uthai Thani",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Thai League 1",
+      "country": "Thailand"
+    },
+    {
+      "id": 1494113,
+      "home": "AIK Stockholm",
+      "away": "Halmstad",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Allsvenskan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1494119,
+      "home": "Kalmar FF",
+      "away": "Vasteras SK FK",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Allsvenskan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1497490,
+      "home": "Wathba",
+      "away": "Al Karama",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Premier League",
+      "country": "Syria"
+    },
+    {
+      "id": 1503307,
+      "home": "FC Renaissance",
+      "away": "Dauphins Noirs",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1510714,
+      "home": "Helges",
+      "away": "Skiljebo",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Division 2 - Norra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1510894,
+      "home": "Karlskrona",
+      "away": "IFK Trelleborg",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Division 2 - Östra Götaland",
+      "country": "Sweden"
+    },
+    {
+      "id": 1510895,
+      "home": "Linero",
+      "away": "Oskarshamns AIK",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Division 2 - Östra Götaland",
+      "country": "Sweden"
+    },
+    {
+      "id": 1514608,
+      "home": "Luanda Villa",
+      "away": "Migori Youth",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League",
+      "country": "Kenya"
+    },
+    {
+      "id": 1516976,
+      "home": "Nestos Chrisoupolis",
+      "away": "Kampaniakos Chalastra",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1516978,
+      "home": "PAS Giannina",
+      "away": "Makedonikos Neapolis",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1516979,
+      "home": "Kavala",
+      "away": "PAOK II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1516988,
+      "home": "PAS Giannina",
+      "away": "Kavala",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1516990,
+      "home": "Makedonikos Neapolis",
+      "away": "Kampaniakos Chalastra",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1516992,
+      "home": "PAOK II",
+      "away": "Nestos Chrisoupolis",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Super League 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1517043,
+      "home": "Chernolomets 1919",
+      "away": "Chernomorets Balchik",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Third League - Northeast",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1517134,
+      "home": "Inter Turku II",
+      "away": "JJK",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Ykkönen",
+      "country": "Finland"
+    },
+    {
+      "id": 1518947,
+      "home": "Deltras",
+      "away": "Persela Lamongan",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Liga 2",
+      "country": "Indonesia"
+    },
+    {
+      "id": 1526402,
+      "home": "Arsenal W",
+      "away": "Brighton W",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "FA Women's Cup",
+      "country": "England"
+    },
+    {
+      "id": 1526694,
+      "home": "Dinamo Bryansk",
+      "away": "Alaniya Vladikavkaz",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League A - Division A Silver",
+      "country": "Russia"
+    },
+    {
+      "id": 1526695,
+      "home": "Dinamo Stavropol",
+      "away": "Dinamo Vladivostok",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League A - Division A Silver",
+      "country": "Russia"
+    },
+    {
+      "id": 1527653,
+      "home": "Khosilot Farkhor",
+      "away": "Sardor Tursunzoda",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Vysshaya Liga",
+      "country": "Tajikistan"
+    },
+    {
+      "id": 1527657,
+      "home": "Parvoz",
+      "away": "Regar-TadAZ",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Vysshaya Liga",
+      "country": "Tajikistan"
+    },
+    {
+      "id": 1529164,
+      "home": "Hegelmann II",
+      "away": "Be1 NFA",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "1 Lyga",
+      "country": "Lithuania"
+    },
+    {
+      "id": 1530950,
+      "home": "Shortan",
+      "away": "Olimpik-Mobiuz",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Pro League A",
+      "country": "Uzbekistan"
+    },
+    {
+      "id": 1531516,
+      "home": "Uta Arad",
+      "away": "Metaloglobus",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Liga I",
+      "country": "Romania"
+    },
+    {
+      "id": 1532474,
+      "home": "Altyn Asyr",
+      "away": "Aşgabat",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Ýokary Liga",
+      "country": "Turkmenistan"
+    },
+    {
+      "id": 1533403,
+      "home": "Aris Petroupolis",
+      "away": "Afantou",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Gamma Ethniki - Group 5",
+      "country": "Greece"
+    },
+    {
+      "id": 1533404,
+      "home": "Asteras Kaisarianis",
+      "away": "Diagoras",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Gamma Ethniki - Group 5",
+      "country": "Greece"
+    },
+    {
+      "id": 1533405,
+      "home": "Nea Artaki",
+      "away": "Karystos",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Gamma Ethniki - Group 5",
+      "country": "Greece"
+    },
+    {
+      "id": 1533415,
+      "home": "Apollon Kalyt.",
+      "away": "Amarynthiakos",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Gamma Ethniki - Group 5",
+      "country": "Greece"
+    },
+    {
+      "id": 1533416,
+      "home": "Kentavros",
+      "away": "Nea Ionia",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Gamma Ethniki - Group 5",
+      "country": "Greece"
+    },
+    {
+      "id": 1533809,
+      "home": "Adama Kenema",
+      "away": "Negelle Arsi",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ethiopia"
+    },
+    {
+      "id": 1534233,
+      "home": "FC Noah",
+      "away": "BKMA",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Premier League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1534606,
+      "home": "Brøndby",
+      "away": "Nordsjælland",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Kvindeliga",
+      "country": "Denmark"
+    },
+    {
+      "id": 1536313,
+      "home": "Murom",
+      "away": "Dinamo St. Petersburg",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League - Group 2",
+      "country": "Russia"
+    },
+    {
+      "id": 1536314,
+      "home": "Tver",
+      "away": "Spartak Moscow 2",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League - Group 2",
+      "country": "Russia"
+    },
+    {
+      "id": 1536315,
+      "home": "Torpedo Vladimir",
+      "away": "Yenisey II",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League - Group 2",
+      "country": "Russia"
+    },
+    {
+      "id": 1536527,
+      "home": "Metallurg Lipetsk",
+      "away": "Kvant",
+      "date": "2026-04-05T12:00:00+00:00",
+      "league": "Second League - Group 3",
+      "country": "Russia"
+    },
+    {
+      "id": 1523036,
+      "home": "Selangor",
+      "away": "Kuching FA",
+      "date": "2026-04-05T12:15:00+00:00",
+      "league": "Malaysia Cup",
+      "country": "Malaysia"
+    },
+    {
+      "id": 1380337,
+      "home": "Diosgyori VTK",
+      "away": "Puskas Academy",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "NB I",
+      "country": "Hungary"
+    },
+    {
+      "id": 1381122,
+      "home": "FC Volendam",
+      "away": "Feyenoord",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Eredivisie",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1381124,
+      "home": "Heerenveen",
+      "away": "Heracles",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Eredivisie",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1391586,
+      "home": "Obolon'-Brovar",
+      "away": "Zorya Luhansk",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Premier League",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1391589,
+      "home": "Shakhtar Donetsk",
+      "away": "Ruh Lviv",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Premier League",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1525816,
+      "home": "Bate Borisov",
+      "away": "Baranovichi",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Premier League",
+      "country": "Belarus"
+    },
+    {
+      "id": 1527559,
+      "home": "Dordoi Bishkek",
+      "away": "Bars",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Premier League",
+      "country": "Kyrgyzstan"
+    },
+    {
+      "id": 1531236,
+      "home": "TSV Hartberg",
+      "away": "Red Bull Salzburg",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Bundesliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1531237,
+      "home": "Lask Linz",
+      "away": "Austria Vienna",
+      "date": "2026-04-05T12:30:00+00:00",
+      "league": "Bundesliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1532475,
+      "home": "Arkadag",
+      "away": "Merw",
+      "date": "2026-04-05T12:45:00+00:00",
+      "league": "Ýokary Liga",
+      "country": "Turkmenistan"
+    },
+    {
+      "id": 1378164,
+      "home": "Cremonese",
+      "away": "Bologna",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Serie A",
+      "country": "Italy"
+    },
+    {
+      "id": 1382854,
+      "home": "Livingston",
+      "away": "Heart Of Midlothian",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premiership",
+      "country": "Scotland"
+    },
+    {
+      "id": 1387941,
+      "home": "Angers",
+      "away": "Lyon",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "France"
+    },
+    {
+      "id": 1395285,
+      "home": "Jedinstvo Ub",
+      "away": "Dubočica",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395286,
+      "home": "Kabel Novi Sad",
+      "away": "FK Trayal",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395287,
+      "home": "Macva",
+      "away": "Stepojevac Vaga",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395288,
+      "home": "Tekstilac Odžaci",
+      "away": "Grafičar",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395289,
+      "home": "FK Vozdovac",
+      "away": "Dinamo Jug",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395290,
+      "home": "OFK Vršac",
+      "away": "Semendrija 1924",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1395291,
+      "home": "Zemun",
+      "away": "FAP",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1398644,
+      "home": "Sivasspor",
+      "away": "Esenler Erokspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "1. Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1406676,
+      "home": "Gau-Odernheim",
+      "away": "TuS RW Koblenz",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Oberliga - Rheinland-Pfalz / Saar",
+      "country": "Germany"
+    },
+    {
+      "id": 1415547,
+      "home": "Vora",
+      "away": "Teuta Durrës",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Superliga",
+      "country": "Albania"
+    },
+    {
+      "id": 1417182,
+      "home": "Crystal Palace W",
+      "away": "Ipswich Town W",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Women's Championship",
+      "country": "England"
+    },
+    {
+      "id": 1417183,
+      "home": "Newcastle United W",
+      "away": "Nottingham Forest W",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Women's Championship",
+      "country": "England"
+    },
+    {
+      "id": 1419567,
+      "home": "Borac Cacak",
+      "away": "Loznica",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Prva Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1448434,
+      "home": "Beykoz İshaklıspor",
+      "away": "Bursa Yıldırımspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448435,
+      "home": "Kestel Çilek",
+      "away": "Silivrispor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448436,
+      "home": "İnkılapspor",
+      "away": "Çankaya FK",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448437,
+      "home": "Çorluspor 1947",
+      "away": "Edirnespor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448438,
+      "home": "1926 Polatlı Belediye",
+      "away": "Küçükçekmece Sinopspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448439,
+      "home": "Etimesgut SK",
+      "away": "Yalova Yeşilovaspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448440,
+      "home": "Galata",
+      "away": "İnegöl Kafkas Gençlik",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1448441,
+      "home": "Nilüfer Belediye",
+      "away": "Kartal Bulvarspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 1",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449134,
+      "home": "Altay",
+      "away": "İzmir Çoruhlu FK",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449135,
+      "home": "Afjet Afyonspor",
+      "away": "Nazilli Spor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449136,
+      "home": "Uşak Spor",
+      "away": "Anadolu Üniversitesi",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449137,
+      "home": "Ayvalikgucu",
+      "away": "Alanya 1221 FK",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449138,
+      "home": "Denizli İYG",
+      "away": "Balıkesirspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449139,
+      "home": "Eskişehirspor",
+      "away": "Kütahyaspor",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449140,
+      "home": "Söke 1970",
+      "away": "Tire 2021 FK",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1449141,
+      "home": "Bornova 1877",
+      "away": "Karsiyaka",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Lig - Group 4",
+      "country": "Turkey"
+    },
+    {
+      "id": 1450309,
+      "home": "Aywaille",
+      "away": "RUS Binche",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Second Amateur Division - ACFF",
+      "country": "Belgium"
+    },
+    {
+      "id": 1450310,
+      "home": "Sporting Bruxelles",
+      "away": "Acren-Lessines",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Second Amateur Division - ACFF",
+      "country": "Belgium"
+    },
+    {
+      "id": 1450311,
+      "home": "Jette",
+      "away": "Raeren-Eynatten",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Second Amateur Division - ACFF",
+      "country": "Belgium"
+    },
+    {
+      "id": 1450313,
+      "home": "Flénu",
+      "away": "Braine",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Second Amateur Division - ACFF",
+      "country": "Belgium"
+    },
+    {
+      "id": 1477212,
+      "home": "Tabora United",
+      "away": "Singida Black Stars",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligi kuu Bara",
+      "country": "Tanzania"
+    },
+    {
+      "id": 1489522,
+      "home": "Velké Hamry",
+      "away": "Arsenal Česká Lípa",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. liga - CFL B",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1495193,
+      "home": "CAPS United",
+      "away": "Manica Diamonds",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier Soccer League",
+      "country": "Zimbabwe"
+    },
+    {
+      "id": 1495198,
+      "home": "Simba Bhora",
+      "away": "Dynamos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier Soccer League",
+      "country": "Zimbabwe"
+    },
+    {
+      "id": 1495443,
+      "home": "Uppsala W",
+      "away": "Piteå W",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Damallsvenskan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1496019,
+      "home": "Sotra",
+      "away": "Lysekloster",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "2. Division - Group 1",
+      "country": "Norway"
+    },
+    {
+      "id": 1497113,
+      "home": "Tromsø II",
+      "away": "Skjetten",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "3. Division - Girone 5",
+      "country": "Norway"
+    },
+    {
+      "id": 1497515,
+      "home": "Norrby IF",
+      "away": "IK brage",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Superettan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1497519,
+      "home": "GIF Sundsvall",
+      "away": "United Nordic",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Superettan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1503268,
+      "home": "CS Manika",
+      "away": "Blessing",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1503313,
+      "home": "Don Bosco",
+      "away": "Simba",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1503342,
+      "home": "Don Bosco",
+      "away": "Saint-Luc",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1503386,
+      "home": "TP Mazembe",
+      "away": "FC Tshikas",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1507885,
+      "home": "Gorilla",
+      "away": "Musanze",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "National Soccer League",
+      "country": "Rwanda"
+    },
+    {
+      "id": 1510713,
+      "home": "Bollstanäs",
+      "away": "Gute",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Division 2 - Norra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1515793,
+      "home": "Tukums",
+      "away": "Grobiņa",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Virsliga",
+      "country": "Latvia"
+    },
+    {
+      "id": 1517045,
+      "home": "Ludogorets III",
+      "away": "Svetkavitsa 14",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Third League - Northeast",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1521840,
+      "home": "CSF Bălți",
+      "away": "Petrocub",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Super Liga",
+      "country": "Moldova"
+    },
+    {
+      "id": 1523347,
+      "home": "Luftëtari",
+      "away": "Besa Kavajë",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "1st Division",
+      "country": "Albania"
+    },
+    {
+      "id": 1527475,
+      "home": "Sreenidi Deccan",
+      "away": "Aizawl",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "I-League",
+      "country": "India"
+    },
+    {
+      "id": 1527656,
+      "home": "Istiqlol",
+      "away": "Ravshan",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Vysshaya Liga",
+      "country": "Tajikistan"
+    },
+    {
+      "id": 1527917,
+      "home": "Kairat Almaty",
+      "away": "FC Astana",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier League",
+      "country": "Kazakhstan"
+    },
+    {
+      "id": 1531419,
+      "home": "Dinamo Ferizaj",
+      "away": "Ramiz Sadiku",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1531421,
+      "home": "Kika",
+      "away": "FC Besa Peja",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1531422,
+      "home": "Liria Prizren",
+      "away": "Prizreni",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1531424,
+      "home": "Suhareka",
+      "away": "Vëllaznimi",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1531426,
+      "home": "Vjosa",
+      "away": "2 Korriku",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1531427,
+      "home": "Vushtrria",
+      "away": "Trepça'89",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Liga E Pare",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1533373,
+      "home": "Graniths Agias Marinas",
+      "away": "Aias Salamina",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533374,
+      "home": "Ilisiakos",
+      "away": "Giouchtas",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533375,
+      "home": "Chaidari",
+      "away": "Atsalenios",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533388,
+      "home": "Ionikos",
+      "away": "Thyella Diastavroseos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533389,
+      "home": "Asteras Varis",
+      "away": "AE Mykonos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533390,
+      "home": "Saronikos Anavyssou",
+      "away": "Ethnikos Piraeus",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 6",
+      "country": "Greece"
+    },
+    {
+      "id": 1533428,
+      "home": "Panachaiki FC",
+      "away": "Loutraki",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533429,
+      "home": "Pangytheatikos",
+      "away": "Thyella Patras",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533430,
+      "home": "Panthouriakos",
+      "away": "Ermis Meligous",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533443,
+      "home": "Pelopas Kiatou",
+      "away": "Panegialios",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533444,
+      "home": "Pyrgos 1968",
+      "away": "Miltiadis Pyrgos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533445,
+      "home": "Zakynthos",
+      "away": "Korinthos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 4",
+      "country": "Greece"
+    },
+    {
+      "id": 1533458,
+      "home": "Lefkimmi",
+      "away": "A. Schimatari",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533459,
+      "home": "Nea Selefkia",
+      "away": "Anthoupoli",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533460,
+      "home": "Proodos Rogon",
+      "away": "Anagennisi Artas",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533473,
+      "home": "Trikala",
+      "away": "Aris Filiates",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533474,
+      "home": "Asteras Stavros",
+      "away": "Tilikratis",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533475,
+      "home": "Lamia",
+      "away": "Elassona",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 3",
+      "country": "Greece"
+    },
+    {
+      "id": 1533488,
+      "home": "Eordaikos",
+      "away": "Sarakinos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533489,
+      "home": "Evosmou",
+      "away": "Akrites Sykeon",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533490,
+      "home": "Kozani",
+      "away": "Asteras Kard.",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533503,
+      "home": "Apollon Pontou",
+      "away": "Ermis Exochi",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533504,
+      "home": "Pierikos",
+      "away": "Alexandreia",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533505,
+      "home": "Veria",
+      "away": "Ethnikos Neou Keramidiou",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 2",
+      "country": "Greece"
+    },
+    {
+      "id": 1533518,
+      "home": "Doxa Dramas",
+      "away": "Iraklis Therm.",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533519,
+      "home": "Poseidon Nea Michaniona",
+      "away": "Aetos Orfani",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533520,
+      "home": "Xanthi FC",
+      "away": "Panthrakikos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533533,
+      "home": "Apollon Krya Vrysi",
+      "away": "Kilkisiakos",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533534,
+      "home": "PAOK Dytiko",
+      "away": "Thermaikos Thermis",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533535,
+      "home": "PAO Kristoni",
+      "away": "Orestis Orestiadas",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Gamma Ethniki - Group 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1533810,
+      "home": "Awassa Kenema",
+      "away": "Welwalo Adigrat Uni",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ethiopia"
+    },
+    {
+      "id": 1534030,
+      "home": "Paraguari AC",
+      "away": "Deportivo Santani",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Division Intermedia",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1534031,
+      "home": "Resistencia",
+      "away": "Atlético Tembetary",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Division Intermedia",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1534887,
+      "home": "Arsenal Tula",
+      "away": "Fakel",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "First League",
+      "country": "Russia"
+    },
+    {
+      "id": 1535135,
+      "home": "TS Galaxy",
+      "away": "Milford FC",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Cup",
+      "country": "South-Africa"
+    },
+    {
+      "id": 1535842,
+      "home": "Portuguesa Santista",
+      "away": "Paulista",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Paulista - A3",
+      "country": "Brazil"
+    },
+    {
+      "id": 1535844,
+      "home": "XV de Jau",
+      "away": "Rio Claro",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Paulista - A3",
+      "country": "Brazil"
+    },
+    {
+      "id": 1536312,
+      "home": "Luki-Energiya",
+      "away": "Kosmos Dolgoprudny",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Second League - Group 2",
+      "country": "Russia"
+    },
+    {
+      "id": 1537134,
+      "home": "Drita",
+      "away": "Malisheva",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Superliga",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1537135,
+      "home": "Drenica Skënderaj",
+      "away": "Prishtina",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Superliga",
+      "country": "Kosovo"
+    },
+    {
+      "id": 1537227,
+      "home": "Albion FC",
+      "away": "Cerro Largo",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1537402,
+      "home": "Ethnikos Achna",
+      "away": "Anorthosis",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "1. Division",
+      "country": "Cyprus"
+    },
+    {
+      "id": 1538559,
+      "home": "Uzbekistan U20 W",
+      "away": "Korea DPR U20",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "AFC U20 Asian Cup - Women",
+      "country": "World"
+    },
+    {
+      "id": 1538560,
+      "home": "Chinese Taipei U20 W",
+      "away": "Japan U20 W",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "AFC U20 Asian Cup - Women",
+      "country": "World"
+    },
+    {
+      "id": 1538973,
+      "home": "Lijabatho",
+      "away": "Liphakoe",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier League",
+      "country": "Lesotho"
+    },
+    {
+      "id": 1538974,
+      "home": "Majantja",
+      "away": "Limkokwing University",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "Premier League",
+      "country": "Lesotho"
+    },
+    {
+      "id": 1539598,
+      "home": "Linfield W",
+      "away": "Shamrock Rovers W",
+      "date": "2026-04-05T13:00:00+00:00",
+      "league": "All-Island Cup - Women",
+      "country": "World"
+    },
+    {
+      "id": 1470778,
+      "home": "Nairobi United",
+      "away": "Shabana",
+      "date": "2026-04-05T13:15:00+00:00",
+      "league": "FKF Premier League",
+      "country": "Kenya"
+    },
+    {
+      "id": 1384870,
+      "home": "Baník Ostrava",
+      "away": "Slavia Praha",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Czech Liga",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1388558,
+      "home": "Union Berlin",
+      "away": "FC St. Pauli",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1400209,
+      "home": "Dinamo Makhachkala",
+      "away": "Baltika",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Premier League",
+      "country": "Russia"
+    },
+    {
+      "id": 1445234,
+      "home": "FK Polimlje Prijepolje",
+      "away": "FK Zlatibor",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Srpska Liga - West",
+      "country": "Serbia"
+    },
+    {
+      "id": 1446106,
+      "home": "Golemo Konjari",
+      "away": "Vardar Negotino",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Second League",
+      "country": "Macedonia"
+    },
+    {
+      "id": 1475164,
+      "home": "Black Lions",
+      "away": "Gaborone United",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Premier League",
+      "country": "Botswana"
+    },
+    {
+      "id": 1478312,
+      "home": "Rio Ave W",
+      "away": "Damaiense W",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "1a Divisão - Women",
+      "country": "Portugal"
+    },
+    {
+      "id": 1487532,
+      "home": "Chotebor",
+      "away": "FS Třebíč",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "4. liga - Divizie D",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487648,
+      "home": "Kozlovice",
+      "away": "Baťov",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "4. liga - Divizie E",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1487651,
+      "home": "Skaštice",
+      "away": "Šternberk",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "4. liga - Divizie E",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1522775,
+      "home": "Panevėžys",
+      "away": "Džiugas Telšiai",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "A Lyga",
+      "country": "Lithuania"
+    },
+    {
+      "id": 1525543,
+      "home": "US Ben Guerdane",
+      "away": "ES Metlaoui",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 1",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1525545,
+      "home": "Club Africain",
+      "away": "AS Gabes",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 1",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1525546,
+      "home": "CS Sfaxien",
+      "away": "JS Kairouanaise",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 1",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1526404,
+      "home": "Charlton Athletic W",
+      "away": "Liverpool W",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "FA Women's Cup",
+      "country": "England"
+    },
+    {
+      "id": 1528485,
+      "home": "Komárno",
+      "away": "AS Trencin",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Super Liga",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1531702,
+      "home": "Struga",
+      "away": "FK Rabotnicki",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "First League",
+      "country": "Macedonia"
+    },
+    {
+      "id": 1537065,
+      "home": "Stade Gabesien",
+      "away": "EGS Gafsa",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537067,
+      "home": "M'saken",
+      "away": "BS Bouhajla",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537069,
+      "home": "Ksour Essef",
+      "away": "EO Sidi Bouzid",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537073,
+      "home": "US Tataouine",
+      "away": "Menzel Bourguiba",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537076,
+      "home": "CS Chebba",
+      "away": "CS Hammam-Lif",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537077,
+      "home": "Bouselem",
+      "away": "ES Hammam-Sousse",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1537078,
+      "home": "AS Agareb",
+      "away": "EM Mahdia",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Ligue 2",
+      "country": "Tunisia"
+    },
+    {
+      "id": 1538975,
+      "home": "Matlama",
+      "away": "LMPS",
+      "date": "2026-04-05T13:30:00+00:00",
+      "league": "Premier League",
+      "country": "Lesotho"
+    },
+    {
+      "id": 1471976,
+      "home": "Gulf United",
+      "away": "Hatta SC",
+      "date": "2026-04-05T13:45:00+00:00",
+      "league": "Division 1",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1471979,
+      "home": "Al Urooba",
+      "away": "Majd",
+      "date": "2026-04-05T13:45:00+00:00",
+      "league": "Division 1",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1510716,
+      "home": "Lidingö",
+      "away": "Korsnäs",
+      "date": "2026-04-05T13:45:00+00:00",
+      "league": "Division 2 - Norra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1535023,
+      "home": "Al Seeb",
+      "away": "Smail",
+      "date": "2026-04-05T13:45:00+00:00",
+      "league": "Professional League",
+      "country": "Oman"
+    },
+    {
+      "id": 1471978,
+      "home": "Ittifaq",
+      "away": "Dubai City",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Division 1",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1471980,
+      "home": "Al Arabi",
+      "away": "Al Jazira Al Hamra",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Division 1",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1471981,
+      "home": "Al Hamriyah",
+      "away": "Al Thaid",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Division 1",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535131,
+      "home": "Dibba Al-Fujairah",
+      "away": "Al-Dhafra",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Pro League",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535132,
+      "home": "Khorfakkan",
+      "away": "Baniyas SC",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Pro League",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535946,
+      "home": "Al Wahda U23",
+      "away": "Al Nasr U23",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Pro League U23",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535947,
+      "home": "Ittihad Kalba U23",
+      "away": "Al Bataeh U23",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Pro League U23",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535949,
+      "home": "Al Jazira U23",
+      "away": "Shabab Al-Ahli Dubai U23",
+      "date": "2026-04-05T13:50:00+00:00",
+      "league": "Pro League U23",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1392796,
+      "home": "Seraing United",
+      "away": "Patro Eisden",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Challenger Pro League",
+      "country": "Belgium"
+    },
+    {
+      "id": 1392798,
+      "home": "Liège",
+      "away": "Olympic Charleroi",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Challenger Pro League",
+      "country": "Belgium"
+    },
+    {
+      "id": 1393998,
+      "home": "Karcag SE",
+      "away": "Ajka",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394001,
+      "home": "Mezokovesd-zsory",
+      "away": "Fehérvár FC",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394676,
+      "home": "Antalyaspor",
+      "away": "Eyüpspor",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Süper Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1414475,
+      "home": "Pénzügyőr",
+      "away": "Iváncsa",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414477,
+      "home": "Szekszárd",
+      "away": "Kaposvar",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414479,
+      "home": "Érdi VSE",
+      "away": "Dombóvári",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414692,
+      "home": "ESMTK",
+      "away": "Szegedi VSE",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414693,
+      "home": "Csep-Gól",
+      "away": "Dabas",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414694,
+      "home": "BKV Előre",
+      "away": "Gyulai Termál",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414696,
+      "home": "Hódmezővásárhely",
+      "away": "Martfűi LSE",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Southeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414913,
+      "home": "Komárom",
+      "away": "Haladás VSE",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414914,
+      "home": "MTE 1904",
+      "away": "Dorogi FC",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414915,
+      "home": "Tatabánya",
+      "away": "Pápai Perutz",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414917,
+      "home": "Balatonfüredi",
+      "away": "Zsámbéki SK",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415111,
+      "home": "Tiszafuredi VSE",
+      "away": "Diósgyőr II",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415112,
+      "home": "Sényő Carnifex",
+      "away": "Tiszaújváros",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415113,
+      "home": "Füzesabony",
+      "away": "FC Hatvan",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415116,
+      "home": "Eger",
+      "away": "Gödöllő",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1415186,
+      "home": "Ózd Sajóvölgye",
+      "away": "Putnok VSE",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "NB III - Northeast",
+      "country": "Hungary"
+    },
+    {
+      "id": 1422061,
+      "home": "Baník Kalinovo",
+      "away": "Jednota Bánová",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "3. liga - Center",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1422062,
+      "home": "Podkonice",
+      "away": "Fiľakovo",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "3. liga - Center",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1422231,
+      "home": "Slovan Sabinov",
+      "away": "Poprad",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "3. liga - East",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1422447,
+      "home": "Veľké Ludince",
+      "away": "MŠK Senec",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "3. liga - West",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1431818,
+      "home": "Zamora",
+      "away": "Unionistas de Salamanca",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Primera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1442009,
+      "home": "Isparta 32 Spor",
+      "away": "Yeni Malatyaspor",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "2. Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1442014,
+      "home": "Arnavutköy Belediyespor",
+      "away": "Yeni Mersin Idmanyurdu",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "2. Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1445921,
+      "home": "Sumqayıt",
+      "away": "Neftchi Baku",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Premyer Liqa",
+      "country": "Azerbaijan"
+    },
+    {
+      "id": 1449512,
+      "home": "Sutjeska Foča",
+      "away": "Kozara Gradiška",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "1st League - RS",
+      "country": "Bosnia"
+    },
+    {
+      "id": 1449516,
+      "home": "FK Romanija Pale",
+      "away": "BSK Banja Luka",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "1st League - RS",
+      "country": "Bosnia"
+    },
+    {
+      "id": 1451608,
+      "home": "Dobrudzha",
+      "away": "Levski Sofia",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "First League",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1451891,
+      "home": "CSKA Sofia II",
+      "away": "Marek",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Second League",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1460976,
+      "home": "Cádiz II",
+      "away": "Recreativo Huelva",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1471716,
+      "home": "CD Lunda-Sul",
+      "away": "Kabuscorp",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Girabola",
+      "country": "Angola"
+    },
+    {
+      "id": 1471719,
+      "home": "1º de Maio",
+      "away": "Recreativo do Libolo",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Girabola",
+      "country": "Angola"
+    },
+    {
+      "id": 1495442,
+      "home": "Rosengård W",
+      "away": "AIK",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Damallsvenskan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1495775,
+      "home": "Stromsgodset",
+      "away": "Stabaek",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "1. Division",
+      "country": "Norway"
+    },
+    {
+      "id": 1503382,
+      "home": "Renaissance",
+      "away": "Motema Pembe",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Congo-DR"
+    },
+    {
+      "id": 1504373,
+      "home": "Atvidabergs FF",
+      "away": "Jonkopings Sodra",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Ettan - Södra",
+      "country": "Sweden"
+    },
+    {
+      "id": 1505093,
+      "home": "Assyriska FF",
+      "away": "Stockholm Internazionale",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Ettan - Norra",
+      "country": "Sweden"
+    },
+    {
+      "id": 1510718,
+      "home": "Falu BS",
+      "away": "Kungsängen",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Division 2 - Norra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1510897,
+      "home": "Staffanstorp United",
+      "away": "Berga",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Division 2 - Östra Götaland",
+      "country": "Sweden"
+    },
+    {
+      "id": 1511080,
+      "home": "Örebro Syrianska",
+      "away": "Rågsved",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Division 2 - Södra Svealand",
+      "country": "Sweden"
+    },
+    {
+      "id": 1512860,
+      "home": "PWD Bamenda",
+      "away": "Aigle Royal de Moungo",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1512864,
+      "home": "Panthère",
+      "away": "Aigle Royal",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1512865,
+      "home": "Stade Renard",
+      "away": "Fortuna Mfou",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1512866,
+      "home": "Victoria United",
+      "away": "Canon",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1517135,
+      "home": "KuPS Akatemia",
+      "away": "OLS",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Ykkönen",
+      "country": "Finland"
+    },
+    {
+      "id": 1521319,
+      "home": "Mumbai City",
+      "away": "Odisha",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Indian Super League",
+      "country": "India"
+    },
+    {
+      "id": 1523428,
+      "home": "Troyan 2025",
+      "away": "Etar VT II",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Third League - Northwest",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1527923,
+      "home": "Zhenys",
+      "away": "Okzhetpes",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Premier League",
+      "country": "Kazakhstan"
+    },
+    {
+      "id": 1534607,
+      "home": "Køge",
+      "away": "AGF",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Kvindeliga",
+      "country": "Denmark"
+    },
+    {
+      "id": 1534888,
+      "home": "Rotor Volgograd",
+      "away": "FK Neftekhimik",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "First League",
+      "country": "Russia"
+    },
+    {
+      "id": 1537109,
+      "home": "Levadiakos",
+      "away": "Aris Thessalonikis",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Super League 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1537110,
+      "home": "Volos NFC",
+      "away": "OFI",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Super League 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1537391,
+      "home": "Apoel Nicosia",
+      "away": "Aris",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "1. Division",
+      "country": "Cyprus"
+    },
+    {
+      "id": 1537572,
+      "home": "Amal Tiznit",
+      "away": "Wydad Fès",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Botola 2",
+      "country": "Morocco"
+    },
+    {
+      "id": 1537573,
+      "home": "USM Oujda",
+      "away": "Chabab Ben Guerir",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Botola 2",
+      "country": "Morocco"
+    },
+    {
+      "id": 1537574,
+      "home": "Widad Témara",
+      "away": "El Massira",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Botola 2",
+      "country": "Morocco"
+    },
+    {
+      "id": 1538321,
+      "home": "Gharraf",
+      "away": "Erbil",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1538322,
+      "home": "Al Kahrabaa",
+      "away": "Al-Qasim",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1539585,
+      "home": "Radnicki Pirot",
+      "away": "Sloga Leskovac",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Srpska Liga - East",
+      "country": "Serbia"
+    },
+    {
+      "id": 1539586,
+      "home": "Vlasina",
+      "away": "Morava Ćuprija",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Srpska Liga - East",
+      "country": "Serbia"
+    },
+    {
+      "id": 1539587,
+      "home": "Brzi Brod",
+      "away": "Sinđelić",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Srpska Liga - East",
+      "country": "Serbia"
+    },
+    {
+      "id": 1539596,
+      "home": "FK T6 Nika",
+      "away": "Jedinstvo Su",
+      "date": "2026-04-05T14:00:00+00:00",
+      "league": "Srpska Liga - Belgrade",
+      "country": "Serbia"
+    },
+    {
+      "id": 1391118,
+      "home": "Valencia",
+      "away": "Celta Vigo",
+      "date": "2026-04-05T14:15:00+00:00",
+      "league": "La Liga",
+      "country": "Spain"
+    },
+    {
+      "id": 1396982,
+      "home": "FC Andorra",
+      "away": "Racing Santander",
+      "date": "2026-04-05T14:15:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1531959,
+      "home": "Carl Zeiss Jena  W",
+      "away": "VfL Wolfsburg W",
+      "date": "2026-04-05T14:15:00+00:00",
+      "league": "DFB Pokal - Women",
+      "country": "Germany"
+    },
+    {
+      "id": 1394358,
+      "home": "FC Saarbrücken",
+      "away": "FC Ingolstadt 04",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "3. Liga",
+      "country": "Germany"
+    },
+    {
+      "id": 1460060,
+      "home": "SS Reyes II",
+      "away": "Trival Valderas",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Tercera División RFEF - Group 7",
+      "country": "Spain"
+    },
+    {
+      "id": 1464343,
+      "home": "Admira II",
+      "away": "Korneuburg",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464344,
+      "home": "St. Peter",
+      "away": "Zwettl",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464345,
+      "home": "Stockerau",
+      "away": "Scheiblingkirchen",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464346,
+      "home": "Kilb",
+      "away": "Ardagger",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464347,
+      "home": "Schrems",
+      "away": "St. Pölten II",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464348,
+      "home": "Ebreichsdorf",
+      "away": "Ortmann",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464349,
+      "home": "Wieselburg",
+      "away": "Ybbs",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1464350,
+      "home": "SC Wiener Neustadt",
+      "away": "Langenrohr",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Landesliga - Niederosterreich",
+      "country": "Austria"
+    },
+    {
+      "id": 1489517,
+      "home": "Sokol Brozany",
+      "away": "Varnsdorf",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "3. liga - CFL B",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1489518,
+      "home": "Kolín",
+      "away": "Jablonec II",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "3. liga - CFL B",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1489523,
+      "home": "Sokol Zápy",
+      "away": "Teplice II",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "3. liga - CFL B",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1489913,
+      "home": "Spartak Police n/Metují",
+      "away": "Vysoké Mýto",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "4. liga - Divizie C",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1489914,
+      "home": "Svitavy",
+      "away": "Trutnov",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "4. liga - Divizie C",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1494120,
+      "home": "Orgryte IS",
+      "away": "Malmo FF",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Allsvenskan",
+      "country": "Sweden"
+    },
+    {
+      "id": 1512862,
+      "home": "Dynamo de Douala",
+      "away": "Unisport Bafang",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1525818,
+      "home": "FC Dnepr Mogilev",
+      "away": "Slavia Mozyr",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Premier League",
+      "country": "Belarus"
+    },
+    {
+      "id": 1527557,
+      "home": "Alay",
+      "away": "Asia Talas",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Premier League",
+      "country": "Kyrgyzstan"
+    },
+    {
+      "id": 1531512,
+      "home": "Farul Constanta",
+      "away": "Unirea Slobozia",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Liga I",
+      "country": "Romania"
+    },
+    {
+      "id": 1531552,
+      "home": "Lincoln Red Imps FC",
+      "away": "Mons Calpe",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Premier Division",
+      "country": "Gibraltar"
+    },
+    {
+      "id": 1533198,
+      "home": "Bouenguidi",
+      "away": "Stade Mandji",
+      "date": "2026-04-05T14:30:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1381125,
+      "home": "NAC Breda",
+      "away": "Sparta Rotterdam",
+      "date": "2026-04-05T14:45:00+00:00",
+      "league": "Eredivisie",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1453230,
+      "home": "Twente W",
+      "away": "ADO Den Haag W",
+      "date": "2026-04-05T14:45:00+00:00",
+      "league": "Eredivisie Women",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1453231,
+      "home": "Feyenoord W",
+      "away": "AZ",
+      "date": "2026-04-05T14:45:00+00:00",
+      "league": "Eredivisie Women",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1453232,
+      "home": "Utrecht W",
+      "away": "PEC Zwolle W",
+      "date": "2026-04-05T14:45:00+00:00",
+      "league": "Eredivisie Women",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1472503,
+      "home": "Hera United W",
+      "away": "Heerenveen W",
+      "date": "2026-04-05T14:45:00+00:00",
+      "league": "Eredivisie Women",
+      "country": "Netherlands"
+    },
+    {
+      "id": 1380336,
+      "home": "Debreceni VSC",
+      "away": "Ferencvarosi TC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB I",
+      "country": "Hungary"
+    },
+    {
+      "id": 1385120,
+      "home": "Radnik Surdulica",
+      "away": "FK Crvena Zvezda",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Super Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1391588,
+      "home": "Polessya",
+      "away": "Veres Rivne",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ukraine"
+    },
+    {
+      "id": 1393999,
+      "home": "Kecskeméti TE",
+      "away": "Szentlőrinc SE",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394000,
+      "home": "Kozarmisleny FC",
+      "away": "Budafoki LC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394003,
+      "home": "Szeged 2011",
+      "away": "Vasas",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394004,
+      "home": "Tiszakecske FC",
+      "away": "Budapest Honved",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414476,
+      "home": "Dunaújváros-Pálhalma",
+      "away": "Balatonlelle SE",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414911,
+      "home": "SC Sopron",
+      "away": "Újpest II",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1414912,
+      "home": "Gyirmot SE",
+      "away": "Veszprém",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NB III - Northwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1432151,
+      "home": "Burgos Promesas",
+      "away": "Deportivo La Coruña II",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432153,
+      "home": "Real Ávila",
+      "away": "Langreo",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432155,
+      "home": "Salamanca UDS",
+      "away": "Racing Santander II",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432462,
+      "home": "SD Logroñés",
+      "away": "Basconia",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Segunda División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1446831,
+      "home": "Warri Wolves",
+      "away": "Rivers United",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446833,
+      "home": "Remo Stars",
+      "away": "Shooting Stars",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446834,
+      "home": "Nasarawa United",
+      "away": "Kun Khalifat FC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446835,
+      "home": "Kwara United",
+      "away": "El Kanemi Warriors",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446836,
+      "home": "Enugu Rangers",
+      "away": "Barau FC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446839,
+      "home": "Kano Pillars",
+      "away": "Bendel Insurance",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1446840,
+      "home": "Katsina United",
+      "away": "Niger Tornadoes",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "NPFL",
+      "country": "Nigeria"
+    },
+    {
+      "id": 1452770,
+      "home": "Olot",
+      "away": "Barbastro",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Segunda División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1458187,
+      "home": "Somozas",
+      "away": "Coruña",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1458764,
+      "home": "Gimnástica Torrelavega",
+      "away": "Escobedo",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Tercera División RFEF - Group 3",
+      "country": "Spain"
+    },
+    {
+      "id": 1460362,
+      "home": "Colegios Diocesanos",
+      "away": "Cultural Leonesa II",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Tercera División RFEF - Group 8",
+      "country": "Spain"
+    },
+    {
+      "id": 1461884,
+      "home": "Bala Azul",
+      "away": "Real Murcia II",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Tercera División RFEF - Group 13",
+      "country": "Spain"
+    },
+    {
+      "id": 1462806,
+      "home": "Calahorra",
+      "away": "La Calzada",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Tercera División RFEF - Group 16",
+      "country": "Spain"
+    },
+    {
+      "id": 1464096,
+      "home": "KAC",
+      "away": "Völkermarkt",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464097,
+      "home": "St. Veit / Glan",
+      "away": "Bleiburg",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464098,
+      "home": "Grafenstein",
+      "away": "Nußdorf",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464099,
+      "home": "Austria Klagenfurt II",
+      "away": "Donau Klagenfurt",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464100,
+      "home": "Lendorf",
+      "away": "Dellach im Gailtal",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464101,
+      "home": "SAK Klagenfurt",
+      "away": "Köttmannsdorf",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1464102,
+      "home": "Wolfsberg",
+      "away": "Ferlach",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Karnten",
+      "country": "Austria"
+    },
+    {
+      "id": 1465431,
+      "home": "Wolfurt",
+      "away": "Blau-Weiß Feldkirch",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465432,
+      "home": "Lochau",
+      "away": "Rotenberg",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465433,
+      "home": "Nenzing",
+      "away": "FC Egg",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465434,
+      "home": "Austria Lustenau II",
+      "away": "Admira Dornbirn",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465435,
+      "home": "Hard",
+      "away": "Göfis",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465436,
+      "home": "Dornbirner SV",
+      "away": "Bizau",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1465437,
+      "home": "Röthis",
+      "away": "Ludesch",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Landesliga - Vorarlbergliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1468717,
+      "home": "Berekum Chelsea",
+      "away": "Aduana Stars",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1468718,
+      "home": "Hearts of Oak",
+      "away": "Young Apostles",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1468720,
+      "home": "Heart of Lions",
+      "away": "Vision",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1468721,
+      "home": "Basake Holy Stars",
+      "away": "Karela",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1468722,
+      "home": "Bibiani Gold Stars",
+      "away": "Nations",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1468724,
+      "home": "Swedru All Blacks",
+      "away": "Dreams",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1471734,
+      "home": "Interclube",
+      "away": "Desportivo Huíla",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Girabola",
+      "country": "Angola"
+    },
+    {
+      "id": 1471736,
+      "home": "Académica do Lobito",
+      "away": "CD Lunda-Sul",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Girabola",
+      "country": "Angola"
+    },
+    {
+      "id": 1478313,
+      "home": "SL Benfica W",
+      "away": "Torreense W",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "1a Divisão - Women",
+      "country": "Portugal"
+    },
+    {
+      "id": 1479098,
+      "home": "Accra Lions",
+      "away": "Home Stars",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479101,
+      "home": "Bolga AllStars",
+      "away": "Northern City",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479102,
+      "home": "Dormaa",
+      "away": "VC Warriors",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479105,
+      "home": "Future Stars",
+      "away": "Nsuopun Fidelity",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479107,
+      "home": "KAC Soccer",
+      "away": "Legon Cities",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479108,
+      "home": "Koforidua",
+      "away": "Hakla SC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479109,
+      "home": "Mighty Royals",
+      "away": "Debibi United",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479112,
+      "home": "Police National",
+      "away": "Soccer Intellectuals",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479113,
+      "home": "Port City",
+      "away": "Okwawu",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479115,
+      "home": "Sefwi All Stars",
+      "away": "King Faisal",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479116,
+      "home": "Eleven Wise",
+      "away": "Ebusua Dwarfs",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479117,
+      "home": "Tamale City",
+      "away": "Wa Power",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479118,
+      "home": "TF Exponential",
+      "away": "Real Tamale",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479119,
+      "home": "True Democracy",
+      "away": "Great Ambitions",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479120,
+      "home": "UCC Youngsters",
+      "away": "Ashanti Gold",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1479121,
+      "home": "WAFA",
+      "away": "Inter Allies",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Division One League",
+      "country": "Ghana"
+    },
+    {
+      "id": 1487531,
+      "home": "Líšeň II",
+      "away": "Velké Meziříčí",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "4. liga - Divizie D",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1498221,
+      "home": "Guadalajara Chivas U21",
+      "away": "UNAM Pumas U21",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Liga MX U21",
+      "country": "Mexico"
+    },
+    {
+      "id": 1512861,
+      "home": "Cotonsport",
+      "away": "Gazelle",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1512863,
+      "home": "Jeunes Fauves",
+      "away": "Colombe",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Elite One",
+      "country": "Cameroon"
+    },
+    {
+      "id": 1513447,
+      "home": "Khenchela",
+      "away": "Paradou AC",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1521568,
+      "home": "Legion",
+      "away": "Luunja",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Esiliiga B",
+      "country": "Estonia"
+    },
+    {
+      "id": 1521841,
+      "home": "Zimbru",
+      "away": "Sheriff Tiraspol",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Super Liga",
+      "country": "Moldova"
+    },
+    {
+      "id": 1522903,
+      "home": "ASVO",
+      "away": "Bani Gansè",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Championnat National",
+      "country": "Benin"
+    },
+    {
+      "id": 1522904,
+      "home": "Cavaliers",
+      "away": "JSP",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Championnat National",
+      "country": "Benin"
+    },
+    {
+      "id": 1522905,
+      "home": "Damissa",
+      "away": "Ayema",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Championnat National",
+      "country": "Benin"
+    },
+    {
+      "id": 1522906,
+      "home": "Dragons",
+      "away": "AS Sobemap",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Championnat National",
+      "country": "Benin"
+    },
+    {
+      "id": 1531238,
+      "home": "Rapid Vienna",
+      "away": "Sturm Graz",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Bundesliga",
+      "country": "Austria"
+    },
+    {
+      "id": 1533223,
+      "home": "US Oyem",
+      "away": "Dikaki",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1533583,
+      "home": "National Bank of Egypt",
+      "away": "Haras El Hodood",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Egypt"
+    },
+    {
+      "id": 1534234,
+      "home": "FC Urartu",
+      "away": "Gandzasar",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Premier League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1536753,
+      "home": "Khimik Dzerzhinsk",
+      "away": "KDV",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Second League - Group 4",
+      "country": "Russia"
+    },
+    {
+      "id": 1538099,
+      "home": "Stjarnan",
+      "away": "Selfoss",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Cup",
+      "country": "Iceland"
+    },
+    {
+      "id": 1538409,
+      "home": "Árbær",
+      "away": "Ægir",
+      "date": "2026-04-05T15:00:00+00:00",
+      "league": "Cup",
+      "country": "Iceland"
+    },
+    {
+      "id": 1528150,
+      "home": "Raith Rovers",
+      "away": "Inverness CT",
+      "date": "2026-04-05T15:10:00+00:00",
+      "league": "Challenge Cup",
+      "country": "Scotland"
+    },
+    {
+      "id": 1387943,
+      "home": "Le Havre",
+      "away": "Auxerre",
+      "date": "2026-04-05T15:15:00+00:00",
+      "league": "Ligue 1",
+      "country": "France"
+    },
+    {
+      "id": 1387945,
+      "home": "Lorient",
+      "away": "Paris FC",
+      "date": "2026-04-05T15:15:00+00:00",
+      "league": "Ligue 1",
+      "country": "France"
+    },
+    {
+      "id": 1387946,
+      "home": "Metz",
+      "away": "Nantes",
+      "date": "2026-04-05T15:15:00+00:00",
+      "league": "Ligue 1",
+      "country": "France"
+    },
+    {
+      "id": 1419918,
+      "home": "Frosinone",
+      "away": "Padova",
+      "date": "2026-04-05T15:15:00+00:00",
+      "league": "Serie B",
+      "country": "Italy"
+    },
+    {
+      "id": 1382852,
+      "home": "Dundee",
+      "away": "Celtic",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Premiership",
+      "country": "Scotland"
+    },
+    {
+      "id": 1388553,
+      "home": "Eintracht Frankfurt",
+      "away": "1. FC Köln",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Bundesliga",
+      "country": "Germany"
+    },
+    {
+      "id": 1433379,
+      "home": "Quintanar del Rey",
+      "away": "Fuenlabrada",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1458180,
+      "home": "Barco",
+      "away": "Noia",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1458184,
+      "home": "Cambados",
+      "away": "Barbadás",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1516876,
+      "home": "Al Bidda SC",
+      "away": "Al Waab",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Second Division",
+      "country": "Qatar"
+    },
+    {
+      "id": 1516877,
+      "home": "Al-Khor",
+      "away": "Al Mesaimeer",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Second Division",
+      "country": "Qatar"
+    },
+    {
+      "id": 1516878,
+      "home": "Al-Markhiya",
+      "away": "Muaither SC",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Second Division",
+      "country": "Qatar"
+    },
+    {
+      "id": 1516879,
+      "home": "Lusail City",
+      "away": "Al Kharaitiyat",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Second Division",
+      "country": "Qatar"
+    },
+    {
+      "id": 1531573,
+      "home": "West Ham",
+      "away": "Leeds",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "FA Cup",
+      "country": "England"
+    },
+    {
+      "id": 1538290,
+      "home": "Fenix",
+      "away": "Tacuarembo",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1539378,
+      "home": "ES Agboville",
+      "away": "Korhogo",
+      "date": "2026-04-05T15:30:00+00:00",
+      "league": "Ligue 1",
+      "country": "Ivory-Coast"
+    },
+    {
+      "id": 1526452,
+      "home": "Al Sahel",
+      "away": "Burgan",
+      "date": "2026-04-05T15:35:00+00:00",
+      "league": "Division 1",
+      "country": "Kuwait"
+    },
+    {
+      "id": 1522776,
+      "home": "FK Zalgiris Vilnius",
+      "away": "Kauno Žalgiris",
+      "date": "2026-04-05T15:45:00+00:00",
+      "league": "A Lyga",
+      "country": "Lithuania"
+    },
+    {
+      "id": 1436149,
+      "home": "Al Okhdood",
+      "away": "Al-Fateh",
+      "date": "2026-04-05T15:55:00+00:00",
+      "league": "Pro League",
+      "country": "Saudi-Arabia"
+    },
+    {
+      "id": 1378170,
+      "home": "Pisa",
+      "away": "Torino",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Serie A",
+      "country": "Italy"
+    },
+    {
+      "id": 1389758,
+      "home": "Ashdod",
+      "away": "Maccabi Netanya",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Ligat Ha'al",
+      "country": "Israel"
+    },
+    {
+      "id": 1397255,
+      "home": "Madrid CFF W",
+      "away": "Real Madrid W",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Primera División Femenina",
+      "country": "Spain"
+    },
+    {
+      "id": 1398636,
+      "home": "Amed",
+      "away": "Boluspor",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "1. Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1407702,
+      "home": "FSV Zwickau",
+      "away": "BFC Dynamo",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Regionalliga - Nordost",
+      "country": "Germany"
+    },
+    {
+      "id": 1414474,
+      "home": "Pécsi MFC",
+      "away": "Siofok",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "NB III - Southwest",
+      "country": "Hungary"
+    },
+    {
+      "id": 1432157,
+      "home": "UD Ourense",
+      "away": "Gimnástica Segoviana",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432461,
+      "home": "Real Unión",
+      "away": "Náxara",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Segunda División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1433075,
+      "home": "Xerez",
+      "away": "Puente Genil",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Segunda División RFEF - Group 4",
+      "country": "Spain"
+    },
+    {
+      "id": 1458183,
+      "home": "Celtiga",
+      "away": "Alondras",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1458185,
+      "home": "Boiro",
+      "away": "Villalbés",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1459749,
+      "home": "Saguntino",
+      "away": "Jove Español",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 6",
+      "country": "Spain"
+    },
+    {
+      "id": 1460058,
+      "home": "Móstoles",
+      "away": "Torrejón",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 7",
+      "country": "Spain"
+    },
+    {
+      "id": 1460365,
+      "home": "Numancia II",
+      "away": "Palencia CF",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 8",
+      "country": "Spain"
+    },
+    {
+      "id": 1460664,
+      "home": "Motril",
+      "away": "Mijas Las Lagunas",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1460667,
+      "home": "Marbelli",
+      "away": "Martos",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1460969,
+      "home": "Conil",
+      "away": "Coria CF",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1460973,
+      "home": "Ciudad de Lucena",
+      "away": "Linense",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1461282,
+      "home": "Cardassar",
+      "away": "Manacor",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 11",
+      "country": "Spain"
+    },
+    {
+      "id": 1461888,
+      "home": "Balsicas Atlético",
+      "away": "Mazarrón FC",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 13",
+      "country": "Spain"
+    },
+    {
+      "id": 1462497,
+      "home": "Oberena",
+      "away": "Subiza",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 15",
+      "country": "Spain"
+    },
+    {
+      "id": 1463105,
+      "home": "La Almunia",
+      "away": "CDJ Tamarite",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Tercera División RFEF - Group 17",
+      "country": "Spain"
+    },
+    {
+      "id": 1469926,
+      "home": "Salitas",
+      "away": "Majestic",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Burkina-Faso"
+    },
+    {
+      "id": 1477210,
+      "home": "Azam",
+      "away": "Simba",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Ligi kuu Bara",
+      "country": "Tanzania"
+    },
+    {
+      "id": 1528515,
+      "home": "Spartak Trnava",
+      "away": "Podbrezová",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Super Liga",
+      "country": "Slovakia"
+    },
+    {
+      "id": 1530535,
+      "home": "FC Copenhagen",
+      "away": "Silkeborg",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Superliga",
+      "country": "Denmark"
+    },
+    {
+      "id": 1537122,
+      "home": "PAOK",
+      "away": "Panathinaikos",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Super League 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1537390,
+      "home": "Apollon Limassol",
+      "away": "AEK Larnaca",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "1. Division",
+      "country": "Cyprus"
+    },
+    {
+      "id": 1539379,
+      "home": "San-Pédro",
+      "away": "Bouaké",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Ivory-Coast"
+    },
+    {
+      "id": 1539597,
+      "home": "FK T6 Nika",
+      "away": "Jedinstvo Su",
+      "date": "2026-04-05T16:00:00+00:00",
+      "league": "Srpska Liga - Belgrade",
+      "country": "Serbia"
+    },
+    {
+      "id": 1431434,
+      "home": "Real Murcia",
+      "away": "Atlético Madrid II",
+      "date": "2026-04-05T16:15:00+00:00",
+      "league": "Primera División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1431435,
+      "home": "Sabadell",
+      "away": "Real Betis II",
+      "date": "2026-04-05T16:15:00+00:00",
+      "league": "Primera División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1431812,
+      "home": "Lugo",
+      "away": "Osasuna II",
+      "date": "2026-04-05T16:15:00+00:00",
+      "league": "Primera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1432152,
+      "home": "Coruxo",
+      "away": "Marino de Luanco",
+      "date": "2026-04-05T16:15:00+00:00",
+      "league": "Segunda División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1535021,
+      "home": "Al-Khabourah",
+      "away": "Sohar",
+      "date": "2026-04-05T16:20:00+00:00",
+      "league": "Professional League",
+      "country": "Oman"
+    },
+    {
+      "id": 1384873,
+      "home": "Sparta Praha",
+      "away": "Karviná",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Czech Liga",
+      "country": "Czech-Republic"
+    },
+    {
+      "id": 1391117,
+      "home": "Oviedo",
+      "away": "Sevilla",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "La Liga",
+      "country": "Spain"
+    },
+    {
+      "id": 1392134,
+      "home": "Las Palmas",
+      "away": "Huesca",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1392136,
+      "home": "Almeria",
+      "away": "Leganes",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1400213,
+      "home": "Spartak Moscow",
+      "away": "Lokomotiv",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Premier League",
+      "country": "Russia"
+    },
+    {
+      "id": 1433069,
+      "home": "Águilas",
+      "away": "Xerez Deportivo",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Segunda División RFEF - Group 4",
+      "country": "Spain"
+    },
+    {
+      "id": 1433378,
+      "home": "Orihuela",
+      "away": "Conquense",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Segunda División RFEF - Group 5",
+      "country": "Spain"
+    },
+    {
+      "id": 1451603,
+      "home": "Ludogorets",
+      "away": "CSKA 1948",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "First League",
+      "country": "Bulgaria"
+    },
+    {
+      "id": 1507886,
+      "home": "APR",
+      "away": "Muhanga",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "National Soccer League",
+      "country": "Rwanda"
+    },
+    {
+      "id": 1535129,
+      "home": "Al Ain",
+      "away": "Ajman",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Pro League",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1535133,
+      "home": "Sharjah FC",
+      "away": "Al-Wasl FC",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Pro League",
+      "country": "United-Arab-Emirates"
+    },
+    {
+      "id": 1536938,
+      "home": "KVC Westerlo",
+      "away": "Charleroi",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Jupiler Pro League",
+      "country": "Belgium"
+    },
+    {
+      "id": 1538323,
+      "home": "Al Minaa Basra",
+      "away": "Naft Maysan",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1538324,
+      "home": "Al Quwa Al Jawiya",
+      "away": "Naft",
+      "date": "2026-04-05T16:30:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1513442,
+      "home": "ASO Chlef",
+      "away": "USM Alger",
+      "date": "2026-04-05T16:45:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1513444,
+      "home": "CR Belouizdad",
+      "away": "Mostaganem",
+      "date": "2026-04-05T16:45:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1513446,
+      "home": "ES Setif",
+      "away": "Ben Aknoun",
+      "date": "2026-04-05T16:45:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1537218,
+      "home": "Djoliba",
+      "away": "Stade Malien Bamako",
+      "date": "2026-04-05T16:45:00+00:00",
+      "league": "Première Division",
+      "country": "Mali"
+    },
+    {
+      "id": 1538849,
+      "home": "Tevragh-Zeïne",
+      "away": "Inter Nouakchott",
+      "date": "2026-04-05T16:45:00+00:00",
+      "league": "Premier League",
+      "country": "Mauritania"
+    },
+    {
+      "id": 1385117,
+      "home": "FK Partizan",
+      "away": "Cukaricki",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Super Liga",
+      "country": "Serbia"
+    },
+    {
+      "id": 1393997,
+      "home": "Bekescsaba 1912",
+      "away": "Csakvar",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394002,
+      "home": "Soroksar",
+      "away": "BVSC",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "NB II",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394677,
+      "home": "Fenerbahçe",
+      "away": "Beşiktaş",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Süper Lig",
+      "country": "Turkey"
+    },
+    {
+      "id": 1398214,
+      "home": "União de Leiria",
+      "away": "Lusitânia Lourosa",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Segunda Liga",
+      "country": "Portugal"
+    },
+    {
+      "id": 1432463,
+      "home": "Sestao River",
+      "away": "Beasain",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Segunda División RFEF - Group 2",
+      "country": "Spain"
+    },
+    {
+      "id": 1458186,
+      "home": "Estradense",
+      "away": "Arosa",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Tercera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1460669,
+      "home": "Arenas Armilla",
+      "away": "Huétor Tájar",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Tercera División RFEF - Group 9",
+      "country": "Spain"
+    },
+    {
+      "id": 1460971,
+      "home": "Tomares",
+      "away": "Córdoba II",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1460972,
+      "home": "Bollullos",
+      "away": "Sevilla III",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Tercera División RFEF - Group 10",
+      "country": "Spain"
+    },
+    {
+      "id": 1476932,
+      "home": "ADR Jicaral",
+      "away": "AD Sarchí",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1513445,
+      "home": "El Bayadh",
+      "away": "JS Kabylie",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1516908,
+      "home": "Renaissance Berkane",
+      "away": "Maghreb Fès",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Botola Pro",
+      "country": "Morocco"
+    },
+    {
+      "id": 1537575,
+      "home": "Raja Beni Mellal",
+      "away": "Racing de Casablanca",
+      "date": "2026-04-05T17:00:00+00:00",
+      "league": "Botola 2",
+      "country": "Morocco"
+    },
+    {
+      "id": 1389761,
+      "home": "Hapoel Haifa",
+      "away": "Maccabi Tel Aviv",
+      "date": "2026-04-05T17:15:00+00:00",
+      "league": "Ligat Ha'al",
+      "country": "Israel"
+    },
+    {
+      "id": 1380338,
+      "home": "Gyori ETO FC",
+      "away": "Nyiregyhaza",
+      "date": "2026-04-05T17:30:00+00:00",
+      "league": "NB I",
+      "country": "Hungary"
+    },
+    {
+      "id": 1394353,
+      "home": "Alemannia Aachen",
+      "away": "SV Wehen",
+      "date": "2026-04-05T17:30:00+00:00",
+      "league": "3. Liga",
+      "country": "Germany"
+    },
+    {
+      "id": 1419916,
+      "home": "Palermo",
+      "away": "Avellino",
+      "date": "2026-04-05T17:30:00+00:00",
+      "league": "Serie B",
+      "country": "Italy"
+    },
+    {
+      "id": 1462197,
+      "home": "Jaraíz",
+      "away": "Montijo",
+      "date": "2026-04-05T17:30:00+00:00",
+      "league": "Tercera División RFEF - Group 14",
+      "country": "Spain"
+    },
+    {
+      "id": 1531627,
+      "home": "Rapid",
+      "away": "Universitatea Cluj",
+      "date": "2026-04-05T17:30:00+00:00",
+      "league": "Liga I",
+      "country": "Romania"
+    },
+    {
+      "id": 1436150,
+      "home": "Al-Ettifaq",
+      "away": "Al-Qadisiyah FC",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Pro League",
+      "country": "Saudi-Arabia"
+    },
+    {
+      "id": 1436155,
+      "home": "Al Riyadh",
+      "away": "Al Shabab",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Pro League",
+      "country": "Saudi-Arabia"
+    },
+    {
+      "id": 1493398,
+      "home": "Pumas UNAM W",
+      "away": "Puebla W",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1498428,
+      "home": "Los Andes",
+      "away": "Chaco For Ever",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1519307,
+      "home": "Leones del Norte",
+      "away": "Delfin SC",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Liga Pro",
+      "country": "Ecuador"
+    },
+    {
+      "id": 1530722,
+      "home": "Maricá U20",
+      "away": "América RJ U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Copa Rio U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530724,
+      "home": "Sampaio Corrêa U20",
+      "away": "Madureira U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Copa Rio U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530725,
+      "home": "Vasco da Gama U20",
+      "away": "Flamengo U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Copa Rio U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530788,
+      "home": "Catuense U20",
+      "away": "Conquista U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Baiano U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1531956,
+      "home": "Tacna Heroica",
+      "away": "Deportivo Binacional",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Peru"
+    },
+    {
+      "id": 1533584,
+      "home": "Ismaily SC",
+      "away": "El Geish",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Premier League",
+      "country": "Egypt"
+    },
+    {
+      "id": 1533664,
+      "home": "AL Masry",
+      "away": "Zamalek SC",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Premier League",
+      "country": "Egypt"
+    },
+    {
+      "id": 1535852,
+      "home": "Apafut U20",
+      "away": "Novo Hamburgo U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Estadual Junior U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1535854,
+      "home": "SC Gaucho RS U20",
+      "away": "Ypiranga Erechim U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Estadual Junior U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1535856,
+      "home": "Juventude U20",
+      "away": "Santa Maria U20",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Estadual Junior U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537121,
+      "home": "Olympiakos Piraeus",
+      "away": "AEK Athens FC",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Super League 1",
+      "country": "Greece"
+    },
+    {
+      "id": 1537688,
+      "home": "Laguna",
+      "away": "Central SC",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1539380,
+      "home": "Mouna",
+      "away": "ASEC Mimosas",
+      "date": "2026-04-05T18:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Ivory-Coast"
+    },
+    {
+      "id": 1512558,
+      "home": "Sport Huancayo",
+      "away": "Comerciantes Unidos",
+      "date": "2026-04-05T18:15:00+00:00",
+      "league": "Primera División",
+      "country": "Peru"
+    },
+    {
+      "id": 1539692,
+      "home": "Potters Tigers",
+      "away": "John Hughes",
+      "date": "2026-04-05T18:15:00+00:00",
+      "league": "Premier Division",
+      "country": "Antigua-And-Barbuda"
+    },
+    {
+      "id": 1431815,
+      "home": "Real Avilés",
+      "away": "Ourense CF",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera División RFEF - Group 1",
+      "country": "Spain"
+    },
+    {
+      "id": 1492002,
+      "home": "Gimnasia L.P.",
+      "away": "Huracan",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Liga Profesional Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1498417,
+      "home": "Almirante Brown",
+      "away": "Defensores De Belgrano",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1498424,
+      "home": "Deportivo Moron",
+      "away": "San Telmo",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499344,
+      "home": "Comunicaciones",
+      "away": "San Martín Burzaco",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera B Metropolitana",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499348,
+      "home": "Dock Sud",
+      "away": "Sportivo Italiano",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera B Metropolitana",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499811,
+      "home": "Argentino Rosario",
+      "away": "Deportivo Paraguayo",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera C",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499812,
+      "home": "Atletico Atlas",
+      "away": "Deportivo Muñiz",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera C",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499816,
+      "home": "Estrella Del Sur",
+      "away": "Mercedes",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera C",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499819,
+      "home": "Juventud Unida",
+      "away": "Leandro N. Alem",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera C",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499822,
+      "home": "Sportivo Barracas",
+      "away": "Central Ballester",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera C",
+      "country": "Argentina"
+    },
+    {
+      "id": 1527425,
+      "home": "Parana",
+      "away": "Nacional PR",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Paranaense - 2",
+      "country": "Brazil"
+    },
+    {
+      "id": 1527426,
+      "home": "Rio Branco PR",
+      "away": "Paranavaí",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Paranaense - 2",
+      "country": "Brazil"
+    },
+    {
+      "id": 1527427,
+      "home": "Batel",
+      "away": "Toledo",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Paranaense - 2",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530220,
+      "home": "Guillermo Brown",
+      "away": "Olimpo Bahia Blanca",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1530223,
+      "home": "Kimberley Mar del Plata",
+      "away": "Santamarina",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1537226,
+      "home": "Cerro",
+      "away": "Defensor Sporting",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1537680,
+      "home": "Brasil DE Pelotas",
+      "away": "Azuriz",
+      "date": "2026-04-05T18:30:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1378165,
+      "home": "Inter",
+      "away": "AS Roma",
+      "date": "2026-04-05T18:45:00+00:00",
+      "league": "Serie A",
+      "country": "Italy"
+    },
+    {
+      "id": 1387947,
+      "home": "Monaco",
+      "away": "Marseille",
+      "date": "2026-04-05T18:45:00+00:00",
+      "league": "Ligue 1",
+      "country": "France"
+    },
+    {
+      "id": 1536934,
+      "home": "Tocantinópolis",
+      "away": "União Carmolandense",
+      "date": "2026-04-05T18:45:00+00:00",
+      "league": "Tocantinense",
+      "country": "Brazil"
+    },
+    {
+      "id": 1391109,
+      "home": "Alaves",
+      "away": "Osasuna",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "La Liga",
+      "country": "Spain"
+    },
+    {
+      "id": 1392133,
+      "home": "Zaragoza",
+      "away": "Mirandes",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1492202,
+      "home": "Chapecoense-sc",
+      "away": "Vitoria",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1513449,
+      "home": "JS Saoura",
+      "away": "MC Alger",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Ligue 1",
+      "country": "Algeria"
+    },
+    {
+      "id": 1516910,
+      "home": "Kawkab Marrakech",
+      "away": "FAR Rabat",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Botola Pro",
+      "country": "Morocco"
+    },
+    {
+      "id": 1520621,
+      "home": "Avai",
+      "away": "Operario-PR",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530217,
+      "home": "Deportivo Rincon",
+      "away": "Argentino Monte Maíz",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1530219,
+      "home": "El Linqueño",
+      "away": "Atletico Escobar",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1530222,
+      "home": "Independiente De Chivilcoy",
+      "away": "Gimnasia Chivilcoy",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1530229,
+      "home": "Sportivo Las Parejas",
+      "away": "9 de Julio Rafaela",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1530230,
+      "home": "Tucuman Central",
+      "away": "San Martin Formosa",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1531774,
+      "home": "Bolívar",
+      "away": "Atletico Avila FC",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Venezuela"
+    },
+    {
+      "id": 1531882,
+      "home": "Linares Unido",
+      "away": "Lota Schwager",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Chile"
+    },
+    {
+      "id": 1533241,
+      "home": "Caucaia",
+      "away": "Itapipoca",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Cearense - 2",
+      "country": "Brazil"
+    },
+    {
+      "id": 1533243,
+      "home": "Icasa",
+      "away": "Crato",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Cearense - 2",
+      "country": "Brazil"
+    },
+    {
+      "id": 1535857,
+      "home": "SERC Brasil U20",
+      "away": "Ivoti U20",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Estadual Junior U20",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537681,
+      "home": "Uniclinic Atletico Clube",
+      "away": "Altos",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537682,
+      "home": "Brasiliense",
+      "away": "Primavera MG",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537683,
+      "home": "Cascavel",
+      "away": "Santa Catarina",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537684,
+      "home": "Ceilândia",
+      "away": "Mixto",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537685,
+      "home": "Cianorte",
+      "away": "Guarany de Bagé",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537686,
+      "home": "CSA",
+      "away": "Atlético Alagoinhas",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537687,
+      "home": "Decisão",
+      "away": "Lagarto",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537689,
+      "home": "Marcílio Dias",
+      "away": "Independiente FSJ",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537690,
+      "home": "Tuna Luso",
+      "away": "Imperatriz",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1538331,
+      "home": "Gualberto Villarroel SJ",
+      "away": "ABB",
+      "date": "2026-04-05T19:00:00+00:00",
+      "league": "Primera División",
+      "country": "Bolivia"
+    },
+    {
+      "id": 1530221,
+      "home": "Huracan Las Heras",
+      "away": "Cipolletti",
+      "date": "2026-04-05T19:15:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1505404,
+      "home": "Concepción",
+      "away": "Colo Colo",
+      "date": "2026-04-05T19:30:00+00:00",
+      "league": "Primera División",
+      "country": "Chile"
+    },
+    {
+      "id": 1530226,
+      "home": "Sol de América",
+      "away": "Sarmiento de La Banda",
+      "date": "2026-04-05T19:30:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1537691,
+      "home": "Serra Branca",
+      "away": "Sergipe",
+      "date": "2026-04-05T19:30:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1538291,
+      "home": "Oriental",
+      "away": "Paysandu",
+      "date": "2026-04-05T19:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1538876,
+      "home": "Atletico el Vigia FC",
+      "away": "Club Atletico Barinas",
+      "date": "2026-04-05T19:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Venezuela"
+    },
+    {
+      "id": 1476933,
+      "home": "Cariari Pococi",
+      "away": "Futbol Consultants Moravia",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1476934,
+      "home": "AD Carmelita",
+      "away": "Limón Black Star",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1476938,
+      "home": "Turrialba Fc",
+      "away": "Deportivo Upala",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1498425,
+      "home": "Gimnasia Jujuy",
+      "away": "Patronato",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1498430,
+      "home": "Quilmes",
+      "away": "Deportivo Maipu",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1498431,
+      "home": "Racing Cordoba",
+      "away": "Ciudad de Bolívar",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1514416,
+      "home": "Pride of Gall Hill",
+      "away": "Paradise",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Premier League",
+      "country": "Barbados"
+    },
+    {
+      "id": 1526758,
+      "home": "Inter De Limeira",
+      "away": "Floresta",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Serie C",
+      "country": "Brazil"
+    },
+    {
+      "id": 1526759,
+      "home": "Ituano",
+      "away": "Anápolis",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Serie C",
+      "country": "Brazil"
+    },
+    {
+      "id": 1529067,
+      "home": "Colchagua",
+      "away": "General Velásquez",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Chile"
+    },
+    {
+      "id": 1530224,
+      "home": "San Martín Mendoza",
+      "away": "Atenas",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1531775,
+      "home": "Petare FC",
+      "away": "Monagas II",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Venezuela"
+    },
+    {
+      "id": 1531952,
+      "home": "Carlos A. Mannucci",
+      "away": "U. San Martin",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Peru"
+    },
+    {
+      "id": 1531953,
+      "home": "CNI",
+      "away": "Minas",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Peru"
+    },
+    {
+      "id": 1534032,
+      "home": "SOL DE America",
+      "away": "Tacuary",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Division Intermedia",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1537692,
+      "home": "Moto Club",
+      "away": "Parnahyba",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537693,
+      "home": "Operario Ferroviario",
+      "away": "Ipatinga",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537694,
+      "home": "CEOV Operário",
+      "away": "Goiatuba EC",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1539564,
+      "home": "Ecuador U17",
+      "away": "Colombia U17",
+      "date": "2026-04-05T20:00:00+00:00",
+      "league": "CONMEBOL - U17",
+      "country": "World"
+    },
+    {
+      "id": 1531957,
+      "home": "Union Comercio",
+      "away": "Cesar Vallejo",
+      "date": "2026-04-05T20:15:00+00:00",
+      "league": "Segunda División",
+      "country": "Peru"
+    },
+    {
+      "id": 1539693,
+      "home": "Green City",
+      "away": "Pigotts Bullets",
+      "date": "2026-04-05T20:15:00+00:00",
+      "league": "Premier Division",
+      "country": "Antigua-And-Barbuda"
+    },
+    {
+      "id": 1492200,
+      "home": "Atletico-MG",
+      "away": "Atletico Paranaense",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1492205,
+      "home": "Flamengo",
+      "away": "Santos",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1512557,
+      "home": "Juan Pablo II College",
+      "away": "UTC Cajamarca",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Primera División",
+      "country": "Peru"
+    },
+    {
+      "id": 1519310,
+      "home": "Manta FC",
+      "away": "Tecnico Universitario",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Liga Pro",
+      "country": "Ecuador"
+    },
+    {
+      "id": 1530218,
+      "home": "Douglas Haig",
+      "away": "Defensores de Belgrano VR",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1531822,
+      "home": "Flora",
+      "away": "Transvaal",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Eerste Divisie",
+      "country": "Suriname"
+    },
+    {
+      "id": 1533566,
+      "home": "Harbour View",
+      "away": "Chapelton",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1533570,
+      "home": "Portmore United",
+      "away": "Montego Bay United",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1533571,
+      "home": "Treasure Beach",
+      "away": "Tivoli Gardens",
+      "date": "2026-04-05T20:30:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1446212,
+      "home": "Tampa Bay Sun W",
+      "away": "Carolina Ascent W",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "USL Super League",
+      "country": "USA"
+    },
+    {
+      "id": 1489162,
+      "home": "Deportivo Saprissa",
+      "away": "Perez Zeledon",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera División",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1492007,
+      "home": "River Plate",
+      "away": "Belgrano Cordoba",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Liga Profesional Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1499225,
+      "home": "Mictlán",
+      "away": "Comunicaciones",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Liga Nacional",
+      "country": "Guatemala"
+    },
+    {
+      "id": 1499346,
+      "home": "Deportivo Merlo",
+      "away": "Deportivo Camioneros",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera B Metropolitana",
+      "country": "Argentina"
+    },
+    {
+      "id": 1504926,
+      "home": "Cacahuatique",
+      "away": "Platense",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera Division",
+      "country": "El-Salvador"
+    },
+    {
+      "id": 1504927,
+      "home": "Fuerte San Francisco",
+      "away": "Firpo",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera Division",
+      "country": "El-Salvador"
+    },
+    {
+      "id": 1506077,
+      "home": "Cucuta",
+      "away": "America de Cali",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera A",
+      "country": "Colombia"
+    },
+    {
+      "id": 1506161,
+      "home": "Estudiantes de Merida FC",
+      "away": "Portuguesa FC",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Primera División",
+      "country": "Venezuela"
+    },
+    {
+      "id": 1508392,
+      "home": "Bay FC",
+      "away": "Washington Spirit W",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "NWSL Women",
+      "country": "USA"
+    },
+    {
+      "id": 1510113,
+      "home": "Union Cocle",
+      "away": "Independiente de La Chorrera",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Liga Panameña de Fútbol",
+      "country": "Panama"
+    },
+    {
+      "id": 1520628,
+      "home": "Novorizontino",
+      "away": "CRB",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530225,
+      "home": "Sarmiento Resistencia",
+      "away": "Bartolomé Mitre",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1533567,
+      "home": "Spanish Town Police",
+      "away": "Dunbeholden",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1533568,
+      "home": "Cavalier",
+      "away": "Molynes United",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1535093,
+      "home": "Platense FC",
+      "away": "CD Marathon",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Liga Nacional",
+      "country": "Honduras"
+    },
+    {
+      "id": 1537695,
+      "home": "Humaitá",
+      "away": "Porto Velho",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537696,
+      "home": "Ivinhema",
+      "away": "CRAC",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537697,
+      "home": "Sao Raimundo",
+      "away": "Manauara",
+      "date": "2026-04-05T21:00:00+00:00",
+      "league": "Serie D",
+      "country": "Brazil"
+    },
+    {
+      "id": 1538332,
+      "home": "Universitario de Vinto",
+      "away": "The Strongest",
+      "date": "2026-04-05T21:15:00+00:00",
+      "league": "Primera División",
+      "country": "Bolivia"
+    },
+    {
+      "id": 1505043,
+      "home": "Sportivo Ameliano",
+      "away": "Sportivo Luqueno",
+      "date": "2026-04-05T21:30:00+00:00",
+      "league": "Division Profesional - Apertura",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1537225,
+      "home": "Liverpool Montevideo",
+      "away": "Deportivo Maldonado",
+      "date": "2026-04-05T21:30:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1445564,
+      "home": "Acatlan",
+      "away": "Colima",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Liga Premier Serie A",
+      "country": "Mexico"
+    },
+    {
+      "id": 1445565,
+      "home": "Guerreros",
+      "away": "Tritons Vallarta",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Liga Premier Serie A",
+      "country": "Mexico"
+    },
+    {
+      "id": 1457157,
+      "home": "Neza",
+      "away": "Héroes de Zaci",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Liga Premier Serie A",
+      "country": "Mexico"
+    },
+    {
+      "id": 1493399,
+      "home": "Necaxa W",
+      "away": "Tijuana W",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1498421,
+      "home": "Atletico Mitre",
+      "away": "Deportivo Madryn",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1505410,
+      "home": "Universidad de Chile",
+      "away": "D. La Serena",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Primera División",
+      "country": "Chile"
+    },
+    {
+      "id": 1514417,
+      "home": "Brittons Hill",
+      "away": "UWI Blackbirds",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Premier League",
+      "country": "Barbados"
+    },
+    {
+      "id": 1517264,
+      "home": "Pacific FC",
+      "away": "Cavalry FC",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Canadian Premier League",
+      "country": "Canada"
+    },
+    {
+      "id": 1526757,
+      "home": "Confiança",
+      "away": "Amazonas",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Serie C",
+      "country": "Brazil"
+    },
+    {
+      "id": 1526763,
+      "home": "Volta Redonda",
+      "away": "Paysandu",
+      "date": "2026-04-05T22:00:00+00:00",
+      "league": "Serie C",
+      "country": "Brazil"
+    },
+    {
+      "id": 1492201,
+      "home": "Bahia",
+      "away": "Palmeiras",
+      "date": "2026-04-05T22:30:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1492203,
+      "home": "Corinthians",
+      "away": "Internacional",
+      "date": "2026-04-05T22:30:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1489161,
+      "home": "Puntarenas FC",
+      "away": "CS Herediano",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Primera División",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1492207,
+      "home": "Mirassol",
+      "away": "RB Bragantino",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1493400,
+      "home": "Atlas W",
+      "away": "Santos Laguna W",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1493401,
+      "home": "Juárez W",
+      "away": "Monterrey W",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1494488,
+      "home": "CDS Tampico Madero",
+      "away": "Venados FC",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Liga de Expansión MX",
+      "country": "Mexico"
+    },
+    {
+      "id": 1498419,
+      "home": "Atletico DE Rafaela",
+      "away": "Club Atlético Güemes",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Primera Nacional",
+      "country": "Argentina"
+    },
+    {
+      "id": 1520620,
+      "home": "Athletic Club",
+      "away": "America Mineiro",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1531823,
+      "home": "Broki",
+      "away": "Robin Hood",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "Eerste Divisie",
+      "country": "Suriname"
+    },
+    {
+      "id": 1539565,
+      "home": "Uruguay U17",
+      "away": "Paraguay U17",
+      "date": "2026-04-05T23:00:00+00:00",
+      "league": "CONMEBOL - U17",
+      "country": "World"
+    },
+    {
+      "id": 1519309,
+      "home": "Macara",
+      "away": "Aucas",
+      "date": "2026-04-05T23:10:00+00:00",
+      "league": "Liga Pro",
+      "country": "Ecuador"
+    },
+    {
+      "id": 1510112,
+      "home": "CD Arabe Unido",
+      "away": "Sporting San Miguelito",
+      "date": "2026-04-05T23:15:00+00:00",
+      "league": "Liga Panameña de Fútbol",
+      "country": "Panama"
+    },
+    {
+      "id": 1535094,
+      "home": "CD Motagua",
+      "away": "Génesis",
+      "date": "2026-04-05T23:15:00+00:00",
+      "league": "Liga Nacional",
+      "country": "Honduras"
+    },
+    {
+      "id": 1492001,
+      "home": "Central Cordoba de Santiago",
+      "away": "Newells Old Boys",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Liga Profesional Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1492206,
+      "home": "Gremio",
+      "away": "Remo",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Serie A",
+      "country": "Brazil"
+    },
+    {
+      "id": 1505045,
+      "home": "Club Guarani",
+      "away": "Libertad Asuncion",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Division Profesional - Apertura",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1520622,
+      "home": "Botafogo SP",
+      "away": "São Bernardo",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1530228,
+      "home": "Sportivo Belgrano",
+      "away": "Gimnasia Concepción",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Torneo Federal A",
+      "country": "Argentina"
+    },
+    {
+      "id": 1533572,
+      "home": "Waterhouse",
+      "away": "Arnett Gardens",
+      "date": "2026-04-05T23:30:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    }
+  ]
+}

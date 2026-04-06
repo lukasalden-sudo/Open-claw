@@ -1,0 +1,1299 @@
+2026-04-02 21:56:53 | START | 8 matcher, 5 med sparad score
+2026-04-02 21:56:54 | PARAMS | id=6647 type=Topptipset dnr=4049
+2026-04-02 21:56:54 | POLL | 3 live, 4 ej startat, 1 FT (poll #1)
+2026-04-02 22:01:54 | FT | Match 3 | 2-0 | RÄTT
+2026-04-02 22:01:54 | RÅDATA-FT | {"HomeTeam":"Castellón","AwayTeam":"Almería","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84666,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84666","Score":"2-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-02 20:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":24,"Percent2":31,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 22:01:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #2)
+2026-04-02 22:01:54 | INTERVAL | 30s (live matcher)
+2026-04-02 22:02:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #3)
+2026-04-02 22:02:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #4)
+2026-04-02 22:03:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #5)
+2026-04-02 22:03:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #6)
+2026-04-02 22:04:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #7)
+2026-04-02 22:04:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #8)
+2026-04-02 22:05:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #9)
+2026-04-02 22:05:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #10)
+2026-04-02 22:06:24 | API | Match 5 | fixture=1392119 | skytt=F. Moyano | ass=M. A. Cuenca | typ=Normal Goal
+2026-04-02 22:06:24 | MÅL | Match 5 | 1-0 → 1-1 | minut 36 — F. Moyano (M. A. Cuenca)
+2026-04-02 22:06:24 | RÅDATA-MÅL | {"HomeTeam":"Leganes","AwayTeam":"Real Zaragoza","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84665,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84665","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"36","MatchStart":"2026-04-02 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 22:06:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #11)
+2026-04-02 22:06:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #12)
+2026-04-02 22:07:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #13)
+2026-04-02 22:07:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #14)
+2026-04-02 22:08:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #15)
+2026-04-02 22:08:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #16)
+2026-04-02 22:09:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #17)
+2026-04-02 22:09:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #18)
+2026-04-02 22:10:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #19)
+2026-04-02 22:10:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #20)
+2026-04-02 22:11:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #21)
+2026-04-02 22:11:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #22)
+2026-04-02 22:12:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #23)
+2026-04-02 22:12:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #24)
+2026-04-02 22:13:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #25)
+2026-04-02 22:13:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #26)
+2026-04-02 22:14:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #27)
+2026-04-02 22:14:57 | POLL | 3 live, 3 ej startat, 2 FT (poll #28)
+2026-04-02 22:15:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #29)
+2026-04-02 22:15:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #30)
+2026-04-02 22:16:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #31)
+2026-04-02 22:16:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #32)
+2026-04-02 22:17:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #33)
+2026-04-02 22:17:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #34)
+2026-04-02 22:18:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #35)
+2026-04-02 22:18:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #36)
+2026-04-02 22:19:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #37)
+2026-04-02 22:19:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #38)
+2026-04-02 22:20:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #39)
+2026-04-02 22:20:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #40)
+2026-04-02 22:21:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #41)
+2026-04-02 22:21:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #42)
+2026-04-02 22:22:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #43)
+2026-04-02 22:22:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #44)
+2026-04-02 22:23:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #45)
+2026-04-02 22:23:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #46)
+2026-04-02 22:24:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #47)
+2026-04-02 22:24:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #48)
+2026-04-02 22:25:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #49)
+2026-04-02 22:25:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #50)
+2026-04-02 22:26:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #51)
+2026-04-02 22:26:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #52)
+2026-04-02 22:27:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #53)
+2026-04-02 22:27:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #54)
+2026-04-02 22:28:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #55)
+2026-04-02 22:28:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #56)
+2026-04-02 22:29:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #57)
+2026-04-02 22:29:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #58)
+2026-04-02 22:30:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #59)
+2026-04-02 22:30:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #60)
+2026-04-02 22:31:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #61)
+2026-04-02 22:31:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #62)
+2026-04-02 22:32:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #63)
+2026-04-02 22:32:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #64)
+2026-04-02 22:33:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #65)
+2026-04-02 22:33:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #66)
+2026-04-02 22:34:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #67)
+2026-04-02 22:34:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #68)
+2026-04-02 22:35:24 | POLL | 2 live, 4 ej startat, 2 FT (poll #69)
+2026-04-02 22:35:54 | POLL | 2 live, 4 ej startat, 2 FT (poll #70)
+2026-04-02 22:36:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #71)
+2026-04-02 22:36:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #72)
+2026-04-02 22:37:24 | POLL | 3 live, 3 ej startat, 2 FT (poll #73)
+2026-04-02 22:37:54 | POLL | 3 live, 3 ej startat, 2 FT (poll #74)
+2026-04-02 22:38:24 | FT | Match 1 | 0-0 | FEL
+2026-04-02 22:38:24 | RÅDATA-FT | {"HomeTeam":"Wigan","AwayTeam":"Leyton Orient","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84682,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84682","Score":"0-0","TvImage":"","TvUrl":"","Sign":"X","Status":"FT","MatchStart":"2026-04-02 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":28,"Percent2":27,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 22:38:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #75)
+2026-04-02 22:38:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #76)
+2026-04-02 22:39:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #77)
+2026-04-02 22:39:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #78)
+2026-04-02 22:40:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #79)
+2026-04-02 22:40:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #80)
+2026-04-02 22:41:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #81)
+2026-04-02 22:41:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #82)
+2026-04-02 22:42:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #83)
+2026-04-02 22:42:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #84)
+2026-04-02 22:43:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #85)
+2026-04-02 22:43:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #86)
+2026-04-02 22:44:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #87)
+2026-04-02 22:44:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #88)
+2026-04-02 22:45:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #89)
+2026-04-02 22:45:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #90)
+2026-04-02 22:46:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #91)
+2026-04-02 22:46:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #92)
+2026-04-02 22:47:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #93)
+2026-04-02 22:47:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #94)
+2026-04-02 22:48:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #95)
+2026-04-02 22:48:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #96)
+2026-04-02 22:49:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #97)
+2026-04-02 22:49:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #98)
+2026-04-02 22:50:24 | API | Match 2 | fixture=1386479 | skytt=B. Knight | ass=J. Gibbons | typ=Normal Goal
+2026-04-02 22:50:24 | MÅL | Match 2 | 1-0 → 1-1 | minut 90 — B. Knight (J. Gibbons)
+2026-04-02 22:50:24 | RÅDATA-MÅL | {"HomeTeam":"Cambridge","AwayTeam":"Swindon","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84679,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84679","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"90","MatchStart":"2026-04-02 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":59,"PercentX":25,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 22:50:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #99)
+2026-04-02 22:50:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #100)
+2026-04-02 22:51:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #101)
+2026-04-02 22:51:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #102)
+2026-04-02 22:52:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #103)
+2026-04-02 22:52:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #104)
+2026-04-02 22:53:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #105)
+2026-04-02 22:53:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #106)
+2026-04-02 22:54:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #107)
+2026-04-02 22:54:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #108)
+2026-04-02 22:55:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #109)
+2026-04-02 22:55:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #110)
+2026-04-02 22:56:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #111)
+2026-04-02 22:56:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #112)
+2026-04-02 22:57:24 | POLL | 2 live, 3 ej startat, 3 FT (poll #113)
+2026-04-02 22:57:54 | POLL | 2 live, 3 ej startat, 3 FT (poll #114)
+2026-04-02 22:58:24 | FT | Match 2 | 1-1 | RÄTT
+2026-04-02 22:58:24 | RÅDATA-FT | {"HomeTeam":"Cambridge","AwayTeam":"Swindon","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84679,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84679","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"FT","MatchStart":"2026-04-02 21:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":59,"PercentX":25,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 22:58:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #115)
+2026-04-02 22:58:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #116)
+2026-04-02 22:59:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #117)
+2026-04-02 22:59:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #118)
+2026-04-02 23:00:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #119)
+2026-04-02 23:00:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #120)
+2026-04-02 23:01:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #121)
+2026-04-02 23:01:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #122)
+2026-04-02 23:02:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #123)
+2026-04-02 23:02:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #124)
+2026-04-02 23:03:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #125)
+2026-04-02 23:03:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #126)
+2026-04-02 23:04:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #127)
+2026-04-02 23:04:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #128)
+2026-04-02 23:05:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #129)
+2026-04-02 23:05:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #130)
+2026-04-02 23:06:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #131)
+2026-04-02 23:06:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #132)
+2026-04-02 23:07:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #133)
+2026-04-02 23:07:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #134)
+2026-04-02 23:08:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #135)
+2026-04-02 23:08:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #136)
+2026-04-02 23:09:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #137)
+2026-04-02 23:09:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #138)
+2026-04-02 23:10:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #139)
+2026-04-02 23:10:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #140)
+2026-04-02 23:11:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #141)
+2026-04-02 23:11:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #142)
+2026-04-02 23:12:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #143)
+2026-04-02 23:12:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #144)
+2026-04-02 23:13:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #145)
+2026-04-02 23:13:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #146)
+2026-04-02 23:14:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #147)
+2026-04-02 23:14:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #148)
+2026-04-02 23:15:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #149)
+2026-04-02 23:15:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #150)
+2026-04-02 23:16:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #151)
+2026-04-02 23:16:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #152)
+2026-04-02 23:17:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #153)
+2026-04-02 23:17:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #154)
+2026-04-02 23:18:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #155)
+2026-04-02 23:18:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #156)
+2026-04-02 23:19:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #157)
+2026-04-02 23:19:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #158)
+2026-04-02 23:20:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #159)
+2026-04-02 23:20:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #160)
+2026-04-02 23:21:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #161)
+2026-04-02 23:21:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #162)
+2026-04-02 23:22:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #163)
+2026-04-02 23:22:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #164)
+2026-04-02 23:23:24 | POLL | 1 live, 3 ej startat, 4 FT (poll #165)
+2026-04-02 23:23:54 | POLL | 1 live, 3 ej startat, 4 FT (poll #166)
+2026-04-02 23:24:24 | FT | Match 5 | 1-1 | FEL
+2026-04-02 23:24:24 | RÅDATA-FT | {"HomeTeam":"Leganes","AwayTeam":"Real Zaragoza","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84665,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84665","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"FT","MatchStart":"2026-04-02 21:30:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-02 23:24:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #167)
+2026-04-02 23:24:24 | INTERVAL | 5 min (väntar)
+2026-04-02 23:29:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #168)
+2026-04-02 23:34:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #169)
+2026-04-02 23:39:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #170)
+2026-04-02 23:44:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #171)
+2026-04-02 23:49:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #172)
+2026-04-02 23:54:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #173)
+2026-04-02 23:59:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #174)
+2026-04-03 00:04:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #175)
+2026-04-03 00:09:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #176)
+2026-04-03 00:14:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #177)
+2026-04-03 00:19:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #178)
+2026-04-03 00:24:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #179)
+2026-04-03 00:29:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #180)
+2026-04-03 00:34:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #181)
+2026-04-03 00:39:24 | POLL | 0 live, 3 ej startat, 5 FT (poll #182)
+2026-04-03 00:44:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #183)
+2026-04-03 00:49:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #184)
+2026-04-03 00:54:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #185)
+2026-04-03 00:59:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #186)
+2026-04-03 01:04:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #187)
+2026-04-03 01:09:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #188)
+2026-04-03 01:14:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #189)
+2026-04-03 01:19:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #190)
+2026-04-03 01:24:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #191)
+2026-04-03 01:29:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #192)
+2026-04-03 01:34:22 | POLL | 0 live, 3 ej startat, 5 FT (poll #193)
+2026-04-03 01:39:22 | POLL | 0 live, 3 ej startat, 5 FT (poll #194)
+2026-04-03 01:44:22 | POLL | 0 live, 3 ej startat, 5 FT (poll #195)
+2026-04-03 01:49:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #196)
+2026-04-03 01:54:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #197)
+2026-04-03 01:59:25 | POLL | 0 live, 3 ej startat, 5 FT (poll #198)
+2026-04-03 02:04:25 | API | Match 6 | fixture=1492193 | skytt=Dudu | ass=Cuello | typ=Normal Goal
+2026-04-03 02:04:25 | MÅL | Match 6 | 0-0 → 0-4 | minut ? — Dudu (Cuello)
+2026-04-03 02:04:25 | RÅDATA-MÅL | {"HomeTeam":"Chapecoense","AwayTeam":"Atletico Mineiro","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84655,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84655","Score":"0-4","TvImage":"","TvUrl":"","Sign":"2","Status":"FT","MatchStart":"2026-04-03 00:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":28,"PercentX":32,"Percent2":40,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 02:04:25 | FT | Match 6 | 0-4 | RÄTT
+2026-04-03 02:04:25 | RÅDATA-FT | {"HomeTeam":"Chapecoense","AwayTeam":"Atletico Mineiro","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84655,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84655","Score":"0-4","TvImage":"","TvUrl":"","Sign":"2","Status":"FT","MatchStart":"2026-04-03 00:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":28,"PercentX":32,"Percent2":40,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 02:04:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #199)
+2026-04-03 02:09:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #200)
+2026-04-03 02:14:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #201)
+2026-04-03 02:19:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #202)
+2026-04-03 02:24:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #203)
+2026-04-03 02:29:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #204)
+2026-04-03 02:34:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #205)
+2026-04-03 02:34:25 | INTERVAL | 30s (live matcher)
+2026-04-03 02:34:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #206)
+2026-04-03 02:35:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #207)
+2026-04-03 02:35:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #208)
+2026-04-03 02:36:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #209)
+2026-04-03 02:36:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #210)
+2026-04-03 02:37:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #211)
+2026-04-03 02:37:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #212)
+2026-04-03 02:38:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #213)
+2026-04-03 02:38:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #214)
+2026-04-03 02:39:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #215)
+2026-04-03 02:39:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #216)
+2026-04-03 02:40:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #217)
+2026-04-03 02:40:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #218)
+2026-04-03 02:41:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #219)
+2026-04-03 02:41:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #220)
+2026-04-03 02:42:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #221)
+2026-04-03 02:42:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #222)
+2026-04-03 02:43:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #223)
+2026-04-03 02:43:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #224)
+2026-04-03 02:44:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #225)
+2026-04-03 02:44:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #226)
+2026-04-03 02:45:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #227)
+2026-04-03 02:45:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #228)
+2026-04-03 02:46:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #229)
+2026-04-03 02:46:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #230)
+2026-04-03 02:47:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #231)
+2026-04-03 02:47:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #232)
+2026-04-03 02:48:25 | API | Match 8 | fixture=1492192 | skytt=I. Pitta | ass=null | typ=Normal Goal
+2026-04-03 02:48:25 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 02:48:25 | MÅL | Match 8 | 0-0 → 1-0 | minut 18 — I. Pitta
+2026-04-03 02:48:25 | RÅDATA-MÅL | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"1-0","TvImage":"","TvUrl":"","Sign":"1","Status":"18","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 02:48:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #233)
+2026-04-03 02:48:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #234)
+2026-04-03 02:49:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #235)
+2026-04-03 02:49:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #236)
+2026-04-03 02:50:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #237)
+2026-04-03 02:50:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #238)
+2026-04-03 02:51:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #239)
+2026-04-03 02:51:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #240)
+2026-04-03 02:52:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #241)
+2026-04-03 02:52:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #242)
+2026-04-03 02:53:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #243)
+2026-04-03 02:53:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #244)
+2026-04-03 02:54:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #245)
+2026-04-03 02:54:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #246)
+2026-04-03 02:55:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #247)
+2026-04-03 02:55:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #248)
+2026-04-03 02:56:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #249)
+2026-04-03 02:56:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #250)
+2026-04-03 02:57:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #251)
+2026-04-03 02:57:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #252)
+2026-04-03 02:58:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #253)
+2026-04-03 02:58:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #254)
+2026-04-03 02:59:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #255)
+2026-04-03 02:59:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #256)
+2026-04-03 03:00:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #257)
+2026-04-03 03:00:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #258)
+2026-04-03 03:01:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #259)
+2026-04-03 03:01:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #260)
+2026-04-03 03:02:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #261)
+2026-04-03 03:02:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #262)
+2026-04-03 03:03:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #263)
+2026-04-03 03:03:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #264)
+2026-04-03 03:04:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #265)
+2026-04-03 03:04:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #266)
+2026-04-03 03:05:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #267)
+2026-04-03 03:05:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #268)
+2026-04-03 03:06:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #269)
+2026-04-03 03:06:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #270)
+2026-04-03 03:07:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #271)
+2026-04-03 03:07:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #272)
+2026-04-03 03:08:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #273)
+2026-04-03 03:08:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #274)
+2026-04-03 03:09:25 | API | Match 8 | fixture=1492192 | skytt=Gabriel | ass=null | typ=Normal Goal
+2026-04-03 03:09:25 | MÅL | Match 8 | 1-0 → 2-0 | minut 39 — Gabriel
+2026-04-03 03:09:25 | RÅDATA-MÅL | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"2-0","TvImage":"","TvUrl":"","Sign":"1","Status":"39","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 03:09:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #275)
+2026-04-03 03:09:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #276)
+2026-04-03 03:10:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #277)
+2026-04-03 03:10:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #278)
+2026-04-03 03:11:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #279)
+2026-04-03 03:11:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #280)
+2026-04-03 03:12:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #281)
+2026-04-03 03:12:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #282)
+2026-04-03 03:13:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #283)
+2026-04-03 03:13:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #284)
+2026-04-03 03:14:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #285)
+2026-04-03 03:14:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #286)
+2026-04-03 03:15:25 | API | Match 7 | fixture=1492198 | skytt=Marlon Freitas | ass=Andreas Pereira | typ=Normal Goal
+2026-04-03 03:15:25 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 03:15:25 | MÅL | Match 7 | 0-0 → 1-0 | minut 45 — Marlon Freitas (Andreas Pereira)
+2026-04-03 03:15:25 | RÅDATA-MÅL | {"HomeTeam":"Palmeiras","AwayTeam":"Gremio","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84663,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84663","Score":"1-0","TvImage":"","TvUrl":"","Sign":"1","Status":"45","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":71,"PercentX":18,"Percent2":11,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 03:15:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #287)
+2026-04-03 03:15:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #288)
+2026-04-03 03:16:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #289)
+2026-04-03 03:16:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #290)
+2026-04-03 03:17:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #291)
+2026-04-03 03:17:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #292)
+2026-04-03 03:18:25 | POLL | 1 live, 1 ej startat, 6 FT (poll #293)
+2026-04-03 03:18:55 | POLL | 1 live, 1 ej startat, 6 FT (poll #294)
+2026-04-03 03:19:25 | POLL | 1 live, 1 ej startat, 6 FT (poll #295)
+2026-04-03 03:19:55 | POLL | 1 live, 1 ej startat, 6 FT (poll #296)
+2026-04-03 03:20:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #297)
+2026-04-03 03:20:25 | INTERVAL | 5 min (väntar)
+2026-04-03 03:25:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #298)
+2026-04-03 03:30:25 | POLL | 0 live, 2 ej startat, 6 FT (poll #299)
+2026-04-03 03:35:25 | POLL | 1 live, 1 ej startat, 6 FT (poll #300)
+2026-04-03 03:35:25 | INTERVAL | 30s (live matcher)
+2026-04-03 03:35:55 | POLL | 1 live, 1 ej startat, 6 FT (poll #301)
+2026-04-03 03:36:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #302)
+2026-04-03 03:36:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #303)
+2026-04-03 03:37:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #304)
+2026-04-03 03:37:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #305)
+2026-04-03 03:38:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #306)
+2026-04-03 03:38:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #307)
+2026-04-03 03:39:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #308)
+2026-04-03 03:39:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #309)
+2026-04-03 03:40:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #310)
+2026-04-03 03:40:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #311)
+2026-04-03 03:41:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #312)
+2026-04-03 03:41:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #313)
+2026-04-03 03:42:25 | API | Match 7 | fixture=1492198 | skytt=Marlon Freitas | ass=Andreas Pereira | typ=Normal Goal
+2026-04-03 03:42:25 | MÅL | Match 7 | 1-0 → 1-1 | minut 54 — Marlon Freitas (Andreas Pereira)
+2026-04-03 03:42:25 | RÅDATA-MÅL | {"HomeTeam":"Palmeiras","AwayTeam":"Gremio","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84663,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84663","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"54","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":71,"PercentX":18,"Percent2":11,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 03:42:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #314)
+2026-04-03 03:42:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #315)
+2026-04-03 03:43:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #316)
+2026-04-03 03:43:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #317)
+2026-04-03 03:44:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #318)
+2026-04-03 03:44:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #319)
+2026-04-03 03:45:25 | API | Match 8 | fixture=1492192 | skytt=Lucas Barbosa | ass=null | typ=Normal Goal
+2026-04-03 03:45:25 | MÅL | Match 8 | 2-0 → 3-0 | minut 55 — Lucas Barbosa
+2026-04-03 03:45:25 | RÅDATA-MÅL | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"55","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 03:45:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #320)
+2026-04-03 03:45:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #321)
+2026-04-03 03:46:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #322)
+2026-04-03 03:46:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #323)
+2026-04-03 03:47:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #324)
+2026-04-03 03:47:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #325)
+2026-04-03 03:48:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #326)
+2026-04-03 03:48:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #327)
+2026-04-03 03:49:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #328)
+2026-04-03 03:49:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #329)
+2026-04-03 03:50:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #330)
+2026-04-03 03:50:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #331)
+2026-04-03 03:51:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #332)
+2026-04-03 03:51:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #333)
+2026-04-03 03:52:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #334)
+2026-04-03 03:52:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #335)
+2026-04-03 03:53:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #336)
+2026-04-03 03:53:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #337)
+2026-04-03 03:54:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #338)
+2026-04-03 03:54:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #339)
+2026-04-03 03:55:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #340)
+2026-04-03 03:55:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #341)
+2026-04-03 03:56:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #342)
+2026-04-03 03:56:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #343)
+2026-04-03 03:57:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #344)
+2026-04-03 03:57:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #345)
+2026-04-03 03:58:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #346)
+2026-04-03 03:58:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #347)
+2026-04-03 03:59:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #348)
+2026-04-03 03:59:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #349)
+2026-04-03 04:00:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #350)
+2026-04-03 04:00:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #351)
+2026-04-03 04:01:25 | API | Match 7 | fixture=1492198 | skytt=Marlon Freitas | ass=null | typ=Normal Goal
+2026-04-03 04:01:25 | MÅL | Match 7 | 1-1 → 2-1 | minut 73 — Marlon Freitas
+2026-04-03 04:01:25 | RÅDATA-MÅL | {"HomeTeam":"Palmeiras","AwayTeam":"Gremio","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84663,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84663","Score":"2-1","TvImage":"","TvUrl":"","Sign":"1","Status":"73","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":71,"PercentX":18,"Percent2":11,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 04:01:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #352)
+2026-04-03 04:01:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #353)
+2026-04-03 04:02:25 | API | Match 8 | fixture=1492192 | skytt=H. Mosquera | ass=null | typ=Normal Goal
+2026-04-03 04:02:25 | MÅL | Match 8 | 3-0 → 4-0 | minut 73 — H. Mosquera
+2026-04-03 04:02:25 | RÅDATA-MÅL | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"4-0","TvImage":"","TvUrl":"","Sign":"1","Status":"73","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 04:02:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #354)
+2026-04-03 04:02:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #355)
+2026-04-03 04:03:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #356)
+2026-04-03 04:03:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #357)
+2026-04-03 04:04:25 | API | Match 8 | fixture=1492192 | skytt=Lucas Barbosa | ass=A. Sant'Anna | typ=Normal Goal
+2026-04-03 04:04:25 | MÅL | Match 8 | 4-0 → 3-0 | minut 75 — Lucas Barbosa (A. Sant'Anna)
+2026-04-03 04:04:25 | RÅDATA-MÅL | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"75","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 04:04:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #358)
+2026-04-03 04:04:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #359)
+2026-04-03 04:05:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #360)
+2026-04-03 04:05:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #361)
+2026-04-03 04:06:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #362)
+2026-04-03 04:06:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #363)
+2026-04-03 04:07:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #364)
+2026-04-03 04:07:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #365)
+2026-04-03 04:08:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #366)
+2026-04-03 04:08:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #367)
+2026-04-03 04:09:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #368)
+2026-04-03 04:09:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #369)
+2026-04-03 04:10:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #370)
+2026-04-03 04:10:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #371)
+2026-04-03 04:11:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #372)
+2026-04-03 04:11:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #373)
+2026-04-03 04:12:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #374)
+2026-04-03 04:12:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #375)
+2026-04-03 04:13:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #376)
+2026-04-03 04:13:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #377)
+2026-04-03 04:14:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #378)
+2026-04-03 04:14:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #379)
+2026-04-03 04:15:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #380)
+2026-04-03 04:15:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #381)
+2026-04-03 04:16:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #382)
+2026-04-03 04:16:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #383)
+2026-04-03 04:17:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #384)
+2026-04-03 04:17:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #385)
+2026-04-03 04:18:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #386)
+2026-04-03 04:18:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #387)
+2026-04-03 04:19:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #388)
+2026-04-03 04:19:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #389)
+2026-04-03 04:20:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #390)
+2026-04-03 04:20:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #391)
+2026-04-03 04:21:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #392)
+2026-04-03 04:21:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #393)
+2026-04-03 04:22:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #394)
+2026-04-03 04:22:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #395)
+2026-04-03 04:23:25 | POLL | 2 live, 0 ej startat, 6 FT (poll #396)
+2026-04-03 04:23:55 | POLL | 2 live, 0 ej startat, 6 FT (poll #397)
+2026-04-03 04:24:25 | FT | Match 7 | 2-1 | RÄTT
+2026-04-03 04:24:25 | RÅDATA-FT | {"HomeTeam":"Palmeiras","AwayTeam":"Gremio","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84663,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84663","Score":"2-1","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":71,"PercentX":18,"Percent2":11,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 04:24:25 | FT | Match 8 | 3-0 | FEL
+2026-04-03 04:24:25 | RÅDATA-FT | {"HomeTeam":"Bragantino","AwayTeam":"Flamengo","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84680,"url":"/external/match/topptipset/4049/2026-04-02/statistik?match=84680","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 02:30:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":22,"PercentX":29,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 04:24:25 | POLL | 0 live, 0 ej startat, 8 FT (poll #398)
+2026-04-03 04:24:25 | INTERVAL | 5 min (väntar)
+2026-04-03 04:29:25 | DONE | Alla matcher FT. Totalt 398 polls, 11 API-anrop.
+2026-04-03 10:09:15 | RESOLVE | Resolver fixture_id...
+2026-04-03 10:09:15 | START | 8 matcher, 0 med sparad score
+2026-04-03 10:09:15 | PARAMS | id=6649 type=Topptipset dnr=4051
+2026-04-03 10:09:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #1)
+2026-04-03 10:14:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #2)
+2026-04-03 10:19:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #3)
+2026-04-03 10:24:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #4)
+2026-04-03 10:29:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #5)
+2026-04-03 10:34:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #6)
+2026-04-03 10:39:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #7)
+2026-04-03 10:44:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #8)
+2026-04-03 10:49:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #9)
+2026-04-03 10:54:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #10)
+2026-04-03 10:59:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #11)
+2026-04-03 11:04:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #12)
+2026-04-03 11:09:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #13)
+2026-04-03 11:14:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #14)
+2026-04-03 11:19:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #15)
+2026-04-03 11:24:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #16)
+2026-04-03 11:29:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #17)
+2026-04-03 11:34:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #18)
+2026-04-03 11:39:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #19)
+2026-04-03 11:44:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #20)
+2026-04-03 11:49:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #21)
+2026-04-03 11:54:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #22)
+2026-04-03 11:59:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #23)
+2026-04-03 12:04:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #24)
+2026-04-03 12:09:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #25)
+2026-04-03 12:14:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #26)
+2026-04-03 12:19:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #27)
+2026-04-03 12:24:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #28)
+2026-04-03 12:29:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #29)
+2026-04-03 12:34:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #30)
+2026-04-03 12:39:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #31)
+2026-04-03 12:44:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #32)
+2026-04-03 12:49:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #33)
+2026-04-03 12:54:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #34)
+2026-04-03 12:59:15 | POLL | 0 live, 8 ej startat, 0 FT (poll #35)
+2026-04-03 13:04:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #36)
+2026-04-03 13:09:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #37)
+2026-04-03 13:14:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #38)
+2026-04-03 13:19:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #39)
+2026-04-03 13:24:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #40)
+2026-04-03 13:29:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #41)
+2026-04-03 13:34:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #42)
+2026-04-03 13:39:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #43)
+2026-04-03 13:44:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #44)
+2026-04-03 13:49:17 | POLL | 0 live, 8 ej startat, 0 FT (poll #45)
+2026-04-03 13:54:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #46)
+2026-04-03 13:59:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #47)
+2026-04-03 14:04:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #48)
+2026-04-03 14:09:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #49)
+2026-04-03 14:14:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #50)
+2026-04-03 14:19:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #51)
+2026-04-03 14:24:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #52)
+2026-04-03 14:29:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #53)
+2026-04-03 14:34:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #54)
+2026-04-03 14:39:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #55)
+2026-04-03 14:44:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #56)
+2026-04-03 14:49:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #57)
+2026-04-03 14:54:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #58)
+2026-04-03 14:59:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #59)
+2026-04-03 15:04:16 | KICKOFF | Första matchen live
+2026-04-03 15:04:16 | MÅL | Match 2 | 0-0 → 1-0 | minut 2
+2026-04-03 15:04:16 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"1-0","TvImage":"","TvUrl":"","Sign":"1","Status":"2","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 15:04:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #60)
+2026-04-03 15:04:16 | INTERVAL | 30s (live matcher)
+2026-04-03 15:04:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #61)
+2026-04-03 15:05:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #62)
+2026-04-03 15:05:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #63)
+2026-04-03 15:06:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #64)
+2026-04-03 15:06:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #65)
+2026-04-03 15:07:16 | API | Match 1 | fixture=1497514 | skytt=D. N'Diaye | ass=null | typ=Normal Goal
+2026-04-03 15:07:16 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 15:07:16 | MÅL | Match 1 | 0-0 → 1-0 | minut 5 — D. N'Diaye
+2026-04-03 15:07:16 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"1-0","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"5","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 15:07:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #66)
+2026-04-03 15:07:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #67)
+2026-04-03 15:08:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #68)
+2026-04-03 15:08:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #69)
+2026-04-03 15:09:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #70)
+2026-04-03 15:09:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #71)
+2026-04-03 15:10:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #72)
+2026-04-03 15:10:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #73)
+2026-04-03 15:11:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #74)
+2026-04-03 15:11:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #75)
+2026-04-03 15:12:16 | API | Match 1 | fixture=1497514 | skytt=O. Uddenas | ass=null | typ=Normal Goal
+2026-04-03 15:12:16 | MÅL | Match 1 | 1-0 → 1-1 | minut 10 — O. Uddenas
+2026-04-03 15:12:16 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"1-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"X","Status":"10","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 15:12:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #76)
+2026-04-03 15:12:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #77)
+2026-04-03 15:13:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #78)
+2026-04-03 15:13:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #79)
+2026-04-03 15:14:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #80)
+2026-04-03 15:14:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #81)
+2026-04-03 15:15:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #82)
+2026-04-03 15:15:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #83)
+2026-04-03 15:16:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #84)
+2026-04-03 15:16:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #85)
+2026-04-03 15:17:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #86)
+2026-04-03 15:17:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #87)
+2026-04-03 15:18:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #88)
+2026-04-03 15:18:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #89)
+2026-04-03 15:19:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #90)
+2026-04-03 15:19:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #91)
+2026-04-03 15:20:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #92)
+2026-04-03 15:20:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #93)
+2026-04-03 15:21:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #94)
+2026-04-03 15:21:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #95)
+2026-04-03 15:22:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #96)
+2026-04-03 15:22:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #97)
+2026-04-03 15:23:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #98)
+2026-04-03 15:23:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #99)
+2026-04-03 15:24:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #100)
+2026-04-03 15:24:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #101)
+2026-04-03 15:25:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #102)
+2026-04-03 15:25:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #103)
+2026-04-03 15:26:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #104)
+2026-04-03 15:26:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #105)
+2026-04-03 15:27:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #106)
+2026-04-03 15:27:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #107)
+2026-04-03 15:28:16 | API | Match 1 | fixture=1497514 | skytt=E. Gigovic | ass=null | typ=Normal Goal
+2026-04-03 15:28:16 | MÅL | Match 1 | 1-1 → 2-1 | minut 26 — E. Gigovic
+2026-04-03 15:28:16 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"2-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"26","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 15:28:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #108)
+2026-04-03 15:28:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #109)
+2026-04-03 15:29:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #110)
+2026-04-03 15:29:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #111)
+2026-04-03 15:30:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #112)
+2026-04-03 15:30:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #113)
+2026-04-03 15:31:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #114)
+2026-04-03 15:31:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #115)
+2026-04-03 15:32:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #116)
+2026-04-03 15:32:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #117)
+2026-04-03 15:33:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #118)
+2026-04-03 15:33:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #119)
+2026-04-03 15:34:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #120)
+2026-04-03 15:34:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #121)
+2026-04-03 15:35:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #122)
+2026-04-03 15:35:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #123)
+2026-04-03 15:36:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #124)
+2026-04-03 15:36:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #125)
+2026-04-03 15:37:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #126)
+2026-04-03 15:37:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #127)
+2026-04-03 15:38:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #128)
+2026-04-03 15:38:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #129)
+2026-04-03 15:39:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #130)
+2026-04-03 15:39:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #131)
+2026-04-03 15:40:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #132)
+2026-04-03 15:40:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #133)
+2026-04-03 15:41:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #134)
+2026-04-03 15:41:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #135)
+2026-04-03 15:42:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #136)
+2026-04-03 15:42:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #137)
+2026-04-03 15:43:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #138)
+2026-04-03 15:44:02 | POLL | 2 live, 6 ej startat, 0 FT (poll #139)
+2026-04-03 15:44:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #140)
+2026-04-03 15:44:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #141)
+2026-04-03 15:45:16 | POLL | 2 live, 6 ej startat, 0 FT (poll #142)
+2026-04-03 15:45:46 | POLL | 2 live, 6 ej startat, 0 FT (poll #143)
+2026-04-03 15:46:16 | POLL | 1 live, 7 ej startat, 0 FT (poll #144)
+2026-04-03 15:46:46 | POLL | 1 live, 7 ej startat, 0 FT (poll #145)
+2026-04-03 15:47:16 | POLL | 1 live, 7 ej startat, 0 FT (poll #146)
+2026-04-03 15:47:46 | POLL | 1 live, 7 ej startat, 0 FT (poll #147)
+2026-04-03 15:48:16 | POLL | 1 live, 7 ej startat, 0 FT (poll #148)
+2026-04-03 15:48:46 | POLL | 1 live, 7 ej startat, 0 FT (poll #149)
+2026-04-03 15:49:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #150)
+2026-04-03 15:49:16 | INTERVAL | 5 min (väntar)
+2026-04-03 15:54:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #151)
+2026-04-03 15:59:16 | POLL | 0 live, 8 ej startat, 0 FT (poll #152)
+2026-04-03 16:04:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #153)
+2026-04-03 16:04:16 | INTERVAL | 30s (live matcher)
+2026-04-03 16:04:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #154)
+2026-04-03 16:05:16 | API | Match 3 | fixture=1387022 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:05:16 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 16:05:16 | MÅL | Match 3 | 0-0 → 1-0 | minut 5
+2026-04-03 16:05:16 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"1-0","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"5","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:05:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #155)
+2026-04-03 16:05:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #156)
+2026-04-03 16:06:16 | API | Match 4 | fixture=1387023 | skytt=M. Belloumi | ass=null | typ=Normal Goal
+2026-04-03 16:06:16 | MÅL | Match 4 | 0-0 → 0-1 | minut 6 — M. Belloumi
+2026-04-03 16:06:16 | RÅDATA-MÅL | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"0-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"6","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:06:16 | POLL | 6 live, 2 ej startat, 0 FT (poll #157)
+2026-04-03 16:06:46 | POLL | 6 live, 2 ej startat, 0 FT (poll #158)
+2026-04-03 16:07:16 | API | Match 2 | fixture=1495444 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:07:16 | MÅL | Match 2 | 1-0 → 2-0 | minut 52
+2026-04-03 16:07:16 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"2-0","TvImage":"","TvUrl":"","Sign":"1","Status":"52","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:07:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #159)
+2026-04-03 16:07:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #160)
+2026-04-03 16:08:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #161)
+2026-04-03 16:08:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #162)
+2026-04-03 16:09:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #163)
+2026-04-03 16:09:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #164)
+2026-04-03 16:10:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #165)
+2026-04-03 16:10:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #166)
+2026-04-03 16:11:16 | MÅL | Match 8 | 0-0 → 0-1 | minut 11
+2026-04-03 16:11:16 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"0-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"11","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:11:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #167)
+2026-04-03 16:11:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #168)
+2026-04-03 16:12:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #169)
+2026-04-03 16:12:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #170)
+2026-04-03 16:13:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #171)
+2026-04-03 16:13:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #172)
+2026-04-03 16:14:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #173)
+2026-04-03 16:14:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #174)
+2026-04-03 16:15:16 | API | Match 4 | fixture=1387023 | skytt=C. Brannagan | ass=null | typ=Penalty
+2026-04-03 16:15:16 | MÅL | Match 4 | 0-1 → 1-1 | minut 15 — C. Brannagan PEN
+2026-04-03 16:15:16 | RÅDATA-MÅL | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"15","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:15:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #175)
+2026-04-03 16:15:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #176)
+2026-04-03 16:16:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #177)
+2026-04-03 16:16:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #178)
+2026-04-03 16:17:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #179)
+2026-04-03 16:17:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #180)
+2026-04-03 16:18:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #181)
+2026-04-03 16:18:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #182)
+2026-04-03 16:19:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #183)
+2026-04-03 16:19:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #184)
+2026-04-03 16:20:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #185)
+2026-04-03 16:20:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #186)
+2026-04-03 16:21:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #187)
+2026-04-03 16:21:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #188)
+2026-04-03 16:22:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #189)
+2026-04-03 16:22:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #190)
+2026-04-03 16:23:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #191)
+2026-04-03 16:23:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #192)
+2026-04-03 16:24:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #193)
+2026-04-03 16:24:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #194)
+2026-04-03 16:25:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #195)
+2026-04-03 16:25:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #196)
+2026-04-03 16:26:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #197)
+2026-04-03 16:26:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #198)
+2026-04-03 16:27:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #199)
+2026-04-03 16:27:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #200)
+2026-04-03 16:28:17 | API | Match 2 | fixture=1495444 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:28:17 | MÅL | Match 2 | 2-0 → 3-0 | minut 73
+2026-04-03 16:28:17 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"73","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:28:17 | API | Match 5 | fixture=1387027 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:28:17 | MÅL | Match 5 | 0-0 → 1-0 | minut 27
+2026-04-03 16:28:17 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"1-0","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"27","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:28:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #201)
+2026-04-03 16:28:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #202)
+2026-04-03 16:29:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #203)
+2026-04-03 16:29:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #204)
+2026-04-03 16:30:17 | API | Match 7 | fixture=1387019 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:30:17 | MÅL | Match 7 | 0-0 → 1-0 | minut 27
+2026-04-03 16:30:17 | RÅDATA-MÅL | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-0","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"27","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:30:17 | API | Match 8 | fixture=1387030 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 16:30:17 | MÅL | Match 8 | 0-1 → 1-1 | minut 30
+2026-04-03 16:30:17 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"30","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:30:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #205)
+2026-04-03 16:30:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #206)
+2026-04-03 16:31:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #207)
+2026-04-03 16:31:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #208)
+2026-04-03 16:32:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #209)
+2026-04-03 16:32:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #210)
+2026-04-03 16:33:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #211)
+2026-04-03 16:33:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #212)
+2026-04-03 16:34:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #213)
+2026-04-03 16:34:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #214)
+2026-04-03 16:35:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #215)
+2026-04-03 16:35:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #216)
+2026-04-03 16:36:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #217)
+2026-04-03 16:36:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #218)
+2026-04-03 16:37:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #219)
+2026-04-03 16:37:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #220)
+2026-04-03 16:38:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #221)
+2026-04-03 16:38:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #222)
+2026-04-03 16:39:17 | API | Match 3 | fixture=1387022 | skytt=P. Daka | ass=null | typ=Normal Goal
+2026-04-03 16:39:17 | MÅL | Match 3 | 1-0 → 1-1 | minut 38 — P. Daka
+2026-04-03 16:39:17 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"38","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:39:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #223)
+2026-04-03 16:39:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #224)
+2026-04-03 16:40:17 | API | Match 5 | fixture=1387027 | skytt=J. Maja | ass=null | typ=Penalty
+2026-04-03 16:40:17 | MÅL | Match 5 | 1-0 → 2-0 | minut 39 — J. Maja PEN
+2026-04-03 16:40:17 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-0","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"39","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:40:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #225)
+2026-04-03 16:40:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #226)
+2026-04-03 16:41:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #227)
+2026-04-03 16:41:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #228)
+2026-04-03 16:42:17 | API | Match 1 | fixture=1497514 | skytt=C. Biten | ass=null | typ=Normal Goal
+2026-04-03 16:42:17 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 16:42:17 | MÅL | Match 1 | 2-1 → 3-1 | minut 84 — C. Biten
+2026-04-03 16:42:17 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"3-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"84","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:42:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #229)
+2026-04-03 16:42:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #230)
+2026-04-03 16:43:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #231)
+2026-04-03 16:43:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #232)
+2026-04-03 16:44:16 | POLL | 7 live, 1 ej startat, 0 FT (poll #233)
+2026-04-03 16:44:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #234)
+2026-04-03 16:45:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #235)
+2026-04-03 16:45:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #236)
+2026-04-03 16:46:17 | API | Match 3 | fixture=1387022 | skytt=B. Whiteman | ass=null | typ=Normal Goal
+2026-04-03 16:46:17 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 16:46:17 | MÅL | Match 3 | 1-1 → 1-2 | minut 45 — B. Whiteman
+2026-04-03 16:46:17 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"45","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:46:17 | POLL | 7 live, 1 ej startat, 0 FT (poll #237)
+2026-04-03 16:46:46 | POLL | 7 live, 1 ej startat, 0 FT (poll #238)
+2026-04-03 16:47:16 | POLL | 6 live, 2 ej startat, 0 FT (poll #239)
+2026-04-03 16:47:46 | POLL | 6 live, 2 ej startat, 0 FT (poll #240)
+2026-04-03 16:48:16 | POLL | 6 live, 2 ej startat, 0 FT (poll #241)
+2026-04-03 16:48:47 | POLL | 6 live, 2 ej startat, 0 FT (poll #242)
+2026-04-03 16:49:17 | POLL | 6 live, 2 ej startat, 0 FT (poll #243)
+2026-04-03 16:49:47 | POLL | 6 live, 2 ej startat, 0 FT (poll #244)
+2026-04-03 16:50:17 | FT | Match 2 | 3-0 | RÄTT
+2026-04-03 16:50:17 | RÅDATA-FT | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:50:17 | POLL | 5 live, 2 ej startat, 1 FT (poll #245)
+2026-04-03 16:50:47 | POLL | 5 live, 2 ej startat, 1 FT (poll #246)
+2026-04-03 16:51:17 | POLL | 4 live, 3 ej startat, 1 FT (poll #247)
+2026-04-03 16:51:47 | POLL | 4 live, 3 ej startat, 1 FT (poll #248)
+2026-04-03 16:52:17 | POLL | 3 live, 4 ej startat, 1 FT (poll #249)
+2026-04-03 16:52:47 | POLL | 3 live, 4 ej startat, 1 FT (poll #250)
+2026-04-03 16:53:17 | POLL | 2 live, 5 ej startat, 1 FT (poll #251)
+2026-04-03 16:53:47 | POLL | 2 live, 5 ej startat, 1 FT (poll #252)
+2026-04-03 16:54:17 | API | Match 1 | fixture=1497514 | skytt=A. Johansson | ass=null | typ=Normal Goal
+2026-04-03 16:54:17 | MÅL | Match 1 | 3-1 → 4-1 | minut 90 — A. Johansson
+2026-04-03 16:54:17 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"90","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:54:17 | POLL | 1 live, 6 ej startat, 1 FT (poll #253)
+2026-04-03 16:54:47 | POLL | 1 live, 6 ej startat, 1 FT (poll #254)
+2026-04-03 16:55:17 | POLL | 1 live, 6 ej startat, 1 FT (poll #255)
+2026-04-03 16:55:47 | POLL | 1 live, 6 ej startat, 1 FT (poll #256)
+2026-04-03 16:56:17 | FT | Match 1 | 4-1 | RÄTT
+2026-04-03 16:56:17 | RÅDATA-FT | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 16:56:17 | POLL | 0 live, 6 ej startat, 2 FT (poll #257)
+2026-04-03 16:56:17 | INTERVAL | 5 min (väntar)
+2026-04-03 17:01:17 | POLL | 0 live, 6 ej startat, 2 FT (poll #258)
+2026-04-03 17:06:17 | POLL | 2 live, 4 ej startat, 2 FT (poll #259)
+2026-04-03 17:06:17 | INTERVAL | 30s (live matcher)
+2026-04-03 17:06:47 | POLL | 2 live, 4 ej startat, 2 FT (poll #260)
+2026-04-03 17:07:17 | POLL | 3 live, 3 ej startat, 2 FT (poll #261)
+2026-04-03 17:07:47 | POLL | 3 live, 3 ej startat, 2 FT (poll #262)
+2026-04-03 17:08:17 | API | Match 5 | fixture=1387027 | skytt=J. Maja | ass=null | typ=Penalty
+2026-04-03 17:08:17 | MÅL | Match 5 | 2-0 → 2-1 | minut 48 — J. Maja PEN
+2026-04-03 17:08:17 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"48","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:08:17 | POLL | 3 live, 3 ej startat, 2 FT (poll #263)
+2026-04-03 17:08:47 | POLL | 3 live, 3 ej startat, 2 FT (poll #264)
+2026-04-03 17:09:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #265)
+2026-04-03 17:09:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #266)
+2026-04-03 17:10:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #267)
+2026-04-03 17:10:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #268)
+2026-04-03 17:11:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #269)
+2026-04-03 17:11:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #270)
+2026-04-03 17:12:17 | POLL | 4 live, 2 ej startat, 2 FT (poll #271)
+2026-04-03 17:12:47 | POLL | 4 live, 2 ej startat, 2 FT (poll #272)
+2026-04-03 17:13:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #273)
+2026-04-03 17:13:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #274)
+2026-04-03 17:14:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #275)
+2026-04-03 17:14:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #276)
+2026-04-03 17:15:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #277)
+2026-04-03 17:15:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #278)
+2026-04-03 17:16:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #279)
+2026-04-03 17:16:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #280)
+2026-04-03 17:17:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #281)
+2026-04-03 17:17:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #282)
+2026-04-03 17:18:17 | API | Match 8 | fixture=1387030 | skytt=L. Dykes | ass=C. Kelman | typ=Normal Goal
+2026-04-03 17:18:17 | MÅL | Match 8 | 1-1 → 1-2 | minut 55 — L. Dykes (C. Kelman)
+2026-04-03 17:18:17 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"55","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:18:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #283)
+2026-04-03 17:18:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #284)
+2026-04-03 17:19:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #285)
+2026-04-03 17:19:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #286)
+2026-04-03 17:20:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #287)
+2026-04-03 17:20:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #288)
+2026-04-03 17:21:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #289)
+2026-04-03 17:21:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #290)
+2026-04-03 17:22:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #291)
+2026-04-03 17:22:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #292)
+2026-04-03 17:23:17 | API | Match 5 | fixture=1387027 | skytt=J. Windass | ass=L. O'Brien | typ=Normal Goal
+2026-04-03 17:23:17 | MÅL | Match 5 | 2-1 → 2-2 | minut 63 — J. Windass (L. O'Brien)
+2026-04-03 17:23:17 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"63","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:23:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #293)
+2026-04-03 17:23:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #294)
+2026-04-03 17:24:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #295)
+2026-04-03 17:24:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #296)
+2026-04-03 17:25:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #297)
+2026-04-03 17:25:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #298)
+2026-04-03 17:26:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #299)
+2026-04-03 17:26:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #300)
+2026-04-03 17:27:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #301)
+2026-04-03 17:27:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #302)
+2026-04-03 17:28:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #303)
+2026-04-03 17:28:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #304)
+2026-04-03 17:29:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #305)
+2026-04-03 17:29:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #306)
+2026-04-03 17:30:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #307)
+2026-04-03 17:30:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #308)
+2026-04-03 17:31:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #309)
+2026-04-03 17:31:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #310)
+2026-04-03 17:32:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #311)
+2026-04-03 17:32:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #312)
+2026-04-03 17:33:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #313)
+2026-04-03 17:33:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #314)
+2026-04-03 17:34:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #315)
+2026-04-03 17:34:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #316)
+2026-04-03 17:35:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #317)
+2026-04-03 17:35:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #318)
+2026-04-03 17:36:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #319)
+2026-04-03 17:36:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #320)
+2026-04-03 17:37:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #321)
+2026-04-03 17:37:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #322)
+2026-04-03 17:38:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #323)
+2026-04-03 17:38:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #324)
+2026-04-03 17:39:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #325)
+2026-04-03 17:39:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #326)
+2026-04-03 17:40:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #327)
+2026-04-03 17:40:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #328)
+2026-04-03 17:41:17 | API | Match 3 | fixture=1387022 | skytt=B. Whiteman | ass=A. Devine | typ=Normal Goal
+2026-04-03 17:41:17 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 17:41:17 | MÅL | Match 3 | 1-2 → 2-2 | minut 81 — B. Whiteman (A. Devine)
+2026-04-03 17:41:17 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"81","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:41:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #329)
+2026-04-03 17:41:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #330)
+2026-04-03 17:42:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #331)
+2026-04-03 17:42:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #332)
+2026-04-03 17:43:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #333)
+2026-04-03 17:43:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #334)
+2026-04-03 17:44:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #335)
+2026-04-03 17:44:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #336)
+2026-04-03 17:45:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #337)
+2026-04-03 17:45:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #338)
+2026-04-03 17:46:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #339)
+2026-04-03 17:46:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #340)
+2026-04-03 17:47:17 | API | Match 7 | fixture=1387019 | skytt=P. Mattsson | ass=null | typ=Normal Goal
+2026-04-03 17:47:17 | MÅL | Match 7 | 1-0 → 1-1 | minut 84 — P. Mattsson
+2026-04-03 17:47:17 | RÅDATA-MÅL | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"84","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:47:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #341)
+2026-04-03 17:47:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #342)
+2026-04-03 17:48:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #343)
+2026-04-03 17:48:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #344)
+2026-04-03 17:49:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #345)
+2026-04-03 17:49:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #346)
+2026-04-03 17:50:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #347)
+2026-04-03 17:50:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #348)
+2026-04-03 17:51:17 | POLL | 5 live, 1 ej startat, 2 FT (poll #349)
+2026-04-03 17:51:47 | POLL | 5 live, 1 ej startat, 2 FT (poll #350)
+2026-04-03 17:52:17 | FT | Match 4 | 1-1 | RÄTT
+2026-04-03 17:52:17 | RÅDATA-FT | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:52:17 | POLL | 4 live, 1 ej startat, 3 FT (poll #351)
+2026-04-03 17:52:47 | POLL | 4 live, 1 ej startat, 3 FT (poll #352)
+2026-04-03 17:53:17 | POLL | 4 live, 1 ej startat, 3 FT (poll #353)
+2026-04-03 17:53:47 | POLL | 4 live, 1 ej startat, 3 FT (poll #354)
+2026-04-03 17:54:17 | POLL | 4 live, 1 ej startat, 3 FT (poll #355)
+2026-04-03 17:54:47 | POLL | 4 live, 1 ej startat, 3 FT (poll #356)
+2026-04-03 17:55:17 | POLL | 4 live, 1 ej startat, 3 FT (poll #357)
+2026-04-03 17:55:47 | POLL | 4 live, 1 ej startat, 3 FT (poll #358)
+2026-04-03 17:56:17 | POLL | 4 live, 1 ej startat, 3 FT (poll #359)
+2026-04-03 17:56:47 | POLL | 4 live, 1 ej startat, 3 FT (poll #360)
+2026-04-03 17:57:17 | FT | Match 5 | 2-2 | FEL
+2026-04-03 17:57:17 | RÅDATA-FT | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:57:17 | API | Match 6 | fixture=1387025 | skytt=I. Louza | ass=null | typ=Normal Goal
+2026-04-03 17:57:17 | MÅL | Match 6 | 0-0 → 2-1 | minut ? — I. Louza
+2026-04-03 17:57:17 | RÅDATA-MÅL | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:57:17 | FT | Match 6 | 2-1 | RÄTT
+2026-04-03 17:57:17 | RÅDATA-FT | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:57:17 | POLL | 3 live, 0 ej startat, 5 FT (poll #361)
+2026-04-03 17:57:47 | POLL | 3 live, 0 ej startat, 5 FT (poll #362)
+2026-04-03 17:58:17 | FT | Match 3 | 2-2 | RÄTT
+2026-04-03 17:58:17 | RÅDATA-FT | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:58:17 | FT | Match 7 | 1-1 | RÄTT
+2026-04-03 17:58:17 | RÅDATA-FT | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:58:17 | POLL | 1 live, 0 ej startat, 7 FT (poll #363)
+2026-04-03 17:58:47 | POLL | 1 live, 0 ej startat, 7 FT (poll #364)
+2026-04-03 17:59:17 | FT | Match 8 | 1-2 | RÄTT
+2026-04-03 17:59:17 | RÅDATA-FT | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 17:59:17 | POLL | 0 live, 0 ej startat, 8 FT (poll #365)
+2026-04-03 17:59:17 | INTERVAL | 5 min (väntar)
+2026-04-03 18:04:17 | DONE | Alla matcher FT. Totalt 365 polls, 22 API-anrop.
+2026-04-03 18:51:47 | RESOLVE | Resolver fixture_id...
+2026-04-03 18:51:48 | START | 8 matcher, 0 med sparad score
+2026-04-03 18:51:49 | PARAMS | id=6649 type=Topptipset dnr=4051
+2026-04-03 18:51:49 | WARN | Tipsrader visar omgång 4051 men vår rad är 4053
+2026-04-03 18:51:49 | MÅL | Match 1 | 0-0 → 4-1 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 1 | 4-1 | RÄTT
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | MÅL | Match 2 | 0-0 → 3-0 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 2 | 3-0 | FEL
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | MÅL | Match 3 | 0-0 → 2-2 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 3 | 2-2 | RÄTT
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | MÅL | Match 4 | 0-0 → 1-1 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 4 | 1-1 | RÄTT
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | MÅL | Match 5 | 0-0 → 2-2 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 5 | 2-2 | FEL
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 18:51:49 | MÅL | Match 6 | 0-0 → 2-1 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 6 | 2-1 | RÄTT
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | MÅL | Match 7 | 0-0 → 1-1 | minut ?
+2026-04-03 18:51:49 | RÅDATA-MÅL | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:49 | FT | Match 7 | 1-1 | RÄTT
+2026-04-03 18:51:49 | RÅDATA-FT | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:50 | MÅL | Match 8 | 0-0 → 1-2 | minut ?
+2026-04-03 18:51:50 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:50 | FT | Match 8 | 1-2 | RÄTT
+2026-04-03 18:51:50 | RÅDATA-FT | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 18:51:50 | POLL | 0 live, 0 ej startat, 8 FT (poll #1)
+2026-04-03 18:56:50 | DONE | Alla matcher FT. Totalt 1 polls, 0 API-anrop.
+2026-04-03 19:07:32 | RESOLVE | Resolver fixture_id...
+2026-04-03 19:07:32 | START | 8 matcher, 0 med sparad score
+2026-04-03 19:07:32 | PARAMS | id=6649 type=Topptipset dnr=4051
+2026-04-03 19:07:32 | WARN | Tipsrader visar omgång 4051 men vår rad är 4053
+2026-04-03 19:07:32 | MÅL | Match 1 | 0-0 → 4-1 | minut ?
+2026-04-03 19:07:32 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:32 | FT | Match 1 | 4-1 | RÄTT
+2026-04-03 19:07:32 | RÅDATA-FT | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:32 | MÅL | Match 2 | 0-0 → 3-0 | minut ?
+2026-04-03 19:07:32 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:32 | FT | Match 2 | 3-0 | RÄTT
+2026-04-03 19:07:32 | RÅDATA-FT | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:32 | MÅL | Match 3 | 0-0 → 2-2 | minut ?
+2026-04-03 19:07:32 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 3 | 2-2 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 19:07:33 | MÅL | Match 4 | 0-0 → 1-1 | minut ?
+2026-04-03 19:07:33 | RÅDATA-MÅL | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 4 | 1-1 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | MÅL | Match 5 | 0-0 → 2-2 | minut ?
+2026-04-03 19:07:33 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 5 | 2-2 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | MÅL | Match 6 | 0-0 → 2-1 | minut ?
+2026-04-03 19:07:33 | RÅDATA-MÅL | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 6 | 2-1 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | MÅL | Match 7 | 0-0 → 1-1 | minut ?
+2026-04-03 19:07:33 | RÅDATA-MÅL | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 7 | 1-1 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | MÅL | Match 8 | 0-0 → 1-2 | minut ?
+2026-04-03 19:07:33 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | FT | Match 8 | 1-2 | RÄTT
+2026-04-03 19:07:33 | RÅDATA-FT | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 19:07:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #1)
+2026-04-03 19:12:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #2)
+2026-04-03 19:17:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #3)
+2026-04-03 19:22:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #4)
+2026-04-03 19:27:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #5)
+2026-04-03 19:32:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #6)
+2026-04-03 19:37:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #7)
+2026-04-03 19:42:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #8)
+2026-04-03 19:47:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #9)
+2026-04-03 19:52:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #10)
+2026-04-03 19:57:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #11)
+2026-04-03 20:02:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #12)
+2026-04-03 20:07:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #13)
+2026-04-03 20:12:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #14)
+2026-04-03 20:17:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #15)
+2026-04-03 20:22:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #16)
+2026-04-03 20:27:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #17)
+2026-04-03 20:32:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #18)
+2026-04-03 20:37:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #19)
+2026-04-03 20:42:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #20)
+2026-04-03 20:47:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #21)
+2026-04-03 20:52:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #22)
+2026-04-03 20:57:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #23)
+2026-04-03 21:02:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #24)
+2026-04-03 21:07:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #25)
+2026-04-03 21:12:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #26)
+2026-04-03 21:17:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #27)
+2026-04-03 21:22:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #28)
+2026-04-03 21:27:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #29)
+2026-04-03 21:32:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #30)
+2026-04-03 21:37:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #31)
+2026-04-03 21:42:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #32)
+2026-04-03 21:47:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #33)
+2026-04-03 21:52:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #34)
+2026-04-03 21:57:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #35)
+2026-04-03 22:02:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #36)
+2026-04-03 22:07:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #37)
+2026-04-03 22:12:33 | POLL | 0 live, 0 ej startat, 8 FT (poll #38)
+2026-04-03 22:17:22 | RESOLVE | Resolver fixture_id...
+2026-04-03 22:17:22 | START | 8 matcher, 0 med sparad score
+2026-04-03 22:17:22 | PARAMS | id=6649 type=Topptipset dnr=4051
+2026-04-03 22:17:22 | WARN | Tipsrader visar omgång 4051 men vår rad är 4053
+2026-04-03 22:17:22 | API | Match 1 | fixture=1387024 | skytt=B. Brereton Diaz | ass=M. Clarke | typ=Normal Goal
+2026-04-03 22:17:22 | MÅL | Match 1 | 0-0 → 4-1 | minut ? — B. Brereton Diaz (M. Clarke)
+2026-04-03 22:17:22 | RÅDATA-MÅL | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:22 | FT | Match 1 | 4-1 | RÄTT
+2026-04-03 22:17:22 | RÅDATA-FT | {"HomeTeam":"Helsingborg","AwayTeam":"Öster","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84630,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84630","Score":"4-1","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":29,"PercentX":26,"Percent2":45,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:22 | MÅL | Match 2 | 0-0 → 3-0 | minut ?
+2026-04-03 22:17:22 | RÅDATA-MÅL | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:22 | FT | Match 2 | 3-0 | RÄTT
+2026-04-03 22:17:22 | RÅDATA-FT | {"HomeTeam":"Växjö","AwayTeam":"Eskilstuna","RedCardsHome":0,"RedCardsAway":1,"sport_event_id":84658,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84658","Score":"3-0","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 15:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":45,"PercentX":25,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:22 | API | Match 3 | fixture=1387948 | skytt=O. Dembele | ass=K. Kvaratskhelia | typ=Normal Goal
+2026-04-03 22:17:22 | MÅL | Match 3 | 0-0 → 2-2 | minut ? — O. Dembele (K. Kvaratskhelia)
+2026-04-03 22:17:22 | RÅDATA-MÅL | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:22 | FT | Match 3 | 2-2 | RÄTT
+2026-04-03 22:17:22 | RÅDATA-FT | {"HomeTeam":"Leicester","AwayTeam":"Preston","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84648,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84648","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":58,"PercentX":24,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | API | Match 4 | fixture=1536936 | skytt=D. Heymans | ass=null | typ=Penalty
+2026-04-03 22:17:23 | MÅL | Match 4 | 0-0 → 1-1 | minut ? — D. Heymans PEN
+2026-04-03 22:17:23 | RÅDATA-MÅL | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | FT | Match 4 | 1-1 | RÄTT
+2026-04-03 22:17:23 | RÅDATA-FT | {"HomeTeam":"Oxford","AwayTeam":"Hull","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84650,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84650","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":38,"PercentX":27,"Percent2":35,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | API | Match 5 | fixture=1396487 | skytt=Trincao | ass=H. Morita | typ=Normal Goal
+2026-04-03 22:17:23 | MÅL | Match 5 | 0-0 → 2-2 | minut ? — Trincao (H. Morita)
+2026-04-03 22:17:23 | RÅDATA-MÅL | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | FT | Match 5 | 2-2 | RÄTT
+2026-04-03 22:17:23 | RÅDATA-FT | {"HomeTeam":"West Bromwich","AwayTeam":"Wrexham","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84652,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84652","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":24,"Percent2":24,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | MÅL | Match 6 | 0-0 → 2-1 | minut ?
+2026-04-03 22:17:23 | RÅDATA-MÅL | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | FT | Match 6 | 2-1 | RÄTT
+2026-04-03 22:17:23 | RÅDATA-FT | {"HomeTeam":"Queens Park Rangers","AwayTeam":"Watford","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84672,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84672","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":39,"PercentX":28,"Percent2":33,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | API | Match 7 | fixture=1492658 | skytt=J. Martin | ass=null | typ=Normal Goal
+2026-04-03 22:17:23 | MÅL | Match 7 | 0-0 → 1-1 | minut ? — J. Martin
+2026-04-03 22:17:23 | RÅDATA-MÅL | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | FT | Match 7 | 1-1 | FEL
+2026-04-03 22:17:23 | RÅDATA-FT | {"HomeTeam":"Norwich","AwayTeam":"Portsmouth","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84646,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84646","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":62,"PercentX":21,"Percent2":17,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | API | Match 8 | fixture=1492657 | skytt=D. Hurley | ass=null | typ=Normal Goal
+2026-04-03 22:17:23 | MÅL | Match 8 | 0-0 → 1-2 | minut ? — D. Hurley
+2026-04-03 22:17:23 | RÅDATA-MÅL | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | FT | Match 8 | 1-2 | RÄTT
+2026-04-03 22:17:23 | RÅDATA-FT | {"HomeTeam":"Charlton","AwayTeam":"Bristol City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84671,"url":"/external/match/topptipset/4051/2026-04-03/statistik?match=84671","Score":"1-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"2","Status":"FT","MatchStart":"2026-04-03 16:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":44,"PercentX":26,"Percent2":30,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:17:23 | POLL | 0 live, 0 ej startat, 8 FT (poll #1)
+2026-04-03 22:20:25 | START | 8 matcher, 0 med sparad score
+2026-04-03 22:20:26 | PARAMS | Tipsrader visar 4051 men vår rad är 4053 — söker rätt round-id...
+2026-04-03 22:20:27 | PARAMS | Hittad! round-id=6661 för omgång 4053
+2026-04-03 22:20:27 | PARAMS | id=6661 type=Topptipset dnr=4053
+2026-04-03 22:20:27 | KICKOFF | Första matchen live
+2026-04-03 22:20:27 | API | Match 1 | fixture=1387024 | skytt=B. Brereton Diaz | ass=M. Clarke | typ=Normal Goal
+2026-04-03 22:20:27 | MÅL | Match 1 | 0-0 → 1-1 | minut 60 — B. Brereton Diaz (M. Clarke)
+2026-04-03 22:20:27 | RÅDATA-MÅL | {"HomeTeam":"Coventry","AwayTeam":"Derby","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84914,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84914","Score":"1-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"60","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":61,"PercentX":23,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:20:27 | API | Match 4 | fixture=1536936 | skytt=D. Heymans | ass=null | typ=Penalty
+2026-04-03 22:20:27 | MÅL | Match 4 | 0-0 → 0-2 | minut 76 — D. Heymans PEN
+2026-04-03 22:20:27 | RÅDATA-MÅL | {"HomeTeam":"Royal Antwerp","AwayTeam":"Genk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84922,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84922","Score":"0-2","TvImage":"","TvUrl":"","Sign":"2","Status":"76","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":31,"PercentX":30,"Percent2":39,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:20:27 | API | Match 5 | fixture=1396487 | skytt=Trincao | ass=H. Morita | typ=Normal Goal
+2026-04-03 22:20:27 | MÅL | Match 5 | 0-0 → 3-1 | minut 45 — Trincao (H. Morita)
+2026-04-03 22:20:27 | RÅDATA-MÅL | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"3-1","TvImage":"","TvUrl":"","Sign":"1","Status":"45","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:20:27 | API | Match 7 | fixture=1492658 | skytt=J. Martin | ass=null | typ=Normal Goal
+2026-04-03 22:20:27 | MÅL | Match 7 | 0-0 → 2-2 | minut 72 — J. Martin
+2026-04-03 22:20:27 | RÅDATA-MÅL | {"HomeTeam":"Shelbourne","AwayTeam":"Dundalk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84911,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84911","Score":"2-2","TvImage":"","TvUrl":"","Sign":"X","Status":"72","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":30,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:20:27 | API | Match 8 | fixture=1492657 | skytt=D. Hurley | ass=null | typ=Normal Goal
+2026-04-03 22:20:27 | MÅL | Match 8 | 0-0 → 1-0 | minut 61 — D. Hurley
+2026-04-03 22:20:27 | RÅDATA-MÅL | {"HomeTeam":"Galway","AwayTeam":"Derry City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84906,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84906","Score":"1-0","TvImage":"","TvUrl":"","Sign":"1","Status":"61","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":32,"PercentX":32,"Percent2":36,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:20:27 | POLL | 7 live, 1 ej startat, 0 FT (poll #1)
+2026-04-03 22:23:23 | START | 8 matcher, 7 med sparad score
+2026-04-03 22:23:23 | PARAMS | Tipsrader visar 4051 men vår rad är 4053 — söker rätt round-id...
+2026-04-03 22:23:23 | PARAMS | Hittad! round-id=6661 för omgång 4053
+2026-04-03 22:23:23 | PARAMS | id=6661 type=Topptipset dnr=4053
+2026-04-03 22:23:23 | API | Match 8 | fixture=1492657 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 22:23:23 | MÅL | Match 8 | 1-0 → 1-1 | minut 64
+2026-04-03 22:23:23 | RÅDATA-MÅL | {"HomeTeam":"Galway","AwayTeam":"Derry City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84906,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84906","Score":"1-1","TvImage":"","TvUrl":"","Sign":"X","Status":"64","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":32,"PercentX":32,"Percent2":36,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:23:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #1)
+2026-04-03 22:28:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #2)
+2026-04-03 22:28:23 | INTERVAL | 30s (live matcher)
+2026-04-03 22:28:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #3)
+2026-04-03 22:29:23 | API | Match 1 | fixture=1387024 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 22:29:23 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 22:29:23 | MÅL | Match 1 | 1-1 → 2-1 | minut 69
+2026-04-03 22:29:24 | RÅDATA-MÅL | {"HomeTeam":"Coventry","AwayTeam":"Derby","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84914,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84914","Score":"2-1","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"69","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":61,"PercentX":23,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:29:24 | POLL | 6 live, 2 ej startat, 0 FT (poll #4)
+2026-04-03 22:29:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #5)
+2026-04-03 22:30:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #6)
+2026-04-03 22:30:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #7)
+2026-04-03 22:31:24 | API | Match 4 | fixture=1536936 | skytt=C. Scott | ass=null | typ=Normal Goal
+2026-04-03 22:31:24 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 22:31:24 | MÅL | Match 4 | 0-2 → 1-2 | minut 87 — C. Scott
+2026-04-03 22:31:24 | RÅDATA-MÅL | {"HomeTeam":"Royal Antwerp","AwayTeam":"Genk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84922,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84922","Score":"1-2","TvImage":"","TvUrl":"","Sign":"2","Status":"87","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":31,"PercentX":30,"Percent2":39,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:31:24 | POLL | 6 live, 2 ej startat, 0 FT (poll #8)
+2026-04-03 22:31:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #9)
+2026-04-03 22:32:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #10)
+2026-04-03 22:32:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #11)
+2026-04-03 22:33:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #12)
+2026-04-03 22:33:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #13)
+2026-04-03 22:34:23 | API | Match 2 | fixture=1391115 | skytt=R. Nteka | ass=A. Garcia | typ=Normal Goal
+2026-04-03 22:34:24 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 22:34:24 | MÅL | Match 2 | 0-0 → 1-0 | minut 75 — R. Nteka (A. Garcia)
+2026-04-03 22:34:24 | RÅDATA-MÅL | {"HomeTeam":"Rayo Vallecano","AwayTeam":"Elche","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84912,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84912","Score":"1-0","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"75","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":51,"PercentX":28,"Percent2":21,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:34:24 | API | Match 7 | fixture=1492658 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 22:34:24 | MÅL | Match 7 | 2-2 → 2-3 | minut 86
+2026-04-03 22:34:24 | RÅDATA-MÅL | {"HomeTeam":"Shelbourne","AwayTeam":"Dundalk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84911,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84911","Score":"2-3","TvImage":"","TvUrl":"","Sign":"2","Status":"86","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":30,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:34:24 | POLL | 6 live, 2 ej startat, 0 FT (poll #14)
+2026-04-03 22:34:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #15)
+2026-04-03 22:35:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #16)
+2026-04-03 22:35:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #17)
+2026-04-03 22:36:23 | POLL | 6 live, 2 ej startat, 0 FT (poll #18)
+2026-04-03 22:36:53 | POLL | 6 live, 2 ej startat, 0 FT (poll #19)
+2026-04-03 22:37:24 | API | Match 3 | fixture=1387948 | skytt=G. Ramos | ass=N. Mendes | typ=Normal Goal
+2026-04-03 22:37:24 | MÅL | Match 3 | 0-0 → 3-1 | minut ? — G. Ramos (N. Mendes)
+2026-04-03 22:37:24 | RÅDATA-MÅL | {"HomeTeam":"Paris Saint-Germain","AwayTeam":"Toulouse","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84907,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84907","Score":"3-1","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":81,"PercentX":13,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:37:24 | FT | Match 3 | 3-1 | RÄTT
+2026-04-03 22:37:24 | RÅDATA-FT | {"HomeTeam":"Paris Saint-Germain","AwayTeam":"Toulouse","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84907,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84907","Score":"3-1","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":81,"PercentX":13,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:37:24 | POLL | 6 live, 1 ej startat, 1 FT (poll #20)
+2026-04-03 22:38:04 | API | Match 1 | fixture=1387024 | skytt=J. Rudoni | ass=null | typ=Normal Goal
+2026-04-03 22:38:04 | MÅL | Match 1 | 2-1 → 2-2 | minut 77 — J. Rudoni
+2026-04-03 22:38:04 | RÅDATA-MÅL | {"HomeTeam":"Coventry","AwayTeam":"Derby","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84914,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84914","Score":"2-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"X","Status":"77","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":61,"PercentX":23,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:38:04 | POLL | 6 live, 1 ej startat, 1 FT (poll #21)
+2026-04-03 22:38:23 | POLL | 6 live, 1 ej startat, 1 FT (poll #22)
+2026-04-03 22:38:53 | POLL | 6 live, 1 ej startat, 1 FT (poll #23)
+2026-04-03 22:39:23 | POLL | 6 live, 1 ej startat, 1 FT (poll #24)
+2026-04-03 22:39:53 | POLL | 6 live, 1 ej startat, 1 FT (poll #25)
+2026-04-03 22:40:24 | API | Match 1 | fixture=1387024 | skytt=B. Brereton Diaz | ass=null | typ=Penalty
+2026-04-03 22:40:24 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 22:40:24 | MÅL | Match 1 | 2-2 → 3-2 | minut 80 — B. Brereton Diaz PEN
+2026-04-03 22:40:24 | RÅDATA-MÅL | {"HomeTeam":"Coventry","AwayTeam":"Derby","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84914,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84914","Score":"3-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"80","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":61,"PercentX":23,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:40:24 | POLL | 7 live, 0 ej startat, 1 FT (poll #26)
+2026-04-03 22:40:53 | POLL | 7 live, 0 ej startat, 1 FT (poll #27)
+2026-04-03 22:41:24 | API | Match 8 | fixture=1492657 | skytt=null | ass=null | typ=Normal Goal
+2026-04-03 22:41:24 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 22:41:24 | MÅL | Match 8 | 1-1 → 2-1 | minut 82
+2026-04-03 22:41:24 | RÅDATA-MÅL | {"HomeTeam":"Galway","AwayTeam":"Derry City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84906,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84906","Score":"2-1","TvImage":"","TvUrl":"","Sign":"1","Status":"82","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":32,"PercentX":32,"Percent2":36,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:41:24 | POLL | 7 live, 0 ej startat, 1 FT (poll #28)
+2026-04-03 22:41:53 | POLL | 7 live, 0 ej startat, 1 FT (poll #29)
+2026-04-03 22:42:24 | FT | Match 7 | 2-3 | RÄTT
+2026-04-03 22:42:24 | RÅDATA-FT | {"HomeTeam":"Shelbourne","AwayTeam":"Dundalk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84911,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84911","Score":"2-3","TvImage":"","TvUrl":"","Sign":"2","Status":"FT","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":52,"PercentX":30,"Percent2":18,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:42:24 | POLL | 6 live, 0 ej startat, 2 FT (poll #30)
+2026-04-03 22:42:53 | POLL | 6 live, 0 ej startat, 2 FT (poll #31)
+2026-04-03 22:43:23 | POLL | 6 live, 0 ej startat, 2 FT (poll #32)
+2026-04-03 22:43:54 | POLL | 6 live, 0 ej startat, 2 FT (poll #33)
+2026-04-03 22:44:24 | POLL | 6 live, 0 ej startat, 2 FT (poll #34)
+2026-04-03 22:44:54 | POLL | 6 live, 0 ej startat, 2 FT (poll #35)
+2026-04-03 22:45:24 | FT | Match 4 | 1-2 | RÄTT
+2026-04-03 22:45:24 | RÅDATA-FT | {"HomeTeam":"Royal Antwerp","AwayTeam":"Genk","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84922,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84922","Score":"1-2","TvImage":"","TvUrl":"","Sign":"2","Status":"FT","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":31,"PercentX":30,"Percent2":39,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:45:24 | POLL | 5 live, 0 ej startat, 3 FT (poll #36)
+2026-04-03 22:45:54 | POLL | 5 live, 0 ej startat, 3 FT (poll #37)
+2026-04-03 22:46:24 | FT | Match 6 | 0-0 | RÄTT
+2026-04-03 22:46:24 | RÅDATA-FT | {"HomeTeam":"Drogheda","AwayTeam":"Bohemians","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84916,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84916","Score":"0-0","TvImage":"","TvUrl":"","Sign":"X","Status":"FT","MatchStart":"2026-04-03 20:45:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":21,"PercentX":30,"Percent2":49,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:46:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #38)
+2026-04-03 22:46:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #39)
+2026-04-03 22:47:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #40)
+2026-04-03 22:47:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #41)
+2026-04-03 22:48:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #42)
+2026-04-03 22:48:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #43)
+2026-04-03 22:49:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #44)
+2026-04-03 22:49:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #45)
+2026-04-03 22:50:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #46)
+2026-04-03 22:50:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #47)
+2026-04-03 22:51:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #48)
+2026-04-03 22:51:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #49)
+2026-04-03 22:52:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #50)
+2026-04-03 22:52:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #51)
+2026-04-03 22:53:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #52)
+2026-04-03 22:53:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #53)
+2026-04-03 22:54:24 | POLL | 4 live, 0 ej startat, 4 FT (poll #54)
+2026-04-03 22:54:54 | POLL | 4 live, 0 ej startat, 4 FT (poll #55)
+2026-04-03 22:55:24 | FT | Match 2 | 1-0 | RÄTT
+2026-04-03 22:55:24 | RÅDATA-FT | {"HomeTeam":"Rayo Vallecano","AwayTeam":"Elche","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84912,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84912","Score":"1-0","TvImage":"/tv4play.png","TvUrl":"/external/tv4play","Sign":"1","Status":"FT","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":51,"PercentX":28,"Percent2":21,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:55:24 | POLL | 3 live, 0 ej startat, 5 FT (poll #56)
+2026-04-03 22:55:54 | POLL | 3 live, 0 ej startat, 5 FT (poll #57)
+2026-04-03 22:56:24 | FT | Match 8 | 2-1 | FEL
+2026-04-03 22:56:24 | RÅDATA-FT | {"HomeTeam":"Galway","AwayTeam":"Derry City","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84906,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84906","Score":"2-1","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":32,"PercentX":32,"Percent2":36,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:56:24 | POLL | 2 live, 0 ej startat, 6 FT (poll #58)
+2026-04-03 22:56:54 | POLL | 2 live, 0 ej startat, 6 FT (poll #59)
+2026-04-03 22:57:24 | POLL | 2 live, 0 ej startat, 6 FT (poll #60)
+2026-04-03 22:57:54 | POLL | 2 live, 0 ej startat, 6 FT (poll #61)
+2026-04-03 22:58:24 | POLL | 2 live, 0 ej startat, 6 FT (poll #62)
+2026-04-03 22:58:54 | POLL | 2 live, 0 ej startat, 6 FT (poll #63)
+2026-04-03 22:59:24 | FT | Match 1 | 3-2 | RÄTT
+2026-04-03 22:59:24 | RÅDATA-FT | {"HomeTeam":"Coventry","AwayTeam":"Derby","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84914,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84914","Score":"3-2","TvImage":"/viaplay.png","TvUrl":"/external/viaplay","Sign":"1","Status":"FT","MatchStart":"2026-04-03 21:00:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":61,"PercentX":23,"Percent2":16,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 22:59:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #64)
+2026-04-03 22:59:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #65)
+2026-04-03 23:00:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #66)
+2026-04-03 23:00:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #67)
+2026-04-03 23:01:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #68)
+2026-04-03 23:01:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #69)
+2026-04-03 23:02:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #70)
+2026-04-03 23:02:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #71)
+2026-04-03 23:03:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #72)
+2026-04-03 23:03:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #73)
+2026-04-03 23:04:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #74)
+2026-04-03 23:04:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #75)
+2026-04-03 23:05:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #76)
+2026-04-03 23:05:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #77)
+2026-04-03 23:06:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #78)
+2026-04-03 23:06:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #79)
+2026-04-03 23:07:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #80)
+2026-04-03 23:07:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #81)
+2026-04-03 23:08:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #82)
+2026-04-03 23:08:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #83)
+2026-04-03 23:09:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #84)
+2026-04-03 23:09:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #85)
+2026-04-03 23:10:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #86)
+2026-04-03 23:10:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #87)
+2026-04-03 23:11:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #88)
+2026-04-03 23:11:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #89)
+2026-04-03 23:12:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #90)
+2026-04-03 23:12:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #91)
+2026-04-03 23:13:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #92)
+2026-04-03 23:13:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #93)
+2026-04-03 23:14:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #94)
+2026-04-03 23:14:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #95)
+2026-04-03 23:15:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #96)
+2026-04-03 23:15:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #97)
+2026-04-03 23:16:24 | API | Match 5 | fixture=1396487 | skytt=Trincao | ass=H. Morita | typ=Normal Goal
+2026-04-03 23:16:24 | MÅL | Match 5 | 3-1 → 3-2 | minut 82 — Trincao (H. Morita)
+2026-04-03 23:16:24 | RÅDATA-MÅL | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"3-2","TvImage":"","TvUrl":"","Sign":"1","Status":"82","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 23:16:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #98)
+2026-04-03 23:16:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #99)
+2026-04-03 23:17:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #100)
+2026-04-03 23:17:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #101)
+2026-04-03 23:18:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #102)
+2026-04-03 23:18:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #103)
+2026-04-03 23:19:24 | API | Match 5 | fixture=1396487 | skytt=Trincao | ass=H. Morita | typ=Normal Goal
+2026-04-03 23:19:24 | BUD | Kommentar skickad (20% trigger)
+2026-04-03 23:19:24 | MÅL | Match 5 | 3-2 → 3-1 | minut 85 — Trincao (H. Morita)
+2026-04-03 23:19:24 | RÅDATA-MÅL | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"3-1","TvImage":"","TvUrl":"","Sign":"1","Status":"85","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 23:19:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #104)
+2026-04-03 23:19:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #105)
+2026-04-03 23:20:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #106)
+2026-04-03 23:20:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #107)
+2026-04-03 23:21:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #108)
+2026-04-03 23:21:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #109)
+2026-04-03 23:22:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #110)
+2026-04-03 23:22:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #111)
+2026-04-03 23:23:24 | API | Match 5 | fixture=1396487 | skytt=G. Paciencia | ass=null | typ=Normal Goal
+2026-04-03 23:23:24 | MÅL | Match 5 | 3-1 → 3-2 | minut 89 — G. Paciencia
+2026-04-03 23:23:24 | RÅDATA-MÅL | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"3-2","TvImage":"","TvUrl":"","Sign":"1","Status":"89","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 23:23:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #112)
+2026-04-03 23:23:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #113)
+2026-04-03 23:24:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #114)
+2026-04-03 23:24:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #115)
+2026-04-03 23:25:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #116)
+2026-04-03 23:25:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #117)
+2026-04-03 23:26:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #118)
+2026-04-03 23:26:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #119)
+2026-04-03 23:27:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #120)
+2026-04-03 23:27:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #121)
+2026-04-03 23:28:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #122)
+2026-04-03 23:28:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #123)
+2026-04-03 23:29:24 | API | Match 5 | fixture=1396487 | skytt=R. Nel | ass=null | typ=Normal Goal
+2026-04-03 23:29:24 | MÅL | Match 5 | 3-2 → 4-2 | minut 90 — R. Nel
+2026-04-03 23:29:24 | RÅDATA-MÅL | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"4-2","TvImage":"","TvUrl":"","Sign":"1","Status":"90","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":0,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 23:29:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #124)
+2026-04-03 23:29:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #125)
+2026-04-03 23:30:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #126)
+2026-04-03 23:30:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #127)
+2026-04-03 23:31:24 | POLL | 1 live, 0 ej startat, 7 FT (poll #128)
+2026-04-03 23:31:54 | POLL | 1 live, 0 ej startat, 7 FT (poll #129)
+2026-04-03 23:32:24 | FT | Match 5 | 4-2 | FEL
+2026-04-03 23:32:24 | RÅDATA-FT | {"HomeTeam":"Sporting Lissabon","AwayTeam":"Santa Clara","RedCardsHome":0,"RedCardsAway":0,"sport_event_id":84920,"url":"/external/match/topptipset/4053/2026-04-03/statistik?match=84920","Score":"4-2","TvImage":"","TvUrl":"","Sign":"1","Status":"FT","MatchStart":"2026-04-03 21:30:00","Time":0,"IsFinished":1,"IsNextCoupon":false,"IsGoal":false,"Percent1":79,"PercentX":15,"Percent2":6,"IsHeadToHead":false,"IsDirty":"","Prediction":"","Comment":""}
+2026-04-03 23:32:24 | POLL | 0 live, 0 ej startat, 8 FT (poll #130)
+2026-04-03 23:32:24 | INTERVAL | 5 min (väntar)
+2026-04-03 23:37:24 | DONE | Alla matcher FT. Totalt 130 polls, 13 API-anrop.

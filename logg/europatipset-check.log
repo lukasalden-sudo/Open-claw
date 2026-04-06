@@ -49,3 +49,201 @@
 [2026-03-28T18:59:13.147Z] ═════════════════════════════════════════
 [2026-03-28T18:59:13.147Z] ✅ COMPLETE: 0 uppdateringar
 [2026-03-28T18:59:13.148Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.633Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.633Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.646Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-29T06:00:01.646Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-29T06:00:01.646Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.646Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.647Z] Kollar Europatipset...
+[2026-03-29T06:00:01.647Z] Kollar Europatipset...
+[2026-03-29T06:00:01.772Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-29T06:00:01.772Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-29T06:00:01.773Z] Kollar Topptipset...
+[2026-03-29T06:00:01.773Z] Kollar Topptipset...
+[2026-03-29T06:00:01.802Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-29T06:00:01.802Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-29T06:00:01.803Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-29T06:00:01.803Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-29T06:00:01.803Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.803Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.803Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-29T06:00:01.803Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-29T06:00:01.803Z] ═════════════════════════════════════════
+[2026-03-29T06:00:01.803Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.728Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.728Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.801Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-30T06:00:00.801Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-30T06:00:00.802Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.802Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.802Z] Kollar Europatipset...
+[2026-03-30T06:00:00.802Z] Kollar Europatipset...
+[2026-03-30T06:00:00.906Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-30T06:00:00.906Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-30T06:00:00.907Z] Kollar Topptipset...
+[2026-03-30T06:00:00.907Z] Kollar Topptipset...
+[2026-03-30T06:00:00.980Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-30T06:00:00.980Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-30T06:00:00.981Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-30T06:00:00.981Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-30T06:00:00.981Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.981Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.981Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-30T06:00:00.981Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-30T06:00:00.981Z] ═════════════════════════════════════════
+[2026-03-30T06:00:00.981Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.089Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.089Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.560Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-31T06:00:01.560Z] Schema-check (Europatipset + Topptipset) — START
+[2026-03-31T06:00:01.598Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.598Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.603Z] Kollar Europatipset...
+[2026-03-31T06:00:01.603Z] Kollar Europatipset...
+[2026-03-31T06:00:01.841Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-31T06:00:01.841Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-03-31T06:00:01.843Z] Kollar Topptipset...
+[2026-03-31T06:00:01.843Z] Kollar Topptipset...
+[2026-03-31T06:00:01.881Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-31T06:00:01.881Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-03-31T06:00:01.881Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-31T06:00:01.881Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-03-31T06:00:01.881Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.881Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.881Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-31T06:00:01.881Z] ✅ COMPLETE: 0 uppdateringar
+[2026-03-31T06:00:01.882Z] ═════════════════════════════════════════
+[2026-03-31T06:00:01.882Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.742Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.742Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.804Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-01T06:00:00.804Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-01T06:00:00.804Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.804Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.804Z] Kollar Europatipset...
+[2026-04-01T06:00:00.804Z] Kollar Europatipset...
+[2026-04-01T06:00:00.903Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-01T06:00:00.903Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-01T06:00:00.903Z] Kollar Topptipset...
+[2026-04-01T06:00:00.903Z] Kollar Topptipset...
+[2026-04-01T06:00:00.934Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-01T06:00:00.934Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-01T06:00:00.935Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-01T06:00:00.935Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-01T06:00:00.935Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.935Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.935Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-01T06:00:00.935Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-01T06:00:00.935Z] ═════════════════════════════════════════
+[2026-04-01T06:00:00.935Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.442Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.442Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.448Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-02T06:00:02.448Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-02T06:00:02.448Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.448Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.448Z] Kollar Europatipset...
+[2026-04-02T06:00:02.448Z] Kollar Europatipset...
+[2026-04-02T06:00:02.532Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-02T06:00:02.532Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-02T06:00:02.532Z] Kollar Topptipset...
+[2026-04-02T06:00:02.532Z] Kollar Topptipset...
+[2026-04-02T06:00:02.557Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-02T06:00:02.557Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-02T06:00:02.558Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-02T06:00:02.558Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-02T06:00:02.558Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.558Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.558Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-02T06:00:02.558Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-02T06:00:02.558Z] ═════════════════════════════════════════
+[2026-04-02T06:00:02.558Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.592Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.592Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.655Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-03T06:00:00.655Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-03T06:00:00.655Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.655Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.655Z] Kollar Europatipset...
+[2026-04-03T06:00:00.655Z] Kollar Europatipset...
+[2026-04-03T06:00:00.780Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-03T06:00:00.780Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-03T06:00:00.780Z] Kollar Topptipset...
+[2026-04-03T06:00:00.780Z] Kollar Topptipset...
+[2026-04-03T06:00:00.810Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-03T06:00:00.810Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-03T06:00:00.811Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-03T06:00:00.811Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-03T06:00:00.811Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.811Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.811Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-03T06:00:00.811Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-03T06:00:00.811Z] ═════════════════════════════════════════
+[2026-04-03T06:00:00.811Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.722Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.722Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.800Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-04T06:00:00.800Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-04T06:00:00.800Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.800Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.800Z] Kollar Europatipset...
+[2026-04-04T06:00:00.800Z] Kollar Europatipset...
+[2026-04-04T06:00:00.896Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-04T06:00:00.896Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-04T06:00:00.897Z] Kollar Topptipset...
+[2026-04-04T06:00:00.897Z] Kollar Topptipset...
+[2026-04-04T06:00:00.926Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-04T06:00:00.926Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-04T06:00:00.927Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-04T06:00:00.927Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-04T06:00:00.927Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.927Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.927Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-04T06:00:00.927Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-04T06:00:00.927Z] ═════════════════════════════════════════
+[2026-04-04T06:00:00.927Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.670Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.670Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.675Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-05T06:00:02.675Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-05T06:00:02.675Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.675Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.675Z] Kollar Europatipset...
+[2026-04-05T06:00:02.675Z] Kollar Europatipset...
+[2026-04-05T06:00:02.738Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-05T06:00:02.738Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-05T06:00:02.738Z] Kollar Topptipset...
+[2026-04-05T06:00:02.738Z] Kollar Topptipset...
+[2026-04-05T06:00:02.763Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-05T06:00:02.763Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-05T06:00:02.763Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-05T06:00:02.763Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-05T06:00:02.764Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.764Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.764Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-05T06:00:02.764Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-05T06:00:02.764Z] ═════════════════════════════════════════
+[2026-04-05T06:00:02.764Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.597Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.597Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.687Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-06T06:00:00.687Z] Schema-check (Europatipset + Topptipset) — START
+[2026-04-06T06:00:00.688Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.688Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.688Z] Kollar Europatipset...
+[2026-04-06T06:00:00.688Z] Kollar Europatipset...
+[2026-04-06T06:00:00.762Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-06T06:00:00.762Z] ERROR: Europatipset — unable to get local issuer certificate
+[2026-04-06T06:00:00.763Z] Kollar Topptipset...
+[2026-04-06T06:00:00.763Z] Kollar Topptipset...
+[2026-04-06T06:00:00.793Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-06T06:00:00.793Z] ERROR: Topptipset — unable to get local issuer certificate
+[2026-04-06T06:00:00.793Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-06T06:00:00.793Z] INFO: Inga uppdateringar — ingen Telegram-notis
+[2026-04-06T06:00:00.793Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.793Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.793Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-06T06:00:00.793Z] ✅ COMPLETE: 0 uppdateringar
+[2026-04-06T06:00:00.793Z] ═════════════════════════════════════════
+[2026-04-06T06:00:00.793Z] ═════════════════════════════════════════

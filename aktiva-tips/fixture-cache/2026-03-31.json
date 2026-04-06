@@ -1,0 +1,1733 @@
+{
+  "fetched": "2026-03-31T06:10:02.558Z",
+  "fixtures": [
+    {
+      "id": 1511935,
+      "home": "Orsomarso",
+      "away": "Internacional Palmira",
+      "date": "2026-03-31T00:00:00+00:00",
+      "league": "Primera B",
+      "country": "Colombia"
+    },
+    {
+      "id": 1522365,
+      "home": "Ferroviaria W",
+      "away": "Cruzeiro W",
+      "date": "2026-03-31T00:00:00+00:00",
+      "league": "Brasileiro Women",
+      "country": "Brazil"
+    },
+    {
+      "id": 1531941,
+      "home": "Central Espanol",
+      "away": "Deportivo Maldonado",
+      "date": "2026-03-31T00:00:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1537275,
+      "home": "Amazonas",
+      "away": "Águia de Marabá",
+      "date": "2026-03-31T00:00:00+00:00",
+      "league": "Copa Norte",
+      "country": "Brazil"
+    },
+    {
+      "id": 1503683,
+      "home": "Union Santa Fe",
+      "away": "Agropecuario",
+      "date": "2026-03-31T00:15:00+00:00",
+      "league": "Copa Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1522363,
+      "home": "Palmeiras W",
+      "away": "Flamengo W",
+      "date": "2026-03-31T00:30:00+00:00",
+      "league": "Brasileiro Women",
+      "country": "Brazil"
+    },
+    {
+      "id": 1533565,
+      "home": "Arnett Gardens",
+      "away": "Mount Pleasant Academy",
+      "date": "2026-03-31T00:30:00+00:00",
+      "league": "Premier League",
+      "country": "Jamaica"
+    },
+    {
+      "id": 1534247,
+      "home": "Unistars",
+      "away": "River Plate",
+      "date": "2026-03-31T00:30:00+00:00",
+      "league": "Division di Honor",
+      "country": "Aruba"
+    },
+    {
+      "id": 1476929,
+      "home": "Inter San Carlos",
+      "away": "Municipal Grecia",
+      "date": "2026-03-31T01:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1506066,
+      "home": "Millonarios",
+      "away": "Fortaleza FC",
+      "date": "2026-03-31T01:20:00+00:00",
+      "league": "Primera A",
+      "country": "Colombia"
+    },
+    {
+      "id": 1510109,
+      "home": "CD Arabe Unido",
+      "away": "Independiente de La Chorrera",
+      "date": "2026-03-31T01:30:00+00:00",
+      "league": "Liga Panameña de Fútbol",
+      "country": "Panama"
+    },
+    {
+      "id": 1476924,
+      "home": "Aserri FC",
+      "away": "AD Carmelita",
+      "date": "2026-03-31T02:00:00+00:00",
+      "league": "Liga de Ascenso",
+      "country": "Costa-Rica"
+    },
+    {
+      "id": 1457049,
+      "home": "FC Santiago",
+      "away": "Ciervos",
+      "date": "2026-03-31T02:05:00+00:00",
+      "league": "Liga Premier Serie A",
+      "country": "Mexico"
+    },
+    {
+      "id": 1537257,
+      "home": "China",
+      "away": "Cameroon",
+      "date": "2026-03-31T06:00:00+00:00",
+      "league": "FIFA Series",
+      "country": "World"
+    },
+    {
+      "id": 1536917,
+      "home": "Korea DPR U23",
+      "away": "Thailand U23",
+      "date": "2026-03-31T07:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1521901,
+      "home": "South Melbourne",
+      "away": "Dandenong City",
+      "date": "2026-03-31T08:30:00+00:00",
+      "league": "Victoria NPL",
+      "country": "Australia"
+    },
+    {
+      "id": 1321319,
+      "home": "Pakistan",
+      "away": "Myanmar",
+      "date": "2026-03-31T09:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1537181,
+      "home": "Equatorial Guinea",
+      "away": "Madagascar",
+      "date": "2026-03-31T09:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537256,
+      "home": "Australia",
+      "away": "Curaçao",
+      "date": "2026-03-31T09:10:00+00:00",
+      "league": "FIFA Series",
+      "country": "World"
+    },
+    {
+      "id": 1491148,
+      "home": "France U19",
+      "away": "Croatia U19",
+      "date": "2026-03-31T10:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491172,
+      "home": "Switzerland U19",
+      "away": "Norway U19",
+      "date": "2026-03-31T10:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1320899,
+      "home": "Maldives",
+      "away": "Timor-Leste",
+      "date": "2026-03-31T10:30:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1321358,
+      "home": "Chinese Taipei",
+      "away": "Sri Lanka",
+      "date": "2026-03-31T10:30:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1481757,
+      "home": "Switzerland U20",
+      "away": "Romania U20",
+      "date": "2026-03-31T10:30:00+00:00",
+      "league": "U20 Elite League",
+      "country": "World"
+    },
+    {
+      "id": 1527470,
+      "home": "Gokulam",
+      "away": "Aizawl",
+      "date": "2026-03-31T10:30:00+00:00",
+      "league": "I-League",
+      "country": "India"
+    },
+    {
+      "id": 1350149,
+      "home": "Latvia U21",
+      "away": "Northern Ireland U21",
+      "date": "2026-03-31T11:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1536918,
+      "home": "China PR U23",
+      "away": "Vietnam U23",
+      "date": "2026-03-31T11:35:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537185,
+      "home": "China PR U20",
+      "away": "Australia U20",
+      "date": "2026-03-31T11:35:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1321356,
+      "home": "Singapore",
+      "away": "Bangladesh",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1321361,
+      "home": "Vietnam",
+      "away": "Malaysia",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1321362,
+      "home": "Nepal",
+      "away": "Laos",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350147,
+      "home": "Montenegro U21",
+      "away": "Poland U21",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1433991,
+      "home": "Wigan Athletic U21",
+      "away": "Hull City U21",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1434145,
+      "home": "Bristol City U21",
+      "away": "Huddersfield Town U21",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1434146,
+      "home": "Charlton Athletic U21",
+      "away": "Peterborough United U21",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1437603,
+      "home": "Burnley U18",
+      "away": "Nottingham Forest U18",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "U18 Premier League - North",
+      "country": "England"
+    },
+    {
+      "id": 1491147,
+      "home": "Latvia U19",
+      "away": "Belgium U19",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491151,
+      "home": "Denmark U19",
+      "away": "Czech Republic U19",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502259,
+      "home": "Estonia U17",
+      "away": "England U17",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502260,
+      "home": "Faroe Islands U17",
+      "away": "Israel U17",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502264,
+      "home": "Netherlands U17",
+      "away": "Belarus U17",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1514470,
+      "home": "Qatar",
+      "away": "Argentina",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1529677,
+      "home": "Araks Ararat",
+      "away": "BKMA II",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "First League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1529678,
+      "home": "Ararat II",
+      "away": "Lernayin Artsakh",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "First League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1529679,
+      "home": "Hayq",
+      "away": "Noah II",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "First League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1529680,
+      "home": "Sardarapat",
+      "away": "Pyunik II",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "First League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1536920,
+      "home": "Palestine",
+      "away": "Mauritania",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537184,
+      "home": "Morocco U18",
+      "away": "Iceland U19",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537208,
+      "home": "Al Shorta",
+      "away": "Al Quwa Al Jawiya",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1537210,
+      "home": "Newroz",
+      "away": "Naft Maysan",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1537211,
+      "home": "Erbil",
+      "away": "Al Zawra'a",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1537255,
+      "home": "Kazakhstan",
+      "away": "Comoros",
+      "date": "2026-03-31T12:00:00+00:00",
+      "league": "FIFA Series",
+      "country": "World"
+    },
+    {
+      "id": 1321354,
+      "home": "Bhutan",
+      "away": "Brunei",
+      "date": "2026-03-31T12:30:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1321357,
+      "home": "Thailand",
+      "away": "Turkmenistan",
+      "date": "2026-03-31T12:30:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1434144,
+      "home": "Millwall U21",
+      "away": "Sheffield Wednesday U21",
+      "date": "2026-03-31T12:30:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1350145,
+      "home": "Armenia U21",
+      "away": "North Macedonia U21",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1389987,
+      "home": "Hapoel Nazareth Illit",
+      "away": "Bnei Yehuda",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Liga Leumit",
+      "country": "Israel"
+    },
+    {
+      "id": 1491166,
+      "home": "Turkey U19",
+      "away": "Italy U19",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491178,
+      "home": "Hungary U19",
+      "away": "Slovakia U19",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502258,
+      "home": "Denmark U17",
+      "away": "Austria U17",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502262,
+      "home": "Kazakhstan U17",
+      "away": "Czech Republic U17",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502263,
+      "home": "Montenegro U17",
+      "away": "Sweden U17",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502266,
+      "home": "Norway U17",
+      "away": "Greece U17",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1507869,
+      "home": "Amagaju",
+      "away": "Al Hilal Omdurman",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "National Soccer League",
+      "country": "Rwanda"
+    },
+    {
+      "id": 1527862,
+      "home": "Costa Rica",
+      "away": "Iran",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1529681,
+      "home": "Ararat-Armenia II",
+      "away": "Shirak II",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "First League",
+      "country": "Armenia"
+    },
+    {
+      "id": 1537182,
+      "home": "Portugal U18",
+      "away": "USA U18",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537366,
+      "home": "Ethiopia",
+      "away": "Sao Tome and Principe",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Africa Cup of Nations - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1537367,
+      "home": "Burundi",
+      "away": "Chad",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Africa Cup of Nations - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1538303,
+      "home": "Botswana",
+      "away": "Malawi",
+      "date": "2026-03-31T13:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1519793,
+      "home": "Afif",
+      "away": "Al Taraji",
+      "date": "2026-03-31T13:05:00+00:00",
+      "league": "Division 2",
+      "country": "Saudi-Arabia"
+    },
+    {
+      "id": 1321355,
+      "home": "India",
+      "away": "Hong Kong",
+      "date": "2026-03-31T13:30:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1537183,
+      "home": "India U23",
+      "away": "Tajikistan U23",
+      "date": "2026-03-31T13:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537642,
+      "home": "UAE U23",
+      "away": "Oman U23",
+      "date": "2026-03-31T13:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1525689,
+      "home": "Al-Nahda",
+      "away": "Sur",
+      "date": "2026-03-31T13:50:00+00:00",
+      "league": "FA Cup",
+      "country": "Oman"
+    },
+    {
+      "id": 1320898,
+      "home": "Tajikistan",
+      "away": "Philippines",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1321353,
+      "home": "Lebanon",
+      "away": "Yemen",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350140,
+      "home": "Slovenia U21",
+      "away": "Norway U21",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350148,
+      "home": "Georgia U21",
+      "away": "Malta U21",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491169,
+      "home": "Northern Ireland U19",
+      "away": "Kazakhstan U19",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491184,
+      "home": "Romania U19",
+      "away": "Ukraine U19",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1498000,
+      "home": "Torreense U23",
+      "away": "Famalicão U23",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Liga Revelação U23",
+      "country": "Portugal"
+    },
+    {
+      "id": 1502257,
+      "home": "Cyprus U17",
+      "away": "Belgium U17",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502267,
+      "home": "Poland U17",
+      "away": "Croatia U17",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502270,
+      "home": "Slovakia U17",
+      "away": "Republic of Ireland U17",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502271,
+      "home": "Switzerland U17",
+      "away": "Serbia U17",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1531936,
+      "home": "Progreso",
+      "away": "Liverpool Montevideo",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1533192,
+      "home": "Mangasport",
+      "away": "Cercle Mbéri",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1533196,
+      "home": "Dikaki",
+      "away": "Lozo",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1533221,
+      "home": "US Oyem",
+      "away": "Ogooue FC",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1535771,
+      "home": "Koléa",
+      "away": "Béchar Djedid",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Ligue 2",
+      "country": "Algeria"
+    },
+    {
+      "id": 1535772,
+      "home": "NC Magra",
+      "away": "CA Batna",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Ligue 2",
+      "country": "Algeria"
+    },
+    {
+      "id": 1537365,
+      "home": "Eswatini",
+      "away": "Eritrea",
+      "date": "2026-03-31T14:00:00+00:00",
+      "league": "Africa Cup of Nations - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350142,
+      "home": "Hungary U21",
+      "away": "Ukraine U21",
+      "date": "2026-03-31T14:30:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502261,
+      "home": "France U17",
+      "away": "Germany U17",
+      "date": "2026-03-31T14:30:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502265,
+      "home": "North Macedonia U17",
+      "away": "Slovenia U17",
+      "date": "2026-03-31T14:30:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1537212,
+      "home": "Al-Qasim",
+      "away": "Diyala",
+      "date": "2026-03-31T14:30:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1538304,
+      "home": "Chile U20",
+      "away": "Peru U20",
+      "date": "2026-03-31T14:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1452902,
+      "home": "Poland U20",
+      "away": "Germany U20",
+      "date": "2026-03-31T14:45:00+00:00",
+      "league": "U20 Elite League",
+      "country": "World"
+    },
+    {
+      "id": 1536921,
+      "home": "Croatia U18",
+      "away": "England U18",
+      "date": "2026-03-31T14:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1350132,
+      "home": "Finland U21",
+      "away": "Cyprus U21",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350133,
+      "home": "Czech Republic U21",
+      "away": "Gibraltar U21",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350138,
+      "home": "Kazakhstan U21",
+      "away": "Republic of Ireland U21",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350139,
+      "home": "Israel U21",
+      "away": "Bosnia-Herzegovina U21",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1442827,
+      "home": "Hartley Wintney",
+      "away": "Binfield",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Non League Div One - Isthmian South Central",
+      "country": "England"
+    },
+    {
+      "id": 1445225,
+      "home": "Metalac GM",
+      "away": "Takovo",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Srpska Liga - West",
+      "country": "Serbia"
+    },
+    {
+      "id": 1491156,
+      "home": "Portugal U19",
+      "away": "England U19",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491173,
+      "home": "Serbia U19",
+      "away": "Poland U19",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1528275,
+      "home": "Liberia",
+      "away": "Libya",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1532511,
+      "home": "Altyn Asyr",
+      "away": "Ahal",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Ýokary Liga",
+      "country": "Turkmenistan"
+    },
+    {
+      "id": 1533194,
+      "home": "Vautour Club",
+      "away": "Bouenguidi",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Championnat D1",
+      "country": "Gabon"
+    },
+    {
+      "id": 1537364,
+      "home": "Mauritius",
+      "away": "Somalia",
+      "date": "2026-03-31T15:00:00+00:00",
+      "league": "Africa Cup of Nations - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350141,
+      "home": "Croatia U21",
+      "away": "Turkey U21",
+      "date": "2026-03-31T15:30:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1316570,
+      "home": "Latvia",
+      "away": "Gibraltar",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA Nations League",
+      "country": "World"
+    },
+    {
+      "id": 1316572,
+      "home": "Luxembourg",
+      "away": "Malta",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA Nations League",
+      "country": "World"
+    },
+    {
+      "id": 1350131,
+      "home": "Romania U21",
+      "away": "San Marino U21",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350135,
+      "home": "Bulgaria U21",
+      "away": "Azerbaijan U21",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350143,
+      "home": "Denmark U21",
+      "away": "Wales U21",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350144,
+      "home": "Austria U21",
+      "away": "Belarus U21",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350150,
+      "home": "Greece U21",
+      "away": "Germany U21",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491159,
+      "home": "Slovenia U19",
+      "away": "Finland U19",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491162,
+      "home": "Austria U19",
+      "away": "Germany U19",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491165,
+      "home": "Sweden U19",
+      "away": "Greece U19",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1491179,
+      "home": "Netherlands U19",
+      "away": "Spain U19",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U19 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502268,
+      "home": "Portugal U17",
+      "away": "Iceland U17",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1502269,
+      "home": "Romania U17",
+      "away": "Italy U17",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "UEFA U17 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1503006,
+      "home": "Norway",
+      "away": "Switzerland",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1514468,
+      "home": "Serbia",
+      "away": "Saudi Arabia",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1514469,
+      "home": "Montenegro",
+      "away": "Slovenia",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1527864,
+      "home": "San Marino",
+      "away": "Andorra",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1536919,
+      "home": "Niger",
+      "away": "Togo",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1538305,
+      "home": "Egypt U20",
+      "away": "Algeria U20",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1538306,
+      "home": "Zimbabwe",
+      "away": "Zambia U23",
+      "date": "2026-03-31T16:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1525690,
+      "home": "Al Seeb",
+      "away": "Sohar",
+      "date": "2026-03-31T16:10:00+00:00",
+      "league": "FA Cup",
+      "country": "Oman"
+    },
+    {
+      "id": 1321359,
+      "home": "Syria",
+      "away": "Afghanistan",
+      "date": "2026-03-31T16:15:00+00:00",
+      "league": "Asian Cup - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350146,
+      "home": "Sweden U21",
+      "away": "Italy U21",
+      "date": "2026-03-31T16:30:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1461585,
+      "home": "Herbania",
+      "away": "Las Palmas III",
+      "date": "2026-03-31T16:30:00+00:00",
+      "league": "Tercera División RFEF - Group 12",
+      "country": "Spain"
+    },
+    {
+      "id": 1512764,
+      "home": "Haiti",
+      "away": "Iceland",
+      "date": "2026-03-31T16:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537209,
+      "home": "Gharraf",
+      "away": "Al Najaf",
+      "date": "2026-03-31T16:30:00+00:00",
+      "league": "Iraqi League",
+      "country": "Iraq"
+    },
+    {
+      "id": 1350130,
+      "home": "Spain U21",
+      "away": "Kosovo U21",
+      "date": "2026-03-31T17:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1392124,
+      "home": "Mirandes",
+      "away": "Albacete",
+      "date": "2026-03-31T17:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1491908,
+      "home": "Aldosivi",
+      "away": "Argentinos JRS",
+      "date": "2026-03-31T17:00:00+00:00",
+      "league": "Liga Profesional Argentina",
+      "country": "Argentina"
+    },
+    {
+      "id": 1514072,
+      "home": "Hungary",
+      "away": "Greece",
+      "date": "2026-03-31T17:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1536922,
+      "home": "Russia",
+      "away": "Mali",
+      "date": "2026-03-31T17:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1406817,
+      "home": "Eintracht Mahlsdorf",
+      "away": "Siedenbollentin",
+      "date": "2026-03-31T17:30:00+00:00",
+      "league": "Oberliga - Nordost-Nord",
+      "country": "Germany"
+    },
+    {
+      "id": 1527863,
+      "home": "Jordan",
+      "away": "Nigeria",
+      "date": "2026-03-31T17:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1528276,
+      "home": "South Africa",
+      "away": "Panama",
+      "date": "2026-03-31T17:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1350136,
+      "home": "Switzerland U21",
+      "away": "Estonia U21",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1350137,
+      "home": "England U21",
+      "away": "Moldova U21",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1392121,
+      "home": "Deportivo La Coruna",
+      "away": "Cordoba",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1434143,
+      "home": "Brentford U21",
+      "away": "Fleetwood Town U21",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1434148,
+      "home": "Colchester United U21",
+      "away": "Sheffield United U21",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Professional Development League",
+      "country": "England"
+    },
+    {
+      "id": 1512274,
+      "home": "Belgrano Córdoba Res.",
+      "away": "Lanús Res.",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Reserve League",
+      "country": "Argentina"
+    },
+    {
+      "id": 1512276,
+      "home": "Colón Res.",
+      "away": "Atl. Rafaela 2",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Reserve League",
+      "country": "Argentina"
+    },
+    {
+      "id": 1512277,
+      "home": "Deportivo Riestra Res.",
+      "away": "Newell's Old Boys Res.",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Reserve League",
+      "country": "Argentina"
+    },
+    {
+      "id": 1512279,
+      "home": "Independiente Riva. Res.",
+      "away": "Defensa y Justicia Res.",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Reserve League",
+      "country": "Argentina"
+    },
+    {
+      "id": 1512281,
+      "home": "Platense Res.",
+      "away": "Independiente Res.",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Reserve League",
+      "country": "Argentina"
+    },
+    {
+      "id": 1522230,
+      "home": "Morocco",
+      "away": "Paraguay",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1528274,
+      "home": "Guinea",
+      "away": "Benin",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1528277,
+      "home": "Peru",
+      "away": "Honduras",
+      "date": "2026-03-31T18:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1350134,
+      "home": "Portugal U21",
+      "away": "Scotland U21",
+      "date": "2026-03-31T18:30:00+00:00",
+      "league": "UEFA U21 Championship - Qualification",
+      "country": "World"
+    },
+    {
+      "id": 1528278,
+      "home": "Scotland",
+      "away": "Ivory Coast",
+      "date": "2026-03-31T18:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1528280,
+      "home": "Algeria",
+      "away": "Uruguay",
+      "date": "2026-03-31T18:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1395671,
+      "home": "Denbigh Town",
+      "away": "Holyhead Hotspur",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "FAW Championship",
+      "country": "Wales"
+    },
+    {
+      "id": 1399792,
+      "home": "Woking",
+      "away": "Altrincham",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League",
+      "country": "England"
+    },
+    {
+      "id": 1399826,
+      "home": "Southend",
+      "away": "Yeovil Town",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League",
+      "country": "England"
+    },
+    {
+      "id": 1399829,
+      "home": "Wealdstone",
+      "away": "Hartlepool",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League",
+      "country": "England"
+    },
+    {
+      "id": 1401799,
+      "home": "Maidenhead",
+      "away": "Bath City",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - South",
+      "country": "England"
+    },
+    {
+      "id": 1401838,
+      "home": "Weston-super-Mare",
+      "away": "Hemel Hempstead Town",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - South",
+      "country": "England"
+    },
+    {
+      "id": 1401939,
+      "home": "Enfield Town",
+      "away": "Chesham United",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - South",
+      "country": "England"
+    },
+    {
+      "id": 1402169,
+      "home": "Hereford",
+      "away": "Macclesfield",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - North",
+      "country": "England"
+    },
+    {
+      "id": 1402379,
+      "home": "Alfreton Town",
+      "away": "Chorley",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - North",
+      "country": "England"
+    },
+    {
+      "id": 1402391,
+      "home": "AFC Fylde",
+      "away": "Marine",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - North",
+      "country": "England"
+    },
+    {
+      "id": 1402413,
+      "home": "Spennymoor Town",
+      "away": "Kidderminster Harriers",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "National League - North",
+      "country": "England"
+    },
+    {
+      "id": 1428473,
+      "home": "Tiverton Town",
+      "away": "Evesham United",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Non League Premier - Southern South",
+      "country": "England"
+    },
+    {
+      "id": 1428482,
+      "home": "Hanwell Town",
+      "away": "Sholing",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Non League Premier - Southern South",
+      "country": "England"
+    },
+    {
+      "id": 1502473,
+      "home": "England",
+      "away": "Japan",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1503007,
+      "home": "Netherlands",
+      "away": "Ecuador",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1511732,
+      "home": "Austria",
+      "away": "South Korea",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537578,
+      "home": "Bosnia & Herzegovina",
+      "away": "Italy",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "World Cup - Qualification Europe",
+      "country": "World"
+    },
+    {
+      "id": 1537579,
+      "home": "Czech Republic",
+      "away": "Denmark",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "World Cup - Qualification Europe",
+      "country": "World"
+    },
+    {
+      "id": 1537580,
+      "home": "Kosovo",
+      "away": "Türkiye",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "World Cup - Qualification Europe",
+      "country": "World"
+    },
+    {
+      "id": 1537581,
+      "home": "Sweden",
+      "away": "Poland",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "World Cup - Qualification Europe",
+      "country": "World"
+    },
+    {
+      "id": 1537646,
+      "home": "Ukraine",
+      "away": "Albania",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1538307,
+      "home": "Rep. Of Ireland",
+      "away": "FYR Macedonia",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1538308,
+      "home": "Slovakia",
+      "away": "Romania",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1538309,
+      "home": "Wales",
+      "away": "Northern Ireland",
+      "date": "2026-03-31T18:45:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1511778,
+      "home": "Spain",
+      "away": "Egypt",
+      "date": "2026-03-31T19:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1528279,
+      "home": "Senegal",
+      "away": "Gambia",
+      "date": "2026-03-31T19:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537179,
+      "home": "Burkina Faso",
+      "away": "Guinea-Bissau",
+      "date": "2026-03-31T19:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1537180,
+      "home": "Brazil U20",
+      "away": "Paraguay U20",
+      "date": "2026-03-31T19:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1392122,
+      "home": "Valladolid",
+      "away": "Cadiz",
+      "date": "2026-03-31T19:30:00+00:00",
+      "league": "Segunda División",
+      "country": "Spain"
+    },
+    {
+      "id": 1511929,
+      "home": "Real Santander",
+      "away": "Envigado",
+      "date": "2026-03-31T20:00:00+00:00",
+      "league": "Primera B",
+      "country": "Colombia"
+    },
+    {
+      "id": 1511930,
+      "home": "Tigres FC",
+      "away": "Barranquilla",
+      "date": "2026-03-31T20:00:00+00:00",
+      "league": "Primera B",
+      "country": "Colombia"
+    },
+    {
+      "id": 1524382,
+      "home": "Independiente Medellín W",
+      "away": "Deportivo Pasto W",
+      "date": "2026-03-31T20:00:00+00:00",
+      "league": "Liga Femenina",
+      "country": "Colombia"
+    },
+    {
+      "id": 1534700,
+      "home": "Universidad O&M",
+      "away": "Salcedo",
+      "date": "2026-03-31T20:00:00+00:00",
+      "league": "Liga Mayor",
+      "country": "Dominican-Republic"
+    },
+    {
+      "id": 1535582,
+      "home": "A. Italiano",
+      "away": "Universidad de Chile",
+      "date": "2026-03-31T21:00:00+00:00",
+      "league": "Copa De La Liga",
+      "country": "Chile"
+    },
+    {
+      "id": 1537582,
+      "home": "Congo DR",
+      "away": "Jamaica",
+      "date": "2026-03-31T21:00:00+00:00",
+      "league": "World Cup - Qualification Intercontinental Play-offs",
+      "country": "World"
+    },
+    {
+      "id": 1505037,
+      "home": "2 de Mayo",
+      "away": "Nacional Asuncion",
+      "date": "2026-03-31T21:30:00+00:00",
+      "league": "Division Profesional - Apertura",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1520615,
+      "home": "Juventude",
+      "away": "Novorizontino",
+      "date": "2026-03-31T21:30:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1520614,
+      "home": "Fortaleza EC",
+      "away": "Cuiaba",
+      "date": "2026-03-31T22:00:00+00:00",
+      "league": "Serie B",
+      "country": "Brazil"
+    },
+    {
+      "id": 1531938,
+      "home": "Defensor Sporting",
+      "away": "Albion FC",
+      "date": "2026-03-31T22:00:00+00:00",
+      "league": "Primera División - Apertura",
+      "country": "Uruguay"
+    },
+    {
+      "id": 1511931,
+      "home": "Depor FC",
+      "away": "Popayan",
+      "date": "2026-03-31T22:45:00+00:00",
+      "league": "Primera B",
+      "country": "Colombia"
+    },
+    {
+      "id": 1493387,
+      "home": "León W",
+      "away": "Toluca W",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "Liga MX Femenil",
+      "country": "Mexico"
+    },
+    {
+      "id": 1503004,
+      "home": "USA",
+      "away": "Portugal",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1536065,
+      "home": "Asheville City",
+      "away": "One Knoxville",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "US Open Cup",
+      "country": "USA"
+    },
+    {
+      "id": 1536066,
+      "home": "Naples",
+      "away": "America CFL Spurs",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "US Open Cup",
+      "country": "USA"
+    },
+    {
+      "id": 1536067,
+      "home": "Indy Eleven",
+      "away": "Union Omaha",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "US Open Cup",
+      "country": "USA"
+    },
+    {
+      "id": 1537274,
+      "home": "Guaporé",
+      "away": "Paysandu",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "Copa Norte",
+      "country": "Brazil"
+    },
+    {
+      "id": 1537387,
+      "home": "Pittsburgh Riverhounds",
+      "away": "Virginia Dream",
+      "date": "2026-03-31T23:00:00+00:00",
+      "league": "US Open Cup",
+      "country": "USA"
+    },
+    {
+      "id": 1536923,
+      "home": "Argentina",
+      "away": "Zambia",
+      "date": "2026-03-31T23:15:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1505040,
+      "home": "Club Sp. San Lorenzo",
+      "away": "Sportivo Ameliano",
+      "date": "2026-03-31T23:30:00+00:00",
+      "league": "Division Profesional - Apertura",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1505041,
+      "home": "Sportivo Luqueno",
+      "away": "Cerro Porteno",
+      "date": "2026-03-31T23:30:00+00:00",
+      "league": "Division Profesional - Apertura",
+      "country": "Paraguay"
+    },
+    {
+      "id": 1512765,
+      "home": "Canada",
+      "away": "Tunisia",
+      "date": "2026-03-31T23:30:00+00:00",
+      "league": "Friendlies",
+      "country": "World"
+    },
+    {
+      "id": 1535583,
+      "home": "Everton de Vina",
+      "away": "Deportes Limache",
+      "date": "2026-03-31T23:30:00+00:00",
+      "league": "Copa De La Liga",
+      "country": "Chile"
+    },
+    {
+      "id": 1536068,
+      "home": "Charlotte Independence",
+      "away": "Charleston Battery",
+      "date": "2026-03-31T23:30:00+00:00",
+      "league": "US Open Cup",
+      "country": "USA"
+    }
+  ]
+}

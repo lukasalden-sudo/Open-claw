@@ -5,377 +5,528 @@ const CONFIG = {
  apiKey: '25d52dda5e9395a151ec0f2b1e363710',
  budToken: '8796101759:AAHjSVhuBlnNC0XAyefFKrD8HmUvV_eZEOQ',
  lukasId: 1925082628,
- pollInterval: 5 * 60 * 1000, // 5 minuter — optimerad för kostnadseffektivitet
- schemaFile: '/Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json',
- radFile: '/Users/lukas/Sportbot/aktiva-tips/aktuell-rad.json',
+ pollInterval: 5 * 60 * 1000, // 5 minuter
+ radFiles: {
+  stryktipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-stryktipset.json',
+  europatipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-europatipset.json',
+  topptipset: '/Users/lukas/Sportbot/aktiva-tips/aktuell-topptipset.json',
+ },
  messageFile: '/Users/lukas/Sportbot/aktiva-tips/live-message-id.json',
- apiStatusFile: '/Users/lukas/Sportbot/config/api-status.json',
  citatBankFile: '/Users/lukas/Sportbot/buds-hjarna/citat-bank.json'
 };
 
-let activeMatches = {};
+// State
+let matchState = {}; // fixtureId → { goals, status }
+let kickoffSent = {}; // radFile → true (så vi bara skickar en gång per rad)
 let apiCallsToday = 0;
-let usedQuotes = {}; // Spåra vilka citat vi redan använt
+let apiCallsDate = new Date().toDateString();
+let messageQueue = []; // [{msg, delay}] — kö för att sprida ut meddelanden
+let queueRunning = false;
 
-// Ladda citat-bank.json
-function loadCitatBank() {
- try {
- return JSON.parse(fs.readFileSync(CONFIG.citatBankFile, 'utf8'));
- } catch(e) {
- console.error('Error loading citat-bank:', e);
- return null;
- }
+function queueMessage(text) {
+ messageQueue.push(text);
+ if (!queueRunning) drainQueue();
 }
 
-// Markera citat som använt
-function markQuoteUsed(citatBank, category, subcategory, index) {
- const today = new Date().toISOString().split('T')[0];
- if (citatBank[category] && citatBank[category][subcategory] && citatBank[category][subcategory][index]) {
- citatBank[category][subcategory][index]['använd'] = today;
- }
- fs.writeFileSync(CONFIG.citatBankFile, JSON.stringify(citatBank, null, 2));
+function drainQueue() {
+ if (messageQueue.length === 0) { queueRunning = false; return; }
+ queueRunning = true;
+ const text = messageQueue.shift();
+ sendTelegram(text);
+ // 8 sek mellan meddelanden i samma batch
+ setTimeout(drainQueue, 8000);
 }
+let pollTimer = null;
+let allDone = false;
 
-// Välj ett oanvänt citat från en array
-function pickUnusedQuote(quotes) {
- const unused = quotes.filter(q => !q.använd);
- if (unused.length === 0) return quotes[Math.floor(Math.random() * quotes.length)];
- return unused[Math.floor(Math.random() * unused.length)];
-}
+// ==================== TELEGRAM ====================
 
-// Generera Bud-kommentar baserat på lag och resultat
-function getBudCommentary(matchNr, home, away, scorer, score, result) {
- const citatBank = loadCitatBank();
- if (!citatBank) return `⚽ GOAL! ${score} — ${scorer} strikes!`;
- 
- // Försök hitta laget i citatBanken
- const teamQuotes = citatBank.lag && citatBank.lag[home] ? citatBank.lag[home] : null;
- 
- if (teamQuotes) {
- // Vi har citat för det här laget
- const section = result === '1' ? 'för_oss' : 'mot_oss';
- if (teamQuotes[section] && teamQuotes[section].length > 0) {
- const quote = pickUnusedQuote(teamQuotes[section]);
- const quoteIndex = citatBank.lag[home][section].indexOf(quote);
- markQuoteUsed(citatBank, 'lag', home, quoteIndex); // Märk som använt
- return `⚽ GOAL! ${home} ${score} ${away}\n\n"${quote['fras']}"`;
- }
- }
- 
- // Om laget inte finns eller ingen relevant sektion — använd generisk reaktion
- const generic = citatBank.generiska_reaktioner ? citatBank.generiska_reaktioner['dominant_halvlek'] : null;
- if (generic && generic.length > 0) {
- const quote = pickUnusedQuote(generic);
- return `⚽ GOAL! Match ${matchNr}\n${home} ${score} ${away}\n\n"${quote['fras']}"`;
- }
- 
- return `⚽ GOAL! Match ${matchNr} — ${scorer}`;
-}
-
-// Tröskelsystem: aktiveras när 20% av matcher är LOCKED
-function isThresholdActive() {
- const schema = loadSchema();
- const totalMatches = schema.matcher ? schema.matcher.length : 0;
- if (totalMatches === 0) return false;
- 
- const lockedMatches = Object.values(activeMatches).filter(m => m.status === 'FT').length;
- const threshold = Math.ceil(totalMatches * 0.2);
- 
- console.log(`[Threshold] ${lockedMatches}/${totalMatches} LOCKED (behövs ${threshold})`);
- return lockedMatches >= threshold;
-}
-
-// Skicka tröskelreaktioner (enbart om threshold aktiv)
-function checkThresholdReaction(lockedCount, totalCount) {
- if (!isThresholdActive()) {
- console.log(`[Threshold] Inte aktiverad än — ingen reaktion`);
- return;
- }
- 
- const percentage = Math.round((lockedCount / totalCount) * 100);
- 
- if (lockedCount >= totalCount && percentage === 100) {
- sendTelegramMessage(`🔴 SKANDAL: Du har alla 13 rätt! OMÖJLIGT!`);
- } else if (lockedCount >= Math.ceil(totalCount * 0.75) && percentage >= 75) {
- sendTelegramMessage(`🎯 DU HAR ${lockedCount}/${totalCount}! DETTA ÄR MYCKET BRA!`);
- } else if (lockedCount <= Math.ceil(totalCount * 0.3)) {
- sendTelegramMessage(`💀 SKANDAL: Du är under 4 rätt. Det här är dåligt.`);
- }
-}
-
-function sendTelegramMessage(text, delay = 0) {
- setTimeout(() => {
- const data = JSON.stringify({
- chat_id: CONFIG.lukasId,
- text: text,
- parse_mode: 'HTML'
- });
- const options = {
- hostname: 'api.telegram.org',
- path: `/bot${CONFIG.budToken}/sendMessage`,
- method: 'POST',
- headers: { 'Content-Type': 'application/json' }
- };
- const req = https.request(options, (res) => {
- let body = '';
- res.on('data', chunk => body += chunk);
- res.on('end', () => {
- try {
- const json = JSON.parse(body);
- if (json.ok && json.result && json.result.message_id) {
- // Spara message_id för senare redigering
- fs.writeFileSync(CONFIG.messageFile, JSON.stringify({ message_id: json.result.message_id }));
- }
- } catch(e) {}
- });
+function sendTelegram(text) {
+ const data = JSON.stringify({ chat_id: CONFIG.lukasId, text, parse_mode: 'HTML' });
+ const req = https.request({
+  hostname: 'api.telegram.org',
+  path: `/bot${CONFIG.budToken}/sendMessage`,
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' }
+ }, (res) => {
+  let body = '';
+  res.on('data', c => body += c);
+  res.on('end', () => {
+   try {
+    const json = JSON.parse(body);
+    if (json.ok && json.result) {
+     fs.writeFileSync(CONFIG.messageFile, JSON.stringify({ message_id: json.result.message_id }));
+    }
+   } catch(e) {}
+  });
  });
  req.on('error', () => {});
  req.write(data);
  req.end();
- }, delay);
 }
 
-function editTelegramMessage(messageId, text) {
- const data = JSON.stringify({
- chat_id: CONFIG.lukasId,
- message_id: messageId,
- text: text,
- parse_mode: 'HTML'
- });
- const options = {
- hostname: 'api.telegram.org',
- path: `/bot${CONFIG.budToken}/editMessageText`,
- method: 'POST',
- headers: { 'Content-Type': 'application/json' }
- };
- const req = https.request(options);
- req.on('error', () => {});
- req.write(data);
- req.end();
+// ==================== API-FOOTBALL ====================
+
+const API_LOG = '/Users/lukas/Sportbot/api-anrop-log.txt';
+
+function logApiCall(matchNr, fixtureId, status) {
+ const ts = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Stockholm' });
+ const line = `${ts} | match=${matchNr} | fixture=${fixtureId} | status=${status} | anrop_nr=${apiCallsToday}\n`;
+ try { fs.appendFileSync(API_LOG, line); } catch(e) {}
 }
 
-function fetchFixture(fixtureId, callback) {
+// Hämta en fixture
+function fetchFixture(fixtureId, matchNr) {
+ // Nollställ räknare vid nytt datum
+ const today = new Date().toDateString();
+ if (today !== apiCallsDate) { apiCallsToday = 0; apiCallsDate = today; }
+
+ // Stoppa om vi närmar oss gränsen
+ if (apiCallsToday >= 90) {
+  console.log(`[api] ⚠️ ${apiCallsToday}/100 anrop — pausar för att spara kvot`);
+  return Promise.resolve(null);
+ }
  apiCallsToday++;
- const options = {
- hostname: 'v3.football.api-sports.io',
- path: `/fixtures?id=${fixtureId}`,
- headers: { 'x-apisports-key': CONFIG.apiKey }
- };
- https.get(options, (res) => {
- let data = '';
- res.on('data', chunk => data += chunk);
- res.on('end', () => {
- try { callback(JSON.parse(data)); }
- catch(e) { console.error('Parse error:', e); }
- });
- });
-}
 
-function getTeamBet(matchNr, result) {
- try {
- const rad = JSON.parse(fs.readFileSync(CONFIG.radFile));
- const match = rad.matcher.find(m => m.nr === matchNr);
- if (!match) return null;
- return { val: match.val, typ: match.typ };
- } catch(e) { return null; }
-}
-
-/**
- * formatRow — symbollogik per match-status
- *
- * Pre-match (result === null):
- * 🟡 = spelade tecken (osäkra, ingen match har startat)
- * ⚪ = ospelda tecken
- *
- * Live (result = aktuellt resultat, matchStatus = 'LIVE'):
- * 🟢 = spelade tecken som matchar aktuellt resultat (rätt just nu)
- * 🟡 = spelade tecken som INTE matchar (fel just nu, men match pågår)
- * 🔴 = ospelat tecken som matchar aktuellt resultat (vi är ute)
- * ⚪ = ospelda tecken som inte matchar
- *
- * Avgjord (matchStatus = 'FT'):
- * 🎯 = spelat tecken som matchar slutresultatet (rätt)
- * 🔴 = ospelat tecken som matchar slutresultatet (vi missade)
- * ⚪ = tecken utan relevans
- * 🔒 visas i meddelanderaden (inte i formatRow)
- *
- * @param {string[]} val - Spelade tecken, t.ex. ["1","2"]
- * @param {string} result - Aktuellt/slutligt resultat: "1", "X", "2" eller null
- * @param {string} matchStatus - "PRE" | "LIVE" | "FT"
- * @returns {string} - Symbolrad + valkolumn, t.ex. "🟢1·🟡X·⚪2 1/X"
- */
-function formatRow(val, typ, result, matchStatus = 'FT') {
- const signs = ['1', 'X', '2'];
-
- const symbols = signs.map(s => {
- const played = val.includes(s);
- const isResult = s === result;
-
- if (matchStatus === 'PRE' || result === null) {
- // Ingen match har startat — allt är osäkert
- return played ? `🟡${s}` : `⚪${s}`;
- }
-
- if (matchStatus === 'LIVE') {
- if (played && isResult) return `🟢${s}`; // Vi är rätt just nu
- if (played && !isResult) return `🟡${s}`; // Vi spelar men fel just nu
- if (!played && isResult) return `🔴${s}`; // Vi är ute (missat resultat)
- return `⚪${s}`;
- }
-
- // FT — avgjord
- if (played && isResult) return `🎯${s}`; // Rätt!
- if (!played && isResult) return `🔴${s}`; // Ute
- return `⚪${s}`;
- });
-
- return symbols.join('·') + ' ' + val.join('/');
-}
-
-function checkMatch(matchNr, fixtureId) {
- fetchFixture(fixtureId, (data) => {
- if (!data.response || !data.response[0]) return;
- const fixture = data.response[0];
- const goals = fixture.goals;
- const events = fixture.events || [];
- const status = fixture.fixture.status.short;
- const home = fixture.teams.home.name;
- const away = fixture.teams.away.name;
- const score = `${goals.home}-${goals.away}`;
-
- const prev = activeMatches[fixtureId] || { goals: { home: 0, away: 0 }, status: '' };
-
- // Mål detekterat
- if (goals.home !== prev.goals.home || goals.away !== prev.goals.away) {
- const lastGoal = events.filter(e => e.type === 'Goal').pop();
- const scorer = lastGoal ? lastGoal.player.name : 'Unknown';
- const minute = lastGoal ? lastGoal.time.elapsed : '?';
-
- let result = 'X';
- if (goals.home > goals.away) result = '1';
- if (goals.away > goals.home) result = '2';
-
- const bet = getTeamBet(matchNr, result);
- const row = bet ? formatRow(bet.val, bet.typ, result, 'LIVE') : '';
-
- // Meddelande 1 - omedelbart
- sendTelegramMessage(`⚽ GOAL! Match ${matchNr}`, 0);
-
- // Meddelande 2 - efter 5 sekunder
- sendTelegramMessage(
- `⚽ GOAL! Match ${matchNr}\n${home} - ${away} ${score} ${minute}'\n\n${row}`,
- 5000
- );
-
- // Bud-kommentar - efter 8 sekunder (läser citat-bank, väljer passande reaktion)
- setTimeout(() => {
- const budCommentary = getBudCommentary(matchNr, home, away, scorer, score, result);
- sendTelegramMessage(budCommentary, 0);
- 
- // Spara goal-trigger för arkiv
- fs.writeFileSync('/Users/lukas/Sportbot/aktiva-tips/goal-trigger.json', JSON.stringify({
- matchNr, home, away, score, scorer, minute, result, budCommentary, timestamp: new Date().toISOString()
- }));
- }, 8000);
- }
-
- // Match avslutad
- if (status === 'FT' && prev.status !== 'FT') {
- let result = 'X';
- if (goals.home > goals.away) result = '1';
- if (goals.away > goals.home) result = '2';
- const bet = getTeamBet(matchNr, result);
- const row = bet ? formatRow(bet.val, bet.typ, result, 'FT') : '';
- const correct = bet && bet.val.includes(result);
- const icon = correct ? '🎯' : '💀';
- sendTelegramMessage(
- `${icon} Match ${matchNr} — 🔒 LOCKED\n${home} - ${away} ${score}\n\n${row}`,
- 0
- );
- 
- // Kontrollera tröskelsystemet när matcher låses
- setTimeout(() => {
- const schema = loadSchema();
- const lockedCount = Object.values(activeMatches).filter(m => m.status === 'FT').length;
- const totalCount = schema.matcher ? schema.matcher.length : 0;
- checkThresholdReaction(lockedCount, totalCount);
- }, 2000);
- }
-
- activeMatches[fixtureId] = { goals, status };
+ return new Promise((resolve) => {
+  const options = {
+   hostname: 'v3.football.api-sports.io',
+   path: `/fixtures?id=${fixtureId}`,
+   headers: { 'x-apisports-key': CONFIG.apiKey }
+  };
+  https.get(options, (res) => {
+   let data = '';
+   res.on('data', c => data += c);
+   res.on('end', () => {
+    try {
+     const json = JSON.parse(data);
+     if (json.errors && Object.keys(json.errors).length > 0) {
+      logApiCall(matchNr, fixtureId, 'ERROR');
+      return resolve(null);
+     }
+     const fixture = json.response?.[0] || null;
+     const st = fixture?.fixture?.status?.short || '?';
+     logApiCall(matchNr, fixtureId, st);
+     resolve(fixture);
+    } catch(e) { resolve(null); }
+   });
+  }).on('error', () => resolve(null));
  });
 }
 
-function loadSchema() {
- try {
- return JSON.parse(fs.readFileSync(CONFIG.schemaFile));
- } catch(e) { return { matcher: [] }; }
+// Hämta alla fixtures sekventiellt
+async function fetchFixtures(matchList) {
+ // matchList = [{fixture_id, nr}]
+ const results = [];
+ for (const m of matchList) {
+  const f = await fetchFixture(m.fixture_id, m.nr);
+  if (f) results.push(f);
+ }
+ console.log(`[api] ${matchList.length} matcher pollat (${apiCallsToday}/100 idag)`);
+ return results;
 }
 
-function startPolling() {
- console.log('Bud Fox polling started');
- 
- // Läs aktuell-rad.json för att få matcher vi spelat på
- let bettedMatches = [];
- try {
- const rad = JSON.parse(fs.readFileSync(CONFIG.radFile, 'utf8'));
- bettedMatches = rad.matcher || [];
- console.log(`Found ${bettedMatches.length} betted matches from aktuell-rad.json`);
- } catch(e) {
- console.log('No aktuell-rad.json yet — waiting for user to place bet...');
- setTimeout(startPolling, 60000);
- return;
+// ==================== CITAT ====================
+
+function loadCitatBank() {
+ try { return JSON.parse(fs.readFileSync(CONFIG.citatBankFile, 'utf8')); }
+ catch(e) { return null; }
+}
+
+function pickQuote(quotes) {
+ if (!quotes || quotes.length === 0) return null;
+ const unused = quotes.filter(q => !q.använd);
+ return unused.length > 0
+  ? unused[Math.floor(Math.random() * unused.length)]
+  : quotes[Math.floor(Math.random() * quotes.length)];
+}
+
+function getBudCommentary(radMatch, prevScore, newScore, minute) {
+ const citatBank = loadCitatBank();
+ if (!citatBank) return null;
+
+ const [prevH, prevA] = prevScore ? prevScore.split('-').map(Number) : [0, 0];
+ const [newH, newA] = newScore.split('-').map(Number);
+ const diff = Math.abs(newH - newA);
+
+ // Vad är aktuellt resultat-tecken?
+ let newResult = 'X';
+ if (newH > newA) newResult = '1';
+ if (newA > newH) newResult = '2';
+
+ // Vad var föregående resultat-tecken?
+ let prevResult = 'X';
+ if (prevH > prevA) prevResult = '1';
+ if (prevA > prevH) prevResult = '2';
+
+ const weHaveIt = radMatch.val.includes(newResult);
+ const weHadIt = radMatch.val.includes(prevResult);
+
+ // Bestäm kategori
+ let category;
+
+ // Bad beat slutminut (85+, vi tappar)
+ if (minute && minute >= 85 && weHadIt && !weHaveIt) {
+  category = 'bad_beat_slutminut';
+ }
+ // Kvittering (det var X-Y, nu X-X)
+ else if (prevH !== prevA && newH === newA) {
+  category = 'kvittering';
+ }
+ // Vi har rätt med 2+ måls marginal
+ else if (weHaveIt && diff >= 2) {
+  category = 'comfortable';
+ }
+ // Vi har rätt med 1 måls marginal
+ else if (weHaveIt && diff === 1) {
+  category = 'tight_lead';
+ }
+ // Vi gick från fel till rätt
+ else if (weHaveIt && !weHadIt) {
+  category = 'för_oss';
+ }
+ // Vi gick från rätt till fel
+ else if (!weHaveIt && weHadIt) {
+  category = 'mot_oss';
+ }
+ // Vi har rätt (oavgjort, vi spelade X)
+ else if (weHaveIt) {
+  category = 'för_oss';
+ }
+ // Vi har fel
+ else {
+  category = 'mot_oss';
  }
 
- if (bettedMatches.length === 0) {
- console.log('No betted matches — waiting for user to place bet...');
- setTimeout(startPolling, 60000);
- return;
+ // Försök lag-specifikt först (hemma eller borta)
+ const home = radMatch.hemma;
+ const away = radMatch.borta;
+ for (const team of [home, away]) {
+  const teamQuotes = citatBank.lag?.[team]?.[weHaveIt ? 'för_oss' : 'mot_oss'];
+  if (teamQuotes && teamQuotes.length > 0) {
+   const q = pickQuote(teamQuotes);
+   if (q) return `"${q.fras}"`;
+  }
  }
 
- // Hämta alla matcher från schema för att matcha fixture_id
- let allMatches = [];
- try {
- const schema = JSON.parse(fs.readFileSync(CONFIG.schemaFile, 'utf8'));
- allMatches = schema.matcher || [];
- } catch(e) {
- console.error('Cannot load schema:', e);
- return;
+ // Generiskt
+ const genQuotes = citatBank.generiska_reaktioner?.[category];
+ if (genQuotes && genQuotes.length > 0) {
+  const q = pickQuote(genQuotes);
+  if (q) return `"${q.fras}"`;
  }
 
- // Filtrera: polla bara matcher som finns i både rad och schema
- const matchesToPoll = allMatches.filter(schemaMatch => 
- bettedMatches.some(bettedMatch => bettedMatch.nr === schemaMatch.match_nummer)
- );
+ return null;
+}
 
- console.log(`Polling ${matchesToPoll.length} matches (out of ${allMatches.length} total)`);
+// ==================== RAD ====================
 
- matchesToPoll.forEach(match => {
- if (!match.fixture_id) return;
+function loadRad(file) {
+ try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
+ catch(e) { return null; }
+}
+
+function saveRad(file, rad) {
+ fs.writeFileSync(file, JSON.stringify(rad, null, 2));
+}
+
+function getMatchFromRad(rad, matchNr) {
+ return rad.matcher.find(m => m.nr === matchNr);
+}
+
+// ==================== CORE LOGIC ====================
+
+async function pollAllMatches(radFile) {
+ const rad = loadRad(radFile);
+ if (!rad || !rad.matcher || rad.matcher.length === 0) {
+  console.log('[poll] Ingen rad — väntar');
+  return;
+ }
+
+ // Kolla om alla redan är FT
+ const allFT = rad.matcher.every(m => (m.status || '').toUpperCase() === 'FT');
+ if (allFT) {
+  console.log('[poll] Alla matcher redan FT — stoppar polling');
+  allDone = true;
+  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+  return;
+ }
+
+ // Samla matcher att polla
  const now = new Date();
- const start = new Date(match.starttid);
- const msUntilStart = start - now - (5 * 60 * 1000);
-
- if (msUntilStart > 0) {
- console.log(`Scheduling match ${match.match_nummer} — starts in ${Math.round(msUntilStart/60000)} min`);
- setTimeout(() => {
- console.log(`Polling started for match ${match.match_nummer}`);
- const interval = setInterval(() => {
- const end = new Date(match.starttid);
- end.setHours(end.getHours() + 2);
- if (new Date() > end) {
- clearInterval(interval);
- console.log(`Match ${match.match_nummer} polling stopped (2h timeout)`);
- return;
- }
- checkMatch(match.match_nummer, match.fixture_id);
- }, CONFIG.pollInterval);
- }, msUntilStart);
- } else {
- console.log(`Match ${match.match_nummer} already started — polling immediately`);
- checkMatch(match.match_nummer, match.fixture_id);
- }
+ const toPoll = rad.matcher.filter(m => {
+  if (!m.fixture_id) return false;
+  // Skippa FT — aldrig polla igen
+  const st = (m.status || 'PRE').toUpperCase();
+  if (st === 'FT') return false;
+  // Skippa FT i matchState
+  if (matchState[m.fixture_id]?.status === 'FT') return false;
+  // Skippa matcher som inte startat (2 min marginal)
+  const matchStart = parseMatchTime(m, rad.stanger);
+  if (matchStart && now < new Date(matchStart.getTime() - 2 * 60000)) return false;
+  return true;
  });
+
+ if (toPoll.length === 0) {
+  // Kolla om det finns matcher utan fixture_id
+  const noId = rad.matcher.filter(m => !m.fixture_id && (m.status || 'PRE') !== 'FT');
+  if (noId.length > 0) {
+   console.log(`[poll] ${noId.length} matcher utan fixture_id — kör resolve`);
+   try {
+    const { resolveAll } = require('/Users/lukas/Sportbot/resolve-fixtures');
+    await resolveAll(radFile);
+   } catch(e) { console.log('[poll] Resolve:', e.message); }
+  }
+  return;
+ }
+
+ // Polla aktiva matcher
+ const matchList = toPoll.map(m => ({ fixture_id: m.fixture_id, nr: m.nr }));
+ const fixtures = await fetchFixtures(matchList);
+ if (fixtures.length === 0) return;
+
+ // Skapa lookup: fixture_id → API-data
+ const fixtureMap = {};
+ for (const f of fixtures) {
+  fixtureMap[f.fixture.id] = f;
+ }
+
+ let updated = false;
+
+ for (const m of toPoll) {
+  const fixture = fixtureMap[m.fixture_id];
+  if (!fixture) continue;
+
+  const goals = fixture.goals;
+  const events = fixture.events || [];
+  const apiStatus = fixture.fixture.status.short;
+  const home = fixture.teams.home.name;
+  const away = fixture.teams.away.name;
+  const score = `${goals.home ?? 0}-${goals.away ?? 0}`;
+
+  // Verifiera att detta är rätt match
+  if (!verifyMatch(m, home, away)) {
+   console.log(`[poll] ⚠️ Match ${m.nr}: API=${home} vs ${away}, Rad=${m.hemma} vs ${m.borta} — MISMATCH`);
+   continue;
+  }
+
+  // Bygg prev från matchState ELLER från sparad score i raden
+  let prev = matchState[m.fixture_id];
+  if (!prev && m.score) {
+   // Återskapa state från sparad score — förhindrar dubbletter efter restart/kvot-nollställning
+   const parts = m.score.split('-').map(Number);
+   prev = { goals: { home: parts[0] || 0, away: parts[1] || 0 }, status: m.status || '' };
+   matchState[m.fixture_id] = prev;
+  }
+  if (!prev) prev = { goals: { home: 0, away: 0 }, status: '' };
+
+  // Kickoff — första matchen som går live (bara om ingen match i raden redan är LIVE/FT)
+  const anyAlreadyLive = rad.matcher.some(x => x.status === 'LIVE' || x.status === 'FT');
+  if ((apiStatus === '1H' || apiStatus === '2H' || apiStatus === 'LIVE') && !prev.status && !kickoffSent[radFile] && !anyAlreadyLive) {
+   kickoffSent[radFile] = true;
+   const label = rad.spel === 'stryktipset' ? 'STRYKTIPSET' : rad.spel === 'europatipset' ? 'EUROPATIPSET' : 'TOPPTIPSET';
+   const kickoffMessages = [
+    `🔥 ${label} IS LIVE. Here we go. Let's hunt. — Bud 🦊`,
+    `⚡ ${label} — kickoff. Game time. Let's fucking go. — Bud 🦊`,
+    `🔥 ${label} LIVE. Sharps are loaded. Syndicate is ready. Come on. — Bud 🦊`,
+    `⚡ First whistle. ${label} is on. Time to print or bleed. — Bud 🦊`,
+   ];
+   sendTelegram(kickoffMessages[Math.floor(Math.random() * kickoffMessages.length)]);
+   console.log(`[poll] Kickoff sent for ${rad.spel}`);
+  }
+
+  // Mål detekterat
+  if (goals.home !== prev.goals.home || goals.away !== prev.goals.away) {
+   const lastGoal = events.filter(e => e.type === 'Goal').pop();
+   const scorer = lastGoal ? lastGoal.player.name : null;
+   const minute = lastGoal ? lastGoal.time.elapsed : '?';
+
+   let result = 'X';
+   if (goals.home > goals.away) result = '1';
+   if (goals.away > goals.home) result = '2';
+
+   const weHaveIt = m.val.includes(result);
+   const icon = weHaveIt ? '🟢' : '🔴';
+   const val = m.typ === 'helgardering' ? 'H' : m.val.join('');
+
+   const prevScore = m.score || '0-0';
+
+   // Köa: mål-meddelande + Bud-kommentar som par
+   queueMessage(`⚽ Match ${m.nr} — ${m.hemma} ${score} ${m.borta} ${minute}'\n${icon} ${val}${scorer ? ' — ' + scorer : ''}`);
+   const comment = getBudCommentary(m, prevScore, score, typeof minute === 'number' ? minute : null);
+   if (comment) queueMessage(comment);
+
+   m.score = score;
+   m.status = 'LIVE';
+   updated = true;
+  }
+
+  // Match avslutad
+  if ((apiStatus === 'FT' || apiStatus === 'AET' || apiStatus === 'PEN') && prev.status !== 'FT') {
+   let result = 'X';
+   if (goals.home > goals.away) result = '1';
+   if (goals.away > goals.home) result = '2';
+
+   const weHaveIt = m.val.includes(result);
+   const icon = weHaveIt ? '🟢' : '🔴';
+   const val = m.typ === 'helgardering' ? 'H' : m.val.join('');
+
+   queueMessage(`🔒 Match ${m.nr} — ${m.hemma} ${score} ${m.borta}\n${icon} ${val}`);
+
+   m.score = score;
+   m.status = 'FT';
+   updated = true;
+   matchState[m.fixture_id] = { goals, status: 'FT' };
+   console.log(`[poll] Match ${m.nr} är FT — polling stoppad. Totalt ${apiCallsToday} anrop hittills.`);
+
+   setTimeout(() => checkAllDone(radFile), 2000);
+  } else {
+   matchState[m.fixture_id] = { goals, status: apiStatus };
+  }
+ }
+
+ if (updated) saveRad(radFile, rad);
 }
 
-startPolling();
+function checkAllDone(radFile) {
+ const rad = loadRad(radFile);
+ if (!rad) return;
+ const total = rad.matcher.length;
+ const ftCount = rad.matcher.filter(m => (m.status || '').toUpperCase() === 'FT').length;
+
+ if (ftCount >= total) {
+  console.log(`[poll] ${rad.spel}: alla ${total} matcher klara — slutrapport`);
+  sendFinalReport(rad);
+ }
+}
+
+function sendFinalReport(rad) {
+ try {
+  const booking = require('/Users/lukas/Sportbot/booking');
+
+  let ratt = 0;
+  rad.matcher.forEach(m => {
+   if (!m.score) return;
+   const parts = m.score.split('-').map(Number);
+   let result = 'X';
+   if (parts[0] > parts[1]) result = '1';
+   if (parts[1] > parts[0]) result = '2';
+   if (m.val.includes(result)) ratt++;
+  });
+
+  const card = booking.displayCompact(rad);
+  sendTelegram(card);
+
+  const total = rad.matcher.length;
+  setTimeout(() => {
+   let comment;
+   if (ratt >= total) {
+    comment = `${ratt} rätt. ALLA. Adde could never. This is generational. — Bud`;
+   } else if (ratt >= total - 2) {
+    comment = `${ratt} rätt. Clean sheet territory. Even Adde would be impressed — if he understood what we just did. — Bud`;
+   } else if (ratt >= total - 4) {
+    comment = `${ratt} rätt. Decent. Not legendary, not embarrassing. Unlike Adde's model which somehow manages to be both. — Bud`;
+   } else if (ratt >= Math.ceil(total * 0.5)) {
+    comment = `${ratt} rätt. Mid. Adde-level performance and that is NOT a compliment. — Bud`;
+   } else {
+    comment = `${ratt} rätt. We are Adde now. We have become the black hole. I need a moment. — Bud`;
+   }
+   sendTelegram(comment);
+  }, 3000);
+ } catch(e) {
+  console.error('[final] Error:', e.message);
+ }
+}
+
+// ==================== HELPERS ====================
+
+function verifyMatch(radMatch, apiHome, apiAway) {
+ // Om resolve redan bekräftat matchen (api_home finns)
+ if (radMatch.api_home && radMatch.api_away) {
+  return apiHome === radMatch.api_home && apiAway === radMatch.api_away;
+ }
+
+ // Fallback: fuzzy-match
+ const h = radMatch.hemma.toLowerCase();
+ const b = radMatch.borta.toLowerCase();
+ const ah = apiHome.toLowerCase();
+ const ab = apiAway.toLowerCase();
+
+ const homeOk = ah.includes(h.substring(0, 4)) || h.includes(ah.substring(0, 4));
+ const awayOk = ab.includes(b.substring(0, 4)) || b.includes(ab.substring(0, 4));
+
+ return homeOk || awayOk;
+}
+
+function parseMatchTime(m, stanger) {
+ // Om matchen har ISO-starttid
+ if (m.starttid && /^\d{4}-\d{2}-\d{2}/.test(m.starttid)) {
+  return new Date(m.starttid);
+ }
+ // Annars: använd stänger-datum + matchens tid
+ if (m.tid && stanger) {
+  try {
+   const base = new Date(stanger);
+   const [h, min] = m.tid.split(':').map(Number);
+   base.setHours(h, min, 0, 0);
+   return base;
+  } catch(e) {}
+ }
+ return null;
+}
+
+// fixture_id-resolve hanteras av resolve-fixtures.js
+
+// ==================== START ====================
+
+async function pollAll() {
+ for (const [spel, file] of Object.entries(CONFIG.radFiles)) {
+  await pollAllMatches(file);
+ }
+}
+
+async function start() {
+ console.log('Bud Fox polling started');
+
+ // Resolva fixture_id för alla rader som behöver det
+ const { resolveAll } = require('/Users/lukas/Sportbot/resolve-fixtures');
+ for (const [spel, file] of Object.entries(CONFIG.radFiles)) {
+  const rad = loadRad(file);
+  if (!rad || !rad.matcher || rad.matcher.length === 0) continue;
+  const hasVals = rad.matcher.some(m => m.val && m.val.length > 0);
+  if (!hasVals) continue;
+  const allFT = rad.matcher.every(m => (m.status || '').toUpperCase() === 'FT');
+  if (allFT) { console.log(`[start] ${spel}: alla FT`); continue; }
+
+  const needsResolve = rad.matcher.some(m => !m.fixture_id || !m.api_home);
+  if (needsResolve) {
+   console.log(`[start] ${spel}: resolver fixture_id...`);
+   try { await resolveAll(file); } catch(e) {}
+  }
+
+  const updated = loadRad(file);
+  const withId = updated.matcher.filter(m => m.fixture_id).length;
+  console.log(`[start] ${spel}: ${updated.matcher.length} matcher, ${withId} med fixture_id`);
+ }
+
+ // Kör första poll
+ await pollAll();
+
+ // Starta intervall
+ pollTimer = setInterval(pollAll, CONFIG.pollInterval);
+
+ // Kolla var 30:e minut om nya rader tillkommit
+ setInterval(async () => {
+  for (const [spel, file] of Object.entries(CONFIG.radFiles)) {
+   const rad = loadRad(file);
+   if (!rad || !rad.matcher || rad.matcher.length === 0) continue;
+   const needsResolve = rad.matcher.some(m => !m.fixture_id && !m.api_home && m.val && m.val.length > 0);
+   if (needsResolve) {
+    console.log(`[check] ${spel}: ny rad utan fixture_id — resolver...`);
+    try { await resolveAll(file); } catch(e) {}
+   }
+  }
+ }, 30 * 60 * 1000);
+}
+
+start();

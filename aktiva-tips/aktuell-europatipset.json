@@ -1,0 +1,328 @@
+{
+  "spel": "europatipset",
+  "omgang": "Europatipset v 14, stänger 2026-04-05 14:59",
+  "stanger": "2026-04-05T14:59:00+02:00",
+  "matcher": [
+    {
+      "nr": 1,
+      "hemma": "West Ham",
+      "borta": "Leeds",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "2,50",
+        "x": "3,65",
+        "two": "2,85"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T17:30:00+02:00",
+      "fixture_id": 1531573,
+      "api_home": "West Ham",
+      "api_away": "Leeds",
+      "match_confidence": 100,
+      "status": "FT",
+      "score": "2-2"
+    },
+    {
+      "nr": 2,
+      "hemma": "Inter",
+      "borta": "Roma",
+      "val": [
+        "1",
+        "X"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1,70",
+        "x": "3,95",
+        "two": "5,30"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T20:45:00+02:00",
+      "fixture_id": 1378165,
+      "api_home": "Inter",
+      "api_away": "AS Roma",
+      "match_confidence": 95,
+      "status": "FT",
+      "score": "5-2"
+    },
+    {
+      "nr": 3,
+      "hemma": "Cremonese",
+      "borta": "Bologna",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "3,75",
+        "x": "3,40",
+        "two": "2,12"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T15:00:00+02:00",
+      "status": "FT",
+      "score": "1-2",
+      "fixture_id": 1378164,
+      "api_home": "Cremonese",
+      "api_away": "Bologna",
+      "match_confidence": 100
+    },
+    {
+      "nr": 4,
+      "hemma": "Pisa",
+      "borta": "Torino",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "3,15",
+        "x": "2,95",
+        "two": "2,63"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T18:00:00+02:00",
+      "fixture_id": 1378170,
+      "api_home": "Pisa",
+      "api_away": "Torino",
+      "match_confidence": 100,
+      "status": "FT",
+      "score": "0-1"
+    },
+    {
+      "nr": 5,
+      "hemma": "Örgryte",
+      "borta": "Malmö",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "5,40",
+        "x": "4,20",
+        "two": "1,57"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T16:30:00+02:00",
+      "fixture_id": 1494120,
+      "api_home": "Orgryte IS",
+      "api_away": "Malmo FF",
+      "match_confidence": 35,
+      "status": "FT",
+      "score": "1-1"
+    },
+    {
+      "nr": 6,
+      "hemma": "Valencia",
+      "borta": "Celta de Vigo",
+      "val": [
+        "1",
+        "X"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "2,40",
+        "x": "3,45",
+        "two": "3,05"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T16:15:00+02:00",
+      "fixture_id": 1391118,
+      "api_home": "Valencia",
+      "api_away": "Celta Vigo",
+      "match_confidence": 90,
+      "status": "FT",
+      "score": "2-3"
+    },
+    {
+      "nr": 7,
+      "hemma": "Real Oviedo",
+      "borta": "Sevilla",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "2,85",
+        "x": "3,15",
+        "two": "2,75"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T18:30:00+02:00",
+      "fixture_id": 1391117,
+      "api_home": "Oviedo",
+      "api_away": "Sevilla",
+      "match_confidence": 95,
+      "status": "FT",
+      "score": "1-0"
+    },
+    {
+      "nr": 8,
+      "hemma": "Alavés",
+      "borta": "Osasuna",
+      "val": [
+        "X"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,55",
+        "x": "3,20",
+        "two": "3,15"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T21:00:00+02:00",
+      "fixture_id": 1391109,
+      "api_home": "Alaves",
+      "api_away": "Osasuna",
+      "match_confidence": 85,
+      "status": "FT",
+      "score": "2-2"
+    },
+    {
+      "nr": 9,
+      "hemma": "Frankfurt",
+      "borta": "Köln",
+      "val": [
+        "1",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "2,20",
+        "x": "3,70",
+        "two": "3,30"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T17:30:00+02:00",
+      "fixture_id": 1388553,
+      "api_home": "Eintracht Frankfurt",
+      "api_away": "1. FC Köln",
+      "match_confidence": 90,
+      "status": "FT",
+      "score": "2-2"
+    },
+    {
+      "nr": 10,
+      "hemma": "Union Berlin",
+      "borta": "St. Pauli",
+      "val": [
+        "1"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,12",
+        "x": "3,35",
+        "two": "3,90"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T15:30:00+02:00",
+      "status": "FT",
+      "score": "1-1",
+      "fixture_id": 1388558,
+      "api_home": "Union Berlin",
+      "api_away": "FC St. Pauli",
+      "match_confidence": 100
+    },
+    {
+      "nr": 11,
+      "hemma": "Monaco",
+      "borta": "Marseille",
+      "val": [
+        "1"
+      ],
+      "typ": "singel",
+      "odds": {
+        "one": "2,28",
+        "x": "3,70",
+        "two": "3,05"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T20:45:00+02:00",
+      "fixture_id": 1387947,
+      "api_home": "Monaco",
+      "api_away": "Marseille",
+      "match_confidence": 100,
+      "status": "FT",
+      "score": "2-1"
+    },
+    {
+      "nr": 12,
+      "hemma": "Angers",
+      "borta": "Lyon",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "5,00",
+        "x": "3,60",
+        "two": "1,79"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T15:00:00+02:00",
+      "status": "FT",
+      "score": "0-0",
+      "fixture_id": 1387941,
+      "api_home": "Angers",
+      "api_away": "Lyon",
+      "match_confidence": 100
+    },
+    {
+      "nr": 13,
+      "hemma": "Fenerbahçe",
+      "borta": "Besiktas",
+      "val": [
+        "1",
+        "X"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1,90",
+        "x": "3,80",
+        "two": "3,75"
+      },
+      "tid": "",
+      "starttid": "2026-04-05T19:00:00+02:00",
+      "fixture_id": 1394677,
+      "api_home": "Fenerbahçe",
+      "api_away": "Beşiktaş",
+      "match_confidence": 50,
+      "status": "FT",
+      "score": "1-0"
+    }
+  ],
+  "payback": [
+    {
+      "number": "13",
+      "amount": "334 075",
+      "winners": 6
+    },
+    {
+      "number": "12",
+      "amount": "7 202",
+      "winners": 157
+    },
+    {
+      "number": "11",
+      "amount": "283",
+      "winners": 2178
+    },
+    {
+      "number": "10",
+      "amount": "73",
+      "winners": 17477
+    }
+  ]
+}

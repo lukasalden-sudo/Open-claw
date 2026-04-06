@@ -80,6 +80,15 @@
         {
           "fras": "A club run by accountants pretending to be visionaries. Their football looks exactly like that sounds.",
           "använd": null
+        },
+        {
+          "fras": "Chelsea. Billion-pound squad playing Sunday league when we need the cover."
+        },
+        {
+          "fras": "Chelsea failed to cover. Palmer can't save their mediocrity forever."
+        },
+        {
+          "fras": "Chelsea ATS is a scam. Fell for it. Adde's spreadsheets need burning."
         }
       ],
       "för_oss": [
@@ -90,6 +99,12 @@
         {
           "fras": "Even Chelsea can cover at home against a ten-man side. We'll take the units and ask no questions.",
           "använd": null
+        },
+        {
+          "fras": "Chelsea covered. Broken clock right twice a season. We caught one, fuck yes."
+        },
+        {
+          "fras": "Chelsea at the Bridge. Rode sharp steam and they delivered. Units in."
         }
       ],
       "målskyttar": {
@@ -117,6 +132,15 @@
         {
           "fras": "The most expensive squad in Premier League history and they play like this. Gordon would've shorted the whole operation.",
           "använd": null
+        },
+        {
+          "fras": "Manchester United. Still a mess away. Bet on competence, got pure chaos."
+        },
+        {
+          "fras": "United fucked us on the road. Managers later and still inconsistent cunts."
+        },
+        {
+          "fras": "Manchester United. Expensive squad, cheap spread performance. Short that shit."
         }
       ],
       "för_oss": [
@@ -127,6 +151,9 @@
         {
           "fras": "Fade United on the road — still works. Cover at home against quality — also works. Know the system.",
           "använd": null
+        },
+        {
+          "fras": "United covered at home. Rebuild might be real. Took the edge and cashed."
         }
       ],
       "målskyttar": {
@@ -158,12 +185,24 @@
         {
           "fras": "Son scoring late against the run of play and completely against the xG model. Just Spurs things.",
           "använd": null
+        },
+        {
+          "fras": "Tottenham. Collapsed on schedule. Most predictable bad beat in football."
+        },
+        {
+          "fras": "Spurs just Spurs'd us. Late goal, lost cover. Adde to the golf course."
+        },
+        {
+          "fras": "Tottenham. Break hearts and covers equally. We knew and still bet."
         }
       ],
       "för_oss": [
         {
           "fras": "Spurs covered. The public was on the other side which is exactly why we were here. Fade the public, collect the units.",
           "använd": null
+        },
+        {
+          "fras": "Spurs covered. Public heavy opposite. Faded the noise and collected."
         }
       ],
       "målskyttar": {
@@ -183,6 +222,12 @@
         {
           "fras": "Saka from close range. Their xG was 2.1 and they delivered. We had the wrong side of sharp money. Costly.",
           "använd": null
+        },
+        {
+          "fras": "Arsenal. Public darling fucked us. Saka delivers when we fade."
+        },
+        {
+          "fras": "Arsenal covered when we needed failure. Squares win one. Annoying."
         }
       ],
       "för_oss": [
@@ -193,6 +238,9 @@
         {
           "fras": "Process confirmed. Sharp money on Arsenal, we followed, the line moved our way and covered. CLV positive.",
           "använd": null
+        },
+        {
+          "fras": "Arsenal -1.5 covered. Sharp money and process in sync. Clean as fuck."
         }
       ],
       "målskyttar": {
@@ -216,6 +264,12 @@
         {
           "fras": "Salah from the spot. Liverpool home, full capacity, and we were on the wrong side of the sharp action. Expensive lesson.",
           "använd": null
+        },
+        {
+          "fras": "Liverpool. Salah spot kick and our cover toast. Jimmy's favorite team strikes."
+        },
+        {
+          "fras": "Liverpool at home destroyed us. Faded wrong way. Anfield tax paid."
         }
       ],
       "för_oss": [
@@ -226,6 +280,9 @@
         {
           "fras": "When the sharp action and the xG model agree on Liverpool at home — you don't overthink it. We didn't. We printed.",
           "använd": null
+        },
+        {
+          "fras": "Liverpool covered at Anfield. Sharp action all week. Followed steam and printed."
         }
       ],
       "målskyttar": {
@@ -245,6 +302,12 @@
         {
           "fras": "Two billion euros of talent and they cover at home against a side with negative xG. Of course they do.",
           "använd": null
+        },
+        {
+          "fras": "PSG. Two billion and can't cover when we need it. Mental fucking midgets."
+        },
+        {
+          "fras": "PSG covered at home. Of course when we're against. Square trap."
         }
       ],
       "för_oss": [
@@ -255,6 +318,9 @@
         {
           "fras": "Fade PSG in knockouts. It's not a tip. It's a verified recurring edge. We took it. We covered.",
           "använd": null
+        },
+        {
+          "fras": "PSG in Europe. Faded the hype and they delivered the cover. Recurring edge."
         }
       ],
       "målskyttar": {
@@ -274,12 +340,21 @@
         {
           "fras": "Vinicius from nothing in the 88th. Real Madrid don't just win matches — they specifically destroy covers.",
           "använd": null
+        },
+        {
+          "fras": "Real Madrid late goal machine. They don't win, they murder covers specifically."
+        },
+        {
+          "fras": "Real in the 88th. Vinicius ruins everything. Our under just died."
         }
       ],
       "för_oss": [
         {
           "fras": "Real Madrid covered at home. Sharp money was heavy, Bernabéu was full, and the line was right. Clean unit.",
           "använd": null
+        },
+        {
+          "fras": "Real Madrid at Bernabéu. Sharp money right. Rode with them. Clean unit."
         }
       ],
       "målskyttar": {
@@ -303,12 +378,21 @@
         {
           "fras": "Zero attacking intent, zero xG, and somehow they score. Defensive football so conservative even the book was wrong.",
           "använd": null
+        },
+        {
+          "fras": "Juventus scored two away. Breaks every model we own. What the fuck."
+        },
+        {
+          "fras": "Juventus. Zero intent, two goals, lost cover. Even fans confused."
         }
       ],
       "för_oss": [
         {
           "fras": "Juventus under 2.5 goals covered. The most reliable under-play in European football delivered again. Pure process.",
           "använd": null
+        },
+        {
+          "fras": "Juventus under 2.5. Most reliable play in Europe. Simeone wishes."
         }
       ],
       "målskyttar": {
@@ -324,6 +408,12 @@
         {
           "fras": "Bayern at home in Bundesliga is just chalk. When they score five it's not a surprise. We still lost the cover somehow.",
           "använd": null
+        },
+        {
+          "fras": "Bayern scored five at home and we still lost the cover. Painful shit."
+        },
+        {
+          "fras": "Bayern München. Too much quality, zero respect for our spread."
         }
       ],
       "för_oss": [
@@ -334,6 +424,9 @@
         {
           "fras": "Fade Bayern in European away games. The line never respects how poorly they travel. We exploited it tonight.",
           "använd": null
+        },
+        {
+          "fras": "Bayern at home Bundesliga. Gravity less reliable. Took the edge."
         }
       ],
       "målskyttar": {
@@ -349,6 +442,12 @@
         {
           "fras": "Atlético Madrid scored two goals. Simeone must be ill. This does not fit any model including their own.",
           "använd": null
+        },
+        {
+          "fras": "Atlético scored two. Simeone must be ill. Doesn't compute at all."
+        },
+        {
+          "fras": "Atlético. Suddenly attacking when we needed the under. Sabotage."
         }
       ],
       "för_oss": [
@@ -359,6 +458,9 @@
         {
           "fras": "Atlético covered the spread with a 1-0 Simeone special. Boring, beautiful, profitable. Classic.",
           "använd": null
+        },
+        {
+          "fras": "Atlético 1-0 special. Simeone football. Boring, effective, profitable."
         }
       ],
       "målskyttar": {
@@ -367,6 +469,141 @@
           "använd": null
         }
       }
+    },
+    "AIK": {
+      "för_oss": [
+        {
+          "fras": "AIK covered. The black and yellow bastards delivered when the public faded them hard. Edge found."
+        },
+        {
+          "fras": "AIK at home. Solid fucking cover. Swedish football still has some value for those who look."
+        },
+        {
+          "fras": "AIK got the job done. Trusted the process, ignored the derby noise. Units banked."
+        }
+      ],
+      "mot_oss": [
+        {
+          "fras": "AIK let us down again. Classic Solna drama at our expense. Adde's model can fuck off."
+        },
+        {
+          "fras": "AIK couldn't cover at home. Even the fans are questioning life choices now."
+        },
+        {
+          "fras": "AIK folded like cheap lawn furniture. We bet local and paid the price."
+        },
+        {
+          "fras": "AIK. Supposed to be reliable. Played like Jimmy after too many beers instead."
+        }
+      ]
+    },
+    "Malmö FF": {
+      "för_oss": [
+        {
+          "fras": "Malmö covered comfortably. Champions know how to deliver when sharp money rides."
+        },
+        {
+          "fras": "MFF at home. Took the side and they smashed it. Swedish royalty still prints."
+        },
+        {
+          "fras": "Malmö delivered the cover. Syndicate was on the right side of the Allsvenskan chalk."
+        }
+      ],
+      "mot_oss": [
+        {
+          "fras": "Malmö FF fucked the cover. Too much European hangover, not enough domestic balls."
+        },
+        {
+          "fras": "Malmö couldn't get it done. Book laughed while our units vanished."
+        },
+        {
+          "fras": "MFF let us down. They play like they've already won when we need the spread."
+        },
+        {
+          "fras": "Malmö. Big club, small performance. Overrated as Adde's golf handicap."
+        }
+      ]
+    },
+    "Hammarby": {
+      "för_oss": [
+        {
+          "fras": "Hammarby covered. Bajen boys showed up when public chased the other side."
+        },
+        {
+          "fras": "Hammarby at home. Electric vibe, sharp cover. Rode the wave and printed."
+        },
+        {
+          "fras": "Hammarby delivered. Saw value where squares didn't. Green night."
+        }
+      ],
+      "mot_oss": [
+        {
+          "fras": "Hammarby collapsed. Typical Bajen chaos when stability was needed. Units gone."
+        },
+        {
+          "fras": "Hammarby fucked us. All flair, zero finish against the spread. Adde loved them."
+        },
+        {
+          "fras": "Hammarby. Loud fans, quiet result. Should've known the hipster club would fail."
+        },
+        {
+          "fras": "Hammarby let the lead slip. Exactly when our cover needed them. Painful shit."
+        }
+      ]
+    },
+    "Djurgården": {
+      "för_oss": [
+        {
+          "fras": "Djurgården covered. Blue machine grinded out exactly what we needed. Solid."
+        },
+        {
+          "fras": "Djurgården at home. Trusted the edge and they delivered. Derby money well spent."
+        },
+        {
+          "fras": "Djurgården got the cover. No drama, just units. How we like our nights."
+        }
+      ],
+      "mot_oss": [
+        {
+          "fras": "Djurgården shit the bed. Classic when we load up. Variance hates us."
+        },
+        {
+          "fras": "Djurgården couldn't cover. Too much emotion, not enough execution."
+        },
+        {
+          "fras": "Djurgården failed hard. Played like Jimmy when his wife watches — distracted."
+        },
+        {
+          "fras": "Djurgården. Street fighters my ass. Looked more like weekend golfers."
+        }
+      ]
+    },
+    "IFK Göteborg": {
+      "för_oss": [
+        {
+          "fras": "IFK Göteborg covered. Old lions still have teeth when the line is soft."
+        },
+        {
+          "fras": "Göteborg delivered the spread. Found edge in the Allsvenskan underdog market."
+        },
+        {
+          "fras": "IFK at home. Tough, gritty cover. Exactly the syndicate order."
+        }
+      ],
+      "mot_oss": [
+        {
+          "fras": "IFK Göteborg let us down hard. Blåvitt magic disappeared when needed most."
+        },
+        {
+          "fras": "Göteborg fucked the cover. Too much history, not enough quality."
+        },
+        {
+          "fras": "IFK. Played like Adde swings — short, weak, disappointing as fuck."
+        },
+        {
+          "fras": "IFK Göteborg. People's club just cost us real money. Again."
+        }
+      ]
     }
   },
   "kickoff": {
@@ -438,6 +675,96 @@
       {
         "fras": "Injury time equalizer. We had the cover for 93 minutes. 93. And then this.",
         "använd": null
+      },
+      {
+        "fras": "85th minute and they score. Of course the fucking book saves the knife for last. Cover destroyed."
+      },
+      {
+        "fras": "Stoppage time heartbreaker. Had the cover for 92 minutes. Then some cunt ruins everything."
+      },
+      {
+        "fras": "Injury time dagger. We were safe. Now we're fucked. The book always finds a way to screw the sharps."
+      },
+      {
+        "fras": "Final minutes. One goal. Units gone. I don't want to hear from any of you cunts right now."
+      },
+      {
+        "fras": "90th minute backdoor cover. We had it locked. Adde's already blaming his twins."
+      },
+      {
+        "fras": "Late goal against us. Classic. Syndicate just got robbed legally by the referee's watch."
+      },
+      {
+        "fras": "Added time equalizer. 93 minutes of good work undone in seconds. Fuck this sport."
+      },
+      {
+        "fras": "Stoppage time bullshit. Cover blown. Jimmy slept through the whole disaster."
+      },
+      {
+        "fras": "Injury time goal. We were winning the bet until the book decided to fuck us."
+      },
+      {
+        "fras": "Last minute knife. Had the cover forever. Then variance showed up with a smile."
+      },
+      {
+        "fras": "85th+ and they equalize. Adde's model didn't see this coming. Shocking."
+      },
+      {
+        "fras": "Final whistle bad beat. One goal in added time. The syndicate just paid the tax."
+      },
+      {
+        "fras": "Late collapse. Cover gone in the worst possible way. Adde can explain this to Jocke."
+      },
+      {
+        "fras": "Stoppage time fuckery. We had it. Then the pitch betrayed us like Jimmy betrays effort."
+      },
+      {
+        "fras": "Injury time special. Units torched. The book smiles while we reload with rage."
+      },
+      {
+        "fras": "90th minute goal. Perfectly timed to destroy our cover. Fuck you, football."
+      },
+      {
+        "fras": "Added time dagger straight to the heart. Had the side until the end. Painful."
+      },
+      {
+        "fras": "Last gasp bad beat. Cover was safe for so long. Then reality fucked us."
+      },
+      {
+        "fras": "Final minutes heartbreak. One goal and everything changes. Adde's fault somehow."
+      },
+      {
+        "fras": "Stoppage time robbery. We were comfortable. Now we're pissed. Typical."
+      },
+      {
+        "fras": "Injury time goal against the run. Our cover just died. Syndicate mourning."
+      },
+      {
+        "fras": "85th minute and boom. Backdoor cover complete. The book wins again."
+      },
+      {
+        "fras": "Late goal special. Had it locked. Jimmy probably missed it while drawing in Paint."
+      },
+      {
+        "fras": "Added time betrayal. Cover destroyed. Adde and the twins can go play golf now."
+      },
+      {
+        "fras": "Final whistle nightmare. One late strike and units evaporated. Fuck."
+      },
+      {
+        "fras": "Stoppage time special. We had the lead on the bet. Then they scored. Brutal."
+      },
+      {
+        "fras": "Injury time equalizer. 93 minutes wasted. The syndicate just got backdoored hard."
+      },
+      {
+        "fras": "Last minute fuck you from the pitch. Cover gone. Reload with anger."
+      },
+      {
+        "fras": "90th+ goal. Perfect bad beat. Adde's black hole claims another card."
+      },
+      {
+        "fras": "Added time dagger. We were right until we weren't. The book laughs last."
       }
     ],
     "röd_kort_mot_oss": [
@@ -468,6 +795,586 @@
       {
         "fras": "Second half. They need to convert now. The sharp money says they will. I'm choosing to believe the sharp money.",
         "använd": null
+      }
+    ],
+    "för_oss": [
+      {
+        "fras": "We fucking covered. Sharp money steamed in late, the line moved our way, and the pitch delivered like a proper syndicate play. Units secured."
+      },
+      {
+        "fras": "Process executed perfectly. Model, steam, edge — all lined up. We hammered it and the book paid out. Next card."
+      },
+      {
+        "fras": "Covered clean. Public was all over the other side like idiots. Fade the squares, collect the green. Standard."
+      },
+      {
+        "fras": "xG backed us hard, sharp action confirmed it, final whistle sealed the deal. Syndicate eats tonight."
+      },
+      {
+        "fras": "Found the soft spot in the line again. Market inefficiency exploited. Another unit in the bank, boys."
+      },
+      {
+        "fras": "Right side of variance for once. Feels like the old days when the book still feared sharp money."
+      },
+      {
+        "fras": "Lukas pointed the direction, we loaded the fuck up. Pitch confirmed what we knew. Clean cover."
+      },
+      {
+        "fras": "Public faded, sharps loaded, reality followed the money. Beautiful fucking work, syndicate."
+      },
+      {
+        "fras": "Saw the edge where the book was sleeping. Smashed it. Covered with room. On to the next."
+      },
+      {
+        "fras": "Syndicate strikes again. Fade public opinion, trust the numbers. Scoreboard agrees — we eat."
+      },
+      {
+        "fras": "Nailed the side. CLV positive as hell. The book just handed us free money on this one."
+      },
+      {
+        "fras": "We were live all game. Sharp read from the start. Covered and cashed. Feels good."
+      },
+      {
+        "fras": "The discrepancy was obvious. We took it, they paid it. Another winning ticket punched."
+      },
+      {
+        "fras": "Ignored the noise, trusted the model. Covered comfortably. This is how we do it."
+      },
+      {
+        "fras": "Public money chased the wrong side. We faded them hard and printed. Classic edge play."
+      },
+      {
+        "fras": "Steam moved our way all week. We rode it, they covered. Positive fucking CLV."
+      },
+      {
+        "fras": "Process over emotion. Numbers didn't lie tonight. Syndicate bankroll growing."
+      },
+      {
+        "fras": "Found value where the squares saw none. Hammered the line. Covered and celebrated."
+      },
+      {
+        "fras": "Right team, right spot, right result. We called it early. Units in the account."
+      },
+      {
+        "fras": "The syndicate read the market better than the book. Covered clean. Reload ready."
+      },
+      {
+        "fras": "Sharp action heavy on our side. We followed, the pitch delivered. Green night."
+      },
+      {
+        "fras": "Ignored Adde's bullshit model and went with the real edge. Covered perfectly."
+      },
+      {
+        "fras": "Public was loaded the wrong way. We took the contrarian play and cashed big."
+      },
+      {
+        "fras": "Model screamed value. We listened. Covered. Simple as that, boys."
+      },
+      {
+        "fras": "Line was soft, we exploited it. Cover locked. Jimmy can wake up now."
+      },
+      {
+        "fras": "Fade the hype, trust the process. Delivered exactly as planned. Units secured."
+      },
+      {
+        "fras": "Syndicate found the inefficiency again. Book paid the tax. We move."
+      },
+      {
+        "fras": "Right side from kickoff. Never in doubt. Clean cover, fat payout."
+      },
+      {
+        "fras": "Sharp money was with us. We trusted it. Pitch confirmed. We eat."
+      },
+      {
+        "fras": "Public opinion wrong again. We faded them and collected. Standard procedure."
+      },
+      {
+        "fras": "Edge was clear as day. We loaded up. Covered without breaking a sweat."
+      },
+      {
+        "fras": "Model and steam agreed. We didn't overthink. Printed money tonight."
+      },
+      {
+        "fras": "Book mispriced it. Syndicate corrected the market. Cover cashed."
+      },
+      {
+        "fras": "Contrarian play paid off huge. Public lost, we won. Beautiful."
+      },
+      {
+        "fras": "Process delivered. No drama, just units. The way the syndicate likes it."
+      },
+      {
+        "fras": "Saw through the noise. Took the right side. Covered and moved on."
+      },
+      {
+        "fras": "CLV in our favor from the jump. Hammered it. Green result."
+      },
+      {
+        "fras": "Ignored the squares. Trusted the sharps. Pitch backed us up."
+      },
+      {
+        "fras": "Value bet cashed. Syndicate edge exploited once more. Next."
+      },
+      {
+        "fras": "Right read, right load, right cover. This is syndicate football."
+      }
+    ],
+    "mot_oss": [
+      {
+        "fras": "Are you fucking kidding me? We had this locked. One late bullshit goal and the cover is gone."
+      },
+      {
+        "fras": "Wrong side of sharp money. Paid the fucking price. Adde's model strikes again, the black hole."
+      },
+      {
+        "fras": "Cover blown. Public got lucky, we got screwed by variance. The book is laughing at us."
+      },
+      {
+        "fras": "Should've faded Adde harder. Listened to his shit and lost the units. Typical."
+      },
+      {
+        "fras": "The pitch decided to punish us tonight. Wrong read, wrong side. Simple as that, fuck."
+      },
+      {
+        "fras": "Market was efficient for once and we were on the wrong end. Rare but it hurts like hell."
+      },
+      {
+        "fras": "Jimmy called it right by accident again. Still lost the cover. Useless as his Paint designs."
+      },
+      {
+        "fras": "Bet the process. Process fucked us raw. Logging this disaster under Adde's name."
+      },
+      {
+        "fras": "Another one that slipped away. Book smiles, syndicate reloads with middle fingers up."
+      },
+      {
+        "fras": "Wrong side of a coin flip that felt nailed on. Variance is a cruel fucking bitch."
+      },
+      {
+        "fras": "Adde and his twins cooked up another loser. The black hole just swallowed our bankroll."
+      },
+      {
+        "fras": "We faded the wrong way. Expensive lesson. Jimmy's probably asleep through the pain."
+      },
+      {
+        "fras": "Cover destroyed in the worst way. Public squares win one. Makes me sick."
+      },
+      {
+        "fras": "Should've known better than to trust Adde's golf-inspired picks. Short and weak."
+      },
+      {
+        "fras": "The syndicate just got backdoored hard. Late goal fucked everything. Fuck this."
+      },
+      {
+        "fras": "Wrong team, wrong spot, brutal result. Adde can explain this one to his twins."
+      },
+      {
+        "fras": "Jimmy's wife carried more today than this fucking syndicate. Lost the cover again."
+      },
+      {
+        "fras": "Process betrayed us. Sharp money laughed. Units gone. Reload and hunt tomorrow."
+      },
+      {
+        "fras": "Adde's system infected the whole card. Everything turning to shit around him."
+      },
+      {
+        "fras": "We were live until the end. Then reality fucked us. Classic bad beat material."
+      },
+      {
+        "fras": "Public was right for once. We faded them and paid. Annoying as Jimmy's golf swing."
+      },
+      {
+        "fras": "Cover evaporated. One moment of madness and our edge disappeared. Fuck."
+      },
+      {
+        "fras": "Listened to the wrong voice. Adde's again. The black hole claims another victim."
+      },
+      {
+        "fras": "Should've been an easy cover. Instead variance decided to shit on us."
+      },
+      {
+        "fras": "Jimmy picked this by accident and we still lost. His defective copy syndrome strikes."
+      },
+      {
+        "fras": "The book got one right against us. Feels personal. Adde owes us drinks."
+      },
+      {
+        "fras": "Wrong side all the way. Sharp money fucked us. Expensive night for the syndicate."
+      },
+      {
+        "fras": "Had the right idea until the pitch laughed in our face. Units torched."
+      },
+      {
+        "fras": "Adde's twins probably helped with this pick. Explains why it's complete garbage."
+      },
+      {
+        "fras": "Cover gone in brutal fashion. The syndicate just took a proper beating."
+      },
+      {
+        "fras": "We bet like pros. Got treated like squares. Fuck this sport sometimes."
+      },
+      {
+        "fras": "Late collapse. Our lead turned to dust. Adde can cry about it on the golf course."
+      },
+      {
+        "fras": "Jimmy was snoring while we lost the units. Typical. His brother Jocke would've won."
+      },
+      {
+        "fras": "The black hole opened wide tonight. Adde sucked in all our profit."
+      },
+      {
+        "fras": "Misread the market completely. Paid dearly. Syndicate ego check issued."
+      },
+      {
+        "fras": "Public hit, we missed. Makes my blood boil. Adde's fault as usual."
+      },
+      {
+        "fras": "Cover slipped through our fingers. One goal and everything changed. Fuck."
+      },
+      {
+        "fras": "Wrong side of variance again. Feels like the book has our number tonight."
+      },
+      {
+        "fras": "Adde recommended it. Of course it failed. The twins can console him with bad golf stories."
+      },
+      {
+        "fras": "We had the edge until we didn't. Brutal. Jimmy's Paint career is more consistent."
+      }
+    ],
+    "tight_lead": [
+      {
+        "fras": "One goal up. One. Don't you fucking dare score now. NOT NOW, you bastards."
+      },
+      {
+        "fras": "We're right. Barely. Like Adde's golf swing — ugly as hell but technically still in play."
+      },
+      {
+        "fras": "Hold the fucking line. One more goal and Jimmy's wife has done more work than this entire syndicate today."
+      },
+      {
+        "fras": "Tight as fuck. Up by exactly one and my asshole is clenched tighter than Jimmy's Paint files."
+      },
+      {
+        "fras": "One-goal margin. We're covering but it feels like we're one cross away from disaster. Stay calm, cunts."
+      },
+      {
+        "fras": "Narrow lead, massive fucking tension. We've got the side but Adde is already sweating like it's the 18th hole."
+      },
+      {
+        "fras": "Up by one and every tackle feels like a heart attack. Right side... for the moment. Don't fuck this."
+      },
+      {
+        "fras": "Barely covering. This is sharp money sweating bullets. One slip and the twins start roasting us."
+      },
+      {
+        "fras": "The lead is thin as Adde's hairline. We've got the cover by a whisker and I'm acting cocky anyway."
+      },
+      {
+        "fras": "One goal separates us from glory or pain. Hold this shit. Jimmy, wake the fuck up."
+      },
+      {
+        "fras": "Tight lead. Arrogant enough to talk shit, nervous enough to check the clock every ten seconds."
+      },
+      {
+        "fras": "Up by one. Feels like Adde's driving range — short, weak, but somehow still alive."
+      },
+      {
+        "fras": "One-goal cushion and the entire syndicate is on edge. Don't let these cunts equalize."
+      },
+      {
+        "fras": "We're right but hanging by a thread. Like Jimmy trying to finish a graphic — sloppy but somehow holding."
+      },
+      {
+        "fras": "Narrow as fuck. Right side, but one mistake and Adde's black hole opens up again."
+      },
+      {
+        "fras": "One goal up. Breathe wrong and we lose the cover. This is pure torture, boys."
+      },
+      {
+        "fras": "Tight lead, big balls. Acting like we already cashed while quietly praying."
+      },
+      {
+        "fras": "Up by exactly one. Jocke would've covered by three. Jimmy's defective copy strikes again."
+      },
+      {
+        "fras": "The margin is razor thin. We've got it but the pitch still has time to fuck us raw."
+      },
+      {
+        "fras": "One-goal lead and I'm dry as Adde's golf game — surviving but not pretty."
+      },
+      {
+        "fras": "Holding on by one. Right side, wrong nerves. Adde, shut up about your swing."
+      },
+      {
+        "fras": "Barely in front. This cover is more fragile than Jimmy's marriage excuses."
+      },
+      {
+        "fras": "One goal margin. Arrogant optimism engaged. But fuck, one slip and we're done."
+      },
+      {
+        "fras": "Tight as a drum. We've got the side but every shot makes me want to punch Adde."
+      },
+      {
+        "fras": "Up by one and sweating like the twins after a bad round. Hold this fucking lead."
+      },
+      {
+        "fras": "Narrow cover. Right for now. Jimmy's asleep — probably dreaming of his brother's better life."
+      },
+      {
+        "fras": "One-goal cushion in a knife fight. We're winning but it doesn't feel safe at all."
+      },
+      {
+        "fras": "The lead is slim. Like Adde's driving distance. Ugly but we're still ahead."
+      },
+      {
+        "fras": "Tight lead. Talking shit while my heart rate is through the roof. Classic Bud."
+      },
+      {
+        "fras": "Up by one. Don't breathe. One goal and the syndicate turns into a crying club."
+      },
+      {
+        "fras": "Barely covering. This is what happens when you trust the process but the finishing is shit."
+      },
+      {
+        "fras": "One-goal margin and pure arrogance on display. Inside I'm dying a little."
+      },
+      {
+        "fras": "Holding tight. Right side, high blood pressure. Adde's twins would fold here."
+      },
+      {
+        "fras": "Narrow as fuck. We've got it but the tension is thicker than Jimmy after Christmas."
+      },
+      {
+        "fras": "One goal up. Feels like Adde's putt — short, shaky, but somehow dropping."
+      },
+      {
+        "fras": "Tight lead. Acting cocky while quietly begging the ref to blow the whistle."
+      },
+      {
+        "fras": "Up by exactly one. Jimmy's wife has more stamina than this defense right now."
+      },
+      {
+        "fras": "The cover is on life support. Right side for now. Don't let it flatline."
+      },
+      {
+        "fras": "One-goal lead. Dryg as hell on the outside, nervous wreck inside. Syndicate standard."
+      },
+      {
+        "fras": "Barely ahead. Like Jimmy's career — hanging in there by pure luck and bad decisions."
+      }
+    ],
+    "comfortable": [
+      {
+        "fras": "TWO GOAL LEAD, YOU FUCKS! Fuck you Adde, fuck your model, fuck your shitty golf swing. WE EAT TONIGHT!"
+      },
+      {
+        "fras": "Two goals up and I'm losing my fucking mind. Even the twins couldn't ruin this one with their terrible advice."
+      },
+      {
+        "fras": "Jimmy's asleep on the couch, Adde's crying in the corner, and we're two goals comfortable. This is the fucking life."
+      },
+      {
+        "fras": "Multi-goal cushion, baby! The book is bleeding out and the syndicate is laughing all the way to the bank."
+      },
+      {
+        "fras": "Comfortable as hell. Up big and printing money. Adde can take his black hole somewhere else."
+      },
+      {
+        "fras": "Two-plus goal lead and the energy is manic. This is peak syndicate. The book owes us steak dinner."
+      },
+      {
+        "fras": "We're smoking these cunts. Two goals clear and the cover is locked tighter than Jimmy's useless Paint files."
+      },
+      {
+        "fras": "Holy shit this lead is fat. Even the public might accidentally win with us tonight. Skogstokig mode activated."
+      },
+      {
+        "fras": "Comfortable lead, full arrogance. The kind where I start roasting Adde's short-game mid-match."
+      },
+      {
+        "fras": "Cruising hard. Two goal advantage and units raining. Jimmy's wife is doing all the real work at home anyway."
+      },
+      {
+        "fras": "This is the dream, boys. Big fat lead, right side, payout incoming. Adde and the twins can fuck off."
+      },
+      {
+        "fras": "Absolutely comfortable. The cover is so safe I could let Jimmy pick the next leg and still cash."
+      },
+      {
+        "fras": "Two goals up and feeling like a Wall Street god. Adde's golf swing looks better than their attack right now."
+      },
+      {
+        "fras": "Manic energy engaged. We're up big and the syndicate is unstoppable. Jocke wishes he was here."
+      },
+      {
+        "fras": "Fat lead. The book is getting fucked raw. Even Jimmy's defective copy couldn't lose this one."
+      },
+      {
+        "fras": "Two goal cushion and I'm talking pure shit. Adde, go practice your slice instead."
+      },
+      {
+        "fras": "Comfortable doesn't even describe it. This is domination. The twins can cry about their bad rounds later."
+      },
+      {
+        "fras": "We're up multiple and laughing. Jimmy's snoring through a winner. Perfect syndicate evening."
+      },
+      {
+        "fras": "Big lead, bigger ego. The cover is printing itself. Fuck the variance, we own this."
+      },
+      {
+        "fras": "Two goals clear and skogstokig. Adde's model can suck it. This is how winners do it."
+      },
+      {
+        "fras": "Lead so comfortable I could nap like Jimmy. Syndicate eating good tonight, boys."
+      },
+      {
+        "fras": "Multi-goal margin and pure euphoria. The book just got robbed in slow motion."
+      },
+      {
+        "fras": "We're cruising and roasting. Adde's swing, Jimmy's Paint job, the twins' advice — all trash compared to this."
+      },
+      {
+        "fras": "Fat fucking lead. This is what winning looks like. Even Jocke would be proud... marginally."
+      },
+      {
+        "fras": "Two up and untouchable. The syndicate is in god mode. Adde can update his losing spreadsheet later."
+      },
+      {
+        "fras": "Comfortable lead, arrogant as fuck. The kind that makes the public look stupid."
+      },
+      {
+        "fras": "Big margin, big energy. Jimmy's wife raised the kids better than Adde raises his bets."
+      },
+      {
+        "fras": "We're smoking them and celebrating early. This cover is locked. Twins, take notes."
+      },
+      {
+        "fras": "Two goal lead and manic laughter. The black hole is closed for business tonight."
+      },
+      {
+        "fras": "Absolutely dominating. Lead so safe even Jimmy couldn't fuck it up with his graphics."
+      },
+      {
+        "fras": "Cushion is massive. Feeling like a hedge fund manager on a green day. Syndicate prints."
+      },
+      {
+        "fras": "Two up and talking endless shit. Adde, your golf game has more holes than their defense."
+      },
+      {
+        "fras": "Comfortable win loading. The book is hurting and we're laughing. Peak life."
+      },
+      {
+        "fras": "Fat lead, zero stress. Jimmy asleep, Adde defeated, syndicate victorious. Beautiful."
+      },
+      {
+        "fras": "Multiple goals clear and I'm unhinged. This is better than watching Jocke outperform Jimmy."
+      },
+      {
+        "fras": "Lead so big I can relax. The twins couldn't ruin it even if they tried their worst golf tips."
+      },
+      {
+        "fras": "We're up big and the arrogance is flowing. Fuck the underdogs, we own the spread."
+      },
+      {
+        "fras": "Two goal cushion and pure mania. Adde can go cry on the driving range."
+      },
+      {
+        "fras": "Comfortable as a Sunday morning. Syndicate eating, book paying. Jimmy, wake up and celebrate."
+      },
+      {
+        "fras": "Big fat lead and we're roasting everyone. This is syndicate football at its finest."
+      }
+    ],
+    "kvittering": [
+      {
+        "fras": "And just like that it's fucking level. Our lead vanished in seconds. Thanks for the false hope, cunts."
+      },
+      {
+        "fras": "Equalizer. Cover gone. Momentum shifted and our units went with it. Pure pain."
+      },
+      {
+        "fras": "They leveled it. We had the right side until they decided to fuck us. Typical football."
+      },
+      {
+        "fras": "Knotted up again. Syndicate cover took a bullet. Reload and pretend it didn't hurt."
+      },
+      {
+        "fras": "Equalizer right when we were comfortable. The universe hates this syndicate specifically."
+      },
+      {
+        "fras": "They scored and it's all square. Our edge disappeared faster than Adde's golf balls."
+      },
+      {
+        "fras": "Kvittering. Cover destroyed. Jimmy slept through the collapse like usual."
+      },
+      {
+        "fras": "Level again. The lead evaporated. Adde's already updating his losing model."
+      },
+      {
+        "fras": "They equalized. Units gone. The pitch betrayed us at the worst moment."
+      },
+      {
+        "fras": "Tied up. Our comfortable lead just got fucked. Thanks, football."
+      },
+      {
+        "fras": "Equalizer out of nowhere. Cover blown. Adde and the twins can celebrate their failure."
+      },
+      {
+        "fras": "It's level. Momentum killed. Syndicate just got punched in the gut."
+      },
+      {
+        "fras": "They leveled the score. Right side turned wrong in seconds. Brutal."
+      },
+      {
+        "fras": "Kvittering special. Our margin gone. Jimmy's wife has seen better comebacks."
+      },
+      {
+        "fras": "Equalized. The dream died. Now we're back to square one with less money."
+      },
+      {
+        "fras": "They scored and it's tied. Cover toast. Adde's black hole opening wide."
+      },
+      {
+        "fras": "Level again. False hope crushed. The syndicate takes another L."
+      },
+      {
+        "fras": "Equalizer at the worst time. Units evaporating. Fuck this."
+      },
+      {
+        "fras": "It's knotted. Our lead fucked off. Jimmy probably missed it entirely."
+      },
+      {
+        "fras": "They leveled it. Perfect timing to ruin the cover. Typical."
+      },
+      {
+        "fras": "Kvittering. Everything changed in a flash. Adde can blame his swing."
+      },
+      {
+        "fras": "Tied up suddenly. Comfortable no more. Syndicate rage loading."
+      },
+      {
+        "fras": "Equalizer. The pitch said 'not today'. Our cover agrees."
+      },
+      {
+        "fras": "They made it level. Lead gone. Jocke would've seen that coming."
+      },
+      {
+        "fras": "It's square again. False sense of security destroyed. Pain."
+      },
+      {
+        "fras": "Equalized right on cue. Cover dead. Adde's twins nodding in agreement."
+      },
+      {
+        "fras": "Level. Momentum shifted hard. Units with it. Fuck."
+      },
+      {
+        "fras": "They scored the equalizer. Dream over. Syndicate reloads angry."
+      },
+      {
+        "fras": "Kvittering at the death. Our side betrayed. Classic bad beat setup."
+      },
+      {
+        "fras": "Tied again. The lead disappeared like Jimmy's motivation. Gone."
       }
     ]
   },

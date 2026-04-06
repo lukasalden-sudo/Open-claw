@@ -1,32 +1,32 @@
 {
   "produkt": "europatipset",
-  "omgang": "Europatipset v 13, stänger 2026-03-29 14:59",
-  "spelstopp": "2026-03-29T14:59:00+02:00",
-  "omsattning": "226398,00",
+  "omgang": "Europatipset v 14, stänger 2026-04-05 14:59",
+  "spelstopp": "2026-04-05T14:59:00+02:00",
+  "omsattning": "66474,00",
   "jackpot": null,
-  "hamtad": "2026-03-27T20:02:41.548Z",
+  "hamtad": "2026-04-01T12:00:00.658975",
   "matcher": [
     {
-      "fixture_id": 83865,
+      "fixture_id": 84828,
       "match_nummer": 1,
-      "hemma": "Colombia",
-      "borta": "Frankrike",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-29T21:00:00+02:00",
+      "hemma": "West Ham",
+      "borta": "Leeds",
+      "liga": "FA Cup",
+      "starttid": "2026-04-05T17:30:00+02:00",
       "odds": {
-        "one": "4,60",
-        "x": "4,10",
-        "two": "1,74"
+        "one": "2,50",
+        "x": "3,65",
+        "two": "2,85"
       },
       "startodds": {
-        "one": "4,80",
-        "x": "4,20",
-        "two": "1,70"
+        "one": "2,50",
+        "x": "3,65",
+        "two": "2,85"
       },
       "streckning": {
-        "one": "15",
-        "x": "22",
-        "two": "63"
+        "one": "48",
+        "x": "27",
+        "two": "25"
       },
       "tio_tidningar": {
         "one": null,
@@ -37,326 +37,26 @@
       "gardering": []
     },
     {
-      "fixture_id": 83874,
+      "fixture_id": 84831,
       "match_nummer": 2,
-      "hemma": "Litauen",
-      "borta": "Georgien",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-29T15:00:00+02:00",
+      "hemma": "Inter",
+      "borta": "Roma",
+      "liga": "Serie A",
+      "starttid": "2026-04-05T20:45:00+02:00",
       "odds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "startodds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "streckning": {
-        "one": "25",
-        "x": "29",
-        "two": "46"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83868,
-      "match_nummer": 3,
-      "hemma": "Djurgården",
-      "borta": "Växj��",
-      "liga": "DamAllsvenskan",
-      "starttid": "2026-03-29T15:00:00+02:00",
-      "odds": {
-        "one": "1,56",
-        "x": "4,00",
-        "two": "4,60"
-      },
-      "startodds": {
-        "one": "1,56",
-        "x": "4,00",
-        "two": "4,60"
-      },
-      "streckning": {
-        "one": "80",
-        "x": "14",
-        "two": "6"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83871,
-      "match_nummer": 4,
-      "hemma": "Hammarby",
-      "borta": "Rosengård",
-      "liga": "DamAllsvenskan",
-      "starttid": "2026-03-29T16:00:00+02:00",
-      "odds": {
-        "one": "1,43",
-        "x": "4,30",
-        "two": "5,75"
-      },
-      "startodds": {
-        "one": "1,43",
-        "x": "4,30",
-        "two": "5,75"
-      },
-      "streckning": {
-        "one": "81",
-        "x": "12",
-        "two": "7"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83877,
-      "match_nummer": 5,
-      "hemma": "Cultural Leonesa",
-      "borta": "FC Andorra",
-      "liga": "La Liga 2",
-      "starttid": "2026-03-29T16:15:00+02:00",
-      "odds": {
-        "one": "2,33",
-        "x": "3,40",
-        "two": "2,95"
-      },
-      "startodds": {
-        "one": "2,38",
-        "x": "3,30",
-        "two": "2,90"
-      },
-      "streckning": {
-        "one": "33",
-        "x": "32",
-        "two": "35"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83876,
-      "match_nummer": 6,
-      "hemma": "Real Zaragoza",
-      "borta": "Racing Santander",
-      "liga": "La Liga 2",
-      "starttid": "2026-03-29T18:30:00+02:00",
-      "odds": {
-        "one": "2,80",
-        "x": "3,35",
-        "two": "2,45"
-      },
-      "startodds": {
-        "one": "2,80",
-        "x": "3,35",
-        "two": "2,45"
-      },
-      "streckning": {
-        "one": "33",
-        "x": "24",
-        "two": "43"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83867,
-      "match_nummer": 7,
-      "hemma": "Almería",
-      "borta": "Real Sociedad B",
-      "liga": "La Liga 2",
-      "starttid": "2026-03-29T21:00:00+02:00",
-      "odds": {
-        "one": "1,61",
+        "one": "1,70",
         "x": "3,95",
-        "two": "5,40"
+        "two": "5,30"
       },
       "startodds": {
-        "one": "1,61",
+        "one": "1,70",
         "x": "3,95",
-        "two": "5,40"
+        "two": "5,30"
       },
       "streckning": {
-        "one": "73",
-        "x": "16",
-        "two": "11"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83873,
-      "match_nummer": 8,
-      "hemma": "Paranaense",
-      "borta": "Botafogo RJ",
-      "liga": "Brasileiro Serie A",
-      "starttid": "2026-03-30T00:30:00+02:00",
-      "odds": {
-        "one": "2,04",
-        "x": "3,40",
-        "two": "4,10"
-      },
-      "startodds": {
-        "one": "2,00",
-        "x": "3,60",
-        "two": "4,00"
-      },
-      "streckning": {
-        "one": "53",
-        "x": "30",
-        "two": "17"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 83880,
-      "match_nummer": 9,
-      "hemma": "Kap Verde",
-      "borta": "Finland",
-      "liga": "FIFA Series",
-      "starttid": "2026-03-30T05:00:00+02:00",
-      "odds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "startodds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "streckning": {
-        "one": "32",
-        "x": "26",
-        "two": "42"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 84305,
-      "match_nummer": 10,
-      "hemma": "Nya Zeeland",
-      "borta": "Chile",
-      "liga": "FIFA Series",
-      "starttid": "2026-03-30T08:15:00+02:00",
-      "odds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "startodds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "streckning": {
-        "one": "15",
-        "x": "20",
-        "two": "65"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 84291,
-      "match_nummer": 11,
-      "hemma": "Trinidad och Tobago",
-      "borta": "Gabon",
-      "liga": "FIFA Series",
-      "starttid": "2026-03-30T12:00:00+02:00",
-      "odds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "startodds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "streckning": {
-        "one": "52",
-        "x": "31",
-        "two": "17"
-      },
-      "tio_tidningar": {
-        "one": null,
-        "x": null,
-        "two": null
-      },
-      "val": null,
-      "gardering": []
-    },
-    {
-      "fixture_id": 84290,
-      "match_nummer": 12,
-      "hemma": "Uzbekistan",
-      "borta": "Venezuela",
-      "liga": "FIFA Series",
-      "starttid": "2026-03-30T16:00:00+02:00",
-      "odds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "startodds": {
-        "one": "0",
-        "x": "0",
-        "two": "0"
-      },
-      "streckning": {
-        "one": "18",
+        "one": "64",
         "x": "23",
-        "two": "59"
+        "two": "13"
       },
       "tio_tidningar": {
         "one": null,
@@ -367,26 +67,326 @@
       "gardering": []
     },
     {
-      "fixture_id": 83878,
-      "match_nummer": 13,
-      "hemma": "Tyskland",
-      "borta": "Ghana",
-      "liga": "Internationella vänskapsmatcher",
-      "starttid": "2026-03-30T20:45:00+02:00",
+      "fixture_id": 84832,
+      "match_nummer": 3,
+      "hemma": "Cremonese",
+      "borta": "Bologna",
+      "liga": "Serie A",
+      "starttid": "2026-04-05T15:00:00+02:00",
       "odds": {
-        "one": "1,28",
-        "x": "6,40",
-        "two": "10,50"
+        "one": "3,75",
+        "x": "3,40",
+        "two": "2,12"
       },
       "startodds": {
-        "one": "1,29",
-        "x": "6,10",
-        "two": "10,00"
+        "one": "3,75",
+        "x": "3,40",
+        "two": "2,12"
       },
       "streckning": {
-        "one": "83",
-        "x": "11",
-        "two": "6"
+        "one": "17",
+        "x": "28",
+        "two": "55"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84833,
+      "match_nummer": 4,
+      "hemma": "Pisa",
+      "borta": "Torino",
+      "liga": "Serie A",
+      "starttid": "2026-04-05T18:00:00+02:00",
+      "odds": {
+        "one": "3,15",
+        "x": "2,95",
+        "two": "2,63"
+      },
+      "startodds": {
+        "one": "3,15",
+        "x": "2,95",
+        "two": "2,63"
+      },
+      "streckning": {
+        "one": "19",
+        "x": "28",
+        "two": "53"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84631,
+      "match_nummer": 5,
+      "hemma": "Örgryte",
+      "borta": "Malmö",
+      "liga": "Allsvenskan",
+      "starttid": "2026-04-05T16:30:00+02:00",
+      "odds": {
+        "one": "5,40",
+        "x": "4,20",
+        "two": "1,57"
+      },
+      "startodds": {
+        "one": "5,40",
+        "x": "4,20",
+        "two": "1,57"
+      },
+      "streckning": {
+        "one": "14",
+        "x": "19",
+        "two": "67"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84836,
+      "match_nummer": 6,
+      "hemma": "Valencia",
+      "borta": "Celta de Vigo",
+      "liga": "La Liga",
+      "starttid": "2026-04-05T16:15:00+02:00",
+      "odds": {
+        "one": "2,40",
+        "x": "3,45",
+        "two": "3,05"
+      },
+      "startodds": {
+        "one": "2,40",
+        "x": "3,45",
+        "two": "3,05"
+      },
+      "streckning": {
+        "one": "48",
+        "x": "26",
+        "two": "26"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84835,
+      "match_nummer": 7,
+      "hemma": "Real Oviedo",
+      "borta": "Sevilla",
+      "liga": "La Liga",
+      "starttid": "2026-04-05T18:30:00+02:00",
+      "odds": {
+        "one": "2,85",
+        "x": "3,15",
+        "two": "2,75"
+      },
+      "startodds": {
+        "one": "2,85",
+        "x": "3,15",
+        "two": "2,75"
+      },
+      "streckning": {
+        "one": "20",
+        "x": "27",
+        "two": "53"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84117,
+      "match_nummer": 8,
+      "hemma": "Alavés",
+      "borta": "Osasuna",
+      "liga": "La Liga",
+      "starttid": "2026-04-05T21:00:00+02:00",
+      "odds": {
+        "one": "2,55",
+        "x": "3,20",
+        "two": "3,15"
+      },
+      "startodds": {
+        "one": "2,55",
+        "x": "3,20",
+        "two": "3,15"
+      },
+      "streckning": {
+        "one": "49",
+        "x": "26",
+        "two": "25"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84837,
+      "match_nummer": 9,
+      "hemma": "Frankfurt",
+      "borta": "Köln",
+      "liga": "Bundesliga",
+      "starttid": "2026-04-05T17:30:00+02:00",
+      "odds": {
+        "one": "2,20",
+        "x": "3,70",
+        "two": "3,30"
+      },
+      "startodds": {
+        "one": "2,20",
+        "x": "3,70",
+        "two": "3,30"
+      },
+      "streckning": {
+        "one": "74",
+        "x": "14",
+        "two": "12"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84838,
+      "match_nummer": 10,
+      "hemma": "Union Berlin",
+      "borta": "St. Pauli",
+      "liga": "Bundesliga",
+      "starttid": "2026-04-05T15:30:00+02:00",
+      "odds": {
+        "one": "2,12",
+        "x": "3,35",
+        "two": "3,90"
+      },
+      "startodds": {
+        "one": "2,12",
+        "x": "3,35",
+        "two": "3,90"
+      },
+      "streckning": {
+        "one": "68",
+        "x": "17",
+        "two": "15"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84845,
+      "match_nummer": 11,
+      "hemma": "Monaco",
+      "borta": "Marseille",
+      "liga": "Ligue 1",
+      "starttid": "2026-04-05T20:45:00+02:00",
+      "odds": {
+        "one": "2,28",
+        "x": "3,70",
+        "two": "3,05"
+      },
+      "startodds": {
+        "one": "2,28",
+        "x": "3,70",
+        "two": "3,05"
+      },
+      "streckning": {
+        "one": "48",
+        "x": "26",
+        "two": "26"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84841,
+      "match_nummer": 12,
+      "hemma": "Angers",
+      "borta": "Lyon",
+      "liga": "Ligue 1",
+      "starttid": "2026-04-05T15:00:00+02:00",
+      "odds": {
+        "one": "5,00",
+        "x": "3,60",
+        "two": "1,79"
+      },
+      "startodds": {
+        "one": "5,00",
+        "x": "3,60",
+        "two": "1,79"
+      },
+      "streckning": {
+        "one": "9",
+        "x": "15",
+        "two": "76"
+      },
+      "tio_tidningar": {
+        "one": null,
+        "x": null,
+        "two": null
+      },
+      "val": null,
+      "gardering": []
+    },
+    {
+      "fixture_id": 84872,
+      "match_nummer": 13,
+      "hemma": "Fenerbahçe",
+      "borta": "Besiktas",
+      "liga": "Super Lig",
+      "starttid": "2026-04-05T19:00:00+02:00",
+      "odds": {
+        "one": "1,90",
+        "x": "3,80",
+        "two": "3,75"
+      },
+      "startodds": {
+        "one": "1,90",
+        "x": "3,70",
+        "two": "3,75"
+      },
+      "streckning": {
+        "one": "60",
+        "x": "25",
+        "two": "15"
       },
       "tio_tidningar": {
         "one": null,

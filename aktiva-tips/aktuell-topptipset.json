@@ -1,0 +1,194 @@
+{
+  "spel": "topptipset",
+  "omgang": "4053",
+  "stanger": "2026-04-03T20:44:00+02:00",
+  "matcher": [
+    {
+      "nr": 1,
+      "hemma": "Coventry",
+      "borta": "Derby",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "1.70",
+        "x": "3.95",
+        "two": "4.90"
+      },
+      "tid": "21:00",
+      "fixture_id": 1387024,
+      "api_home": "Coventry",
+      "api_away": "Derby",
+      "match_confidence": 100,
+      "score": "3-2",
+      "status": "FT"
+    },
+    {
+      "nr": 2,
+      "hemma": "Rayo Vallecano",
+      "borta": "Elche",
+      "val": [
+        "1",
+        "X"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1.74",
+        "x": "3.85",
+        "two": "5.10"
+      },
+      "tid": "21:00",
+      "fixture_id": 1391115,
+      "api_home": "Rayo Vallecano",
+      "api_away": "Elche",
+      "match_confidence": 100,
+      "status": "FT",
+      "score": "1-0"
+    },
+    {
+      "nr": 3,
+      "hemma": "Paris Saint-Germain",
+      "borta": "Toulouse",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "1.28",
+        "x": "5.80",
+        "two": "12.00"
+      },
+      "tid": "20:45",
+      "fixture_id": 1387948,
+      "api_home": "Paris Saint Germain",
+      "api_away": "Toulouse",
+      "match_confidence": 100,
+      "score": "3-1",
+      "status": "FT"
+    },
+    {
+      "nr": 4,
+      "hemma": "Royal Antwerp",
+      "borta": "Genk",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "3.65",
+        "x": "3.40",
+        "two": "2.10"
+      },
+      "tid": "20:45",
+      "fixture_id": 1536936,
+      "api_home": "Antwerp",
+      "api_away": "Genk",
+      "match_confidence": 95,
+      "score": "1-2",
+      "status": "FT"
+    },
+    {
+      "nr": 5,
+      "hemma": "Sporting Lissabon",
+      "borta": "Santa Clara",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "1.26",
+        "x": "5.60",
+        "two": "11.50"
+      },
+      "tid": "21:30",
+      "fixture_id": 1396487,
+      "api_home": "Sporting CP",
+      "api_away": "Santa Clara",
+      "match_confidence": 85,
+      "score": "4-2",
+      "status": "FT"
+    },
+    {
+      "nr": 6,
+      "hemma": "Drogheda",
+      "borta": "Bohemians",
+      "val": [
+        "1",
+        "X",
+        "2"
+      ],
+      "typ": "helgardering",
+      "odds": {
+        "one": "3.90",
+        "x": "3.30",
+        "two": "1.88"
+      },
+      "tid": "20:45",
+      "fixture_id": 1492656,
+      "api_home": "Drogheda United",
+      "api_away": "Bohemians",
+      "match_confidence": 95,
+      "status": "FT",
+      "score": "0-0"
+    },
+    {
+      "nr": 7,
+      "hemma": "Shelbourne",
+      "borta": "Dundalk",
+      "val": [
+        "1",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "2.08",
+        "x": "3.15",
+        "two": "3.45"
+      },
+      "tid": "20:45",
+      "fixture_id": 1492658,
+      "api_home": "Shelbourne",
+      "api_away": "Dundalk",
+      "match_confidence": 100,
+      "score": "2-3",
+      "status": "FT"
+    },
+    {
+      "nr": 8,
+      "hemma": "Galway",
+      "borta": "Derry City",
+      "val": [
+        "X",
+        "2"
+      ],
+      "typ": "halvgardering",
+      "odds": {
+        "one": "3.20",
+        "x": "3.15",
+        "two": "2.16"
+      },
+      "tid": "21:00",
+      "fixture_id": 1492657,
+      "api_home": "Galway United",
+      "api_away": "Derry City",
+      "match_confidence": 95,
+      "score": "2-1",
+      "status": "FT"
+    }
+  ],
+  "payback": [
+    {
+      "number": "8",
+      "amount": "597",
+      "winners": 788
+    }
+  ]
+}

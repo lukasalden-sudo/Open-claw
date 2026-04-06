@@ -10,3 +10,76 @@ Traceback (most recent call last):
   File "/Users/lukas/Sportbot/hamta-topptipset.py", line 1, in <module>
     import requests
 ModuleNotFoundError: No module named 'requests'
+Traceback (most recent call last):
+  File "/Users/lukas/Sportbot/hamta-topptipset.py", line 1, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 3 omgang(ar)
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Omgang 1 skickad till Bud!
+Omgang 2 skickad till Bud!
+Omgang 3 skickad till Bud!
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 9 omgang(ar)
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Omgang 1 skickad till Bud!
+Omgang 2 skickad till Bud!
+Omgang 3 skickad till Bud!
+Omgang 4 skickad till Bud!
+Omgang 5 skickad till Bud!
+Omgang 6 skickad till Bud!
+Omgang 7 skickad till Bud!
+Omgang 8 skickad till Bud!
+Omgang 9 skickad till Bud!
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 8 omgang(ar)
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 8 omgångar hämtade (ingen Telegram-notis)
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Stryktipset...
+Stryktipset sparat: /Users/lukas/Sportbot/aktiva-tips/schema-stryktipset.json
+Hamtar Europatipset...
+Europatipset sparat: /Users/lukas/Sportbot/aktiva-tips/schema-europatipset.json
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 6 omgang(ar)
+Idag (2026-04-02): 2 av 6 omgångar
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 6 omgångar hämtade (ingen Telegram-notis)
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 13 omgang(ar)
+Idag (2026-04-03): 2 av 13 omgångar
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 13 omgångar hämtade (ingen Telegram-notis)
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 10 omgang(ar)
+Öppna idag (2026-04-04): 3 av 10 omgångar
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 10 omgångar hämtade (ingen Telegram-notis)
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 6 omgang(ar)
+Öppna idag (2026-04-05): 2 av 6 omgångar
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 6 omgångar hämtade (ingen Telegram-notis)
+/Users/lukas/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Hamtar Topptipset...
+Hittade 4 omgang(ar)
+Öppna idag (2026-04-06): 3 av 4 omgångar
+Sparat: /Users/lukas/Sportbot/aktiva-tips/schema-topptipset.json
+Klart — 4 omgångar hämtade (ingen Telegram-notis)

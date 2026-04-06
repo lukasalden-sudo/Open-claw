@@ -89,10 +89,6 @@ if draw:
     schema = bygg_schema(draw, "stryktipset", matcher)
     spara_json(STRYK_PATH, schema)
     print(f"Stryktipset sparat: {STRYK_PATH}")
-    if skicka_telegram(BUD_TOKEN, BUD_CHAT_ID, bygg_msg(schema)):
-        print("Stryktipset skickat till Bud!")
-    else:
-        print("FEL: Telegram stryktipset misslyckades")
 else:
     print("Ingen oppen Stryktipset-omgang")
 
@@ -103,9 +99,5 @@ if draw:
     schema = bygg_schema(draw, "europatipset", matcher)
     spara_json(EURO_PATH, schema)
     print(f"Europatipset sparat: {EURO_PATH}")
-    if skicka_telegram(BUD_TOKEN, BUD_CHAT_ID, bygg_msg(schema)):
-        print("Europatipset skickat till Bud!")
-    else:
-        print("FEL: Telegram europatipset misslyckades")
 else:
     print("Ingen oppen Europatipset-omgang")

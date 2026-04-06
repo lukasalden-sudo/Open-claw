@@ -1,0 +1,124 @@
+{
+  "spel": "europatipset",
+  "omgang": "V 13",
+  "stanger": "2026-03-29T14:59:00+02:00",
+  "matcher": [
+    {
+      "nr": 1,
+      "hemma": "Colombia",
+      "borta": "Frankrike",
+      "val": ["2"],
+      "typ": "singel",
+      "odds": { "one": "4.60", "x": "4.10", "two": "1.74" },
+      "tid": "21:00"
+    },
+    {
+      "nr": 2,
+      "hemma": "Litauen",
+      "borta": "Georgien",
+      "val": ["1", "X"],
+      "typ": "halvgardering",
+      "odds": { "one": "0", "x": "0", "two": "0" },
+      "tid": "15:00"
+    },
+    {
+      "nr": 3,
+      "hemma": "Djurgården",
+      "borta": "Växjö",
+      "val": ["1", "X", "2"],
+      "typ": "helgardering",
+      "odds": { "one": "1.56", "x": "4.00", "two": "4.60" },
+      "tid": "15:00"
+    },
+    {
+      "nr": 4,
+      "hemma": "Hammarby",
+      "borta": "Rosengård",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "1.43", "x": "4.30", "two": "5.75" },
+      "tid": "16:00"
+    },
+    {
+      "nr": 5,
+      "hemma": "Cultural Leonesa",
+      "borta": "FC Andorra",
+      "val": ["1", "2"],
+      "typ": "halvgardering",
+      "odds": { "one": "2.33", "x": "3.40", "two": "2.95" },
+      "tid": "16:15"
+    },
+    {
+      "nr": 6,
+      "hemma": "Real Zaragoza",
+      "borta": "Racing Santander",
+      "val": ["X", "2"],
+      "typ": "halvgardering",
+      "odds": { "one": "2.80", "x": "3.35", "two": "2.45" },
+      "tid": "18:30"
+    },
+    {
+      "nr": 7,
+      "hemma": "Almería",
+      "borta": "Real Sociedad B",
+      "val": ["X"],
+      "typ": "singel",
+      "odds": { "one": "1.61", "x": "3.95", "two": "5.40" },
+      "tid": "21:00"
+    },
+    {
+      "nr": 8,
+      "hemma": "Paranaense",
+      "borta": "Botafogo RJ",
+      "val": ["1", "X", "2"],
+      "typ": "helgardering",
+      "odds": { "one": "2.04", "x": "3.40", "two": "4.10" },
+      "tid": "00:30"
+    },
+    {
+      "nr": 9,
+      "hemma": "Kap Verde",
+      "borta": "Finland",
+      "val": ["1", "2"],
+      "typ": "halvgardering",
+      "odds": { "one": "0", "x": "0", "two": "0" },
+      "tid": "05:00"
+    },
+    {
+      "nr": 10,
+      "hemma": "Nya Zeeland",
+      "borta": "Chile",
+      "val": ["X", "2"],
+      "typ": "halvgardering",
+      "odds": { "one": "0", "x": "0", "two": "0" },
+      "tid": "08:15"
+    },
+    {
+      "nr": 11,
+      "hemma": "Trinidad och Tobago",
+      "borta": "Gabon",
+      "val": ["2"],
+      "typ": "singel",
+      "odds": { "one": "0", "x": "0", "two": "0" },
+      "tid": "12:00"
+    },
+    {
+      "nr": 12,
+      "hemma": "Uzbekistan",
+      "borta": "Venezuela",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "0", "x": "0", "two": "0" },
+      "tid": "16:00"
+    },
+    {
+      "nr": 13,
+      "hemma": "Tyskland",
+      "borta": "Ghana",
+      "val": ["1"],
+      "typ": "singel",
+      "odds": { "one": "1.28", "x": "6.40", "two": "10.50" },
+      "tid": "20:45"
+    }
+  ]
+}
